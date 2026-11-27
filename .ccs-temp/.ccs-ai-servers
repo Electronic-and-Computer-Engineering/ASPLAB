@@ -1,0 +1,15 @@
+{
+    "baseDirPath": "/Users/mayerflo/.vscode",
+    "lastUpdated": "Fri, 27 Nov 2026 10:08:48 GMT",
+    "servers": {
+        "sysconfig": {
+            "serverUrl": "http://127.0.0.1:57592/mcp"
+        },
+        "log": {
+            "serverUrl": "http://127.0.0.1:57593/log"
+        },
+        "telemetry": {
+            "serverUrl": "http://127.0.0.1:57593/telemetry"
+        }
+    }
+}
