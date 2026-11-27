@@ -9,7 +9,7 @@ FH JOANNEUM — Applied Signal Processing
 
 > **About the thinking aids.** Each example ends with a *Thinking aid* block.
 > It shows the MATLAB mechanism a task needs — indexing, vectorisation, a test
-> pattern — and nothing more. The derivations, the parameter choices and all
+> pattern — and nothing more, written to the course MATLAB Coding Conventions. The derivations, the parameter choices and all
 > questions asked in the text remain yours to answer.
 
 ---
@@ -138,24 +138,35 @@ If that number is not essentially zero, fix the function before moving on.
 
 Two small habits that pay off in every example below.
 
-Compute only what the caller asked for — `nargout` is the number of outputs
-requested at the call site:
+The header from the coding conventions, written once and copied from then on.
+`nargout` is the number of outputs requested at the call site, so the second
+part is only computed when somebody asks for it:
 
 ```matlab
 function [vxe, vxo] = analyzeSignal(vn, vx)
-    vxe = ...;
-    if nargout > 1
-        vxo = ...;
-    end
+%ANALYZESIGNAL Even and odd part of a discrete-time signal.
+%
+%   [vxe, vxo] = analyzeSignal(vn, vx) splits the signal vx, defined on
+%   the index vector vn, into its even and its odd part.
+%
+% Authors:
+%   Your Name <your.name@edu.fh-joanneum.at>
+%
+%--------------------------------------------------------------------------
+
+  vxe = ...;
+  if nargout > 1
+    vxo = ...;
+  end
 end
 ```
 
 Turn the test above into one line you can re-run after every change:
 
 ```matlab
-addpath('..');                                   % the folder CONTAINING +asp
-dErr = norm(asp.convASP(vx,vh) - conv(vx,vh), 2);
-assert(dErr < 1e-12, 'convASP does not match conv: %.3e', dErr);
+addpath('..');
+sErr = norm(asp.convASP(vx, vh) - conv(vx, vh), 2);
+assert(sErr < 1e-12, 'convASP does not match conv: %.3e', sErr);
 ```
 
 ---
@@ -197,11 +208,12 @@ signals, all for $-20 \leq n \leq 20$:
 ### Thinking aid
 
 The idiom that replaces `if`: a comparison on a vector returns a logical
-vector, and `double` turns it into the $0/1$ amplitudes you want.
+vector, and `double` turns it into the $0/1$ amplitudes you want. The index
+vector is a column, as the conventions ask:
 
 ```matlab
-vn    = -20:20;
-vMask = double(vn >= 0);          % one comparison, no if, no loop
+vn = (-20:20).';
+vMask = double(vn >= 0);
 ```
 
 A shift lives in the **argument**, not in the result — $\delta[n+1]$ is your
@@ -216,11 +228,13 @@ Build (c) term by term, with element-wise operators (`.^`, `.*`) throughout:
 
 ```matlab
 vx = 3*asp.delta(vn+1) ...
-   + (vn.^2) .* (asp.step(vn+5) - asp.step(vn+4)) ...
-   + 10*(0.5).^vn;
+     + (vn.^2) .* (asp.step(vn+5) - asp.step(vn+4)) ...
+     + 10*(0.5).^vn;
 
-stem(vn, vx, 'filled'), grid on
-xlabel('n'), ylabel('x[n]')
+stem(vn, vx, 'filled')
+grid on
+xlabel('n')
+ylabel('x[n]')
 ```
 
 A good self-check on the shift direction: the window
@@ -265,8 +279,9 @@ with (b) and (c)? Why or why not?
 Generating the signal — element-wise everywhere, the window from Example 1:
 
 ```matlab
-vn = -8:8;                        % see the note on symmetry below
-vx = ((-0.2 + 1j*0.3).^vn) .* sin(pi*vn/4) .* (asp.step(vn+3) - asp.step(vn-5));
+vn = (-8:8).';
+vx = ((-0.2 + 1j*0.3).^vn) .* sin(pi*vn/4) ...
+     .* (asp.step(vn+3) - asp.step(vn-5));
 ```
 
 The even and odd parts are built from $x[n]$ and $x[-n]$,
@@ -277,11 +292,12 @@ x_e[n] = \tfrac{1}{2}\left(x[n] + x[-n]\right)
 x_o[n] = \tfrac{1}{2}\left(x[n] - x[-n]\right)
 ```
 
-and inside MATLAB $x[-n]$ is `fliplr(vx)` — **but only if `vn` is symmetric
-about zero**, because reversing the vector also reverses the index axis:
+and inside MATLAB $x[-n]$ is the reversed vector — `flipud` for the column
+vectors used here, `fliplr` for rows — **but only if `vn` is symmetric about
+zero**, because reversing the vector also reverses the index axis:
 
 ```matlab
-vxRev = fliplr(vx);               % equals x[-n] only for vn = -M:M
+vxRev = flipud(vx);             % equals x[-n] only for vn = (-M:M).'
 ```
 
 The window $u[n+3]-u[n-5]$ supports the signal from $n=-3$ to $n=4$, which is
@@ -291,15 +307,22 @@ and $x[-n]$ fit inside it.
 One probe catches most indexing errors:
 
 ```matlab
-max(abs(vx - (vxe + vxo)))        % must be ~0 by construction
+max(abs(vx - (vxe + vxo)))      % must be ~0 by construction
 ```
 
 Plotting real and imaginary part separately:
 
 ```matlab
-subplot(2,1,1), stem(vn, real(vxe), 'filled'), ylabel('Re\{x_e\}'), grid on
-subplot(2,1,2), stem(vn, imag(vxe), 'filled'), ylabel('Im\{x_e\}'), grid on
+subplot(2, 1, 1)
+stem(vn, real(vxe), 'filled')
+ylabel('Re\{x_e\}')
+grid on
+
+subplot(2, 1, 2)
+stem(vn, imag(vxe), 'filled')
+ylabel('Im\{x_e\}')
 xlabel('n')
+grid on
 ```
 
 For (d) nothing new is needed — the same function, called with `real(vx)` and
@@ -357,13 +380,17 @@ lets you read the coefficients of $h[n]$ off the given $y[n]$ directly — no
 computation required.
 
 For (b), the convolution sum as *superposition of shifted, scaled copies* needs
-one loop over the shorter vector only; the inner operation stays vectorised:
+one loop over the shorter vector only; the inner operation stays vectorised.
+Forcing both inputs to columns first makes the function independent of how the
+caller orients them:
 
 ```matlab
-iL1 = numel(vInput1);
-vconOut = zeros(1, iL1 + numel(vInput2) - 1);
+vInput1 = vInput1(:);
+vInput2 = vInput2(:);
+sL1 = numel(vInput1);
+vconOut = zeros(sL1 + numel(vInput2) - 1, 1);
 for k = 1:numel(vInput2)
-    vconOut(k:k+iL1-1) = vconOut(k:k+iL1-1) + vInput2(k)*vInput1;
+  vconOut(k:k+sL1-1) = vconOut(k:k+sL1-1) + vInput2(k)*vInput1;
 end
 ```
 
@@ -371,20 +398,21 @@ For (c), note that only finitely many $k$ land inside $-20 \leq n \leq 20$.
 Indexed assignment places all of them at once:
 
 ```matlab
-vn   = -20:20;
-viK  = 0:floor(20/iN);                      % the k with k*iN <= 20
+vn = (-20:20).';
+vK = (0:floor(20/sN)).';        % the k with k*sN <= 20
 vhEch = zeros(size(vn));
-vhEch(ismember(vn, viK*iN)) = dAlpha.^viK;
+vhEch(ismember(vn, vK*sN)) = sAlpha.^vK;
 ```
 
-For (d), audio comes back as columns, one per channel:
+For (d), audio comes back as columns, one per channel — which is the
+orientation you want anyway:
 
 ```matlab
 [vx, dFs] = audioread('files/aclarinet.mp3');
-vx = vx(:,1).';                             % first channel, row vector
-i1s  = round(dFs);                          % samples for 1 s
-i100 = round(0.100*dFs);                    % samples for 100 ms
-sound(vx, dFs)                              % then try other rates
+vx = vx(:, 1);
+sSamples1s = round(dFs);
+sSamples100ms = round(0.100*dFs);
+sound(vx, dFs)                  % then try other rates
 ```
 
 For (e), normalise before playing — convolution increases the amplitude and
@@ -392,8 +420,8 @@ For (e), normalise before playing — convolution increases the amplitude and
 
 ```matlab
 vSeg = vx(1:round(2*dFs));
-vy   = conv(vSeg, vhEch);
-vy   = 0.9 * vy / max(abs(vy));
+vy = conv(vSeg, vhEch);
+vy = 0.9 * vy / max(abs(vy));
 sound(vy, dFs)
 ```
 
@@ -448,35 +476,41 @@ practical use?
 
 ### Thinking aid
 
-The time vector and the oscillator, with $\omega = 2\pi f$:
+The time vector and the oscillator, with $\omega = 2\pi f$, one statement per
+line:
 
 ```matlab
-dFs = 16384;  dF0 = 440;  dT = 0.5;
-vt  = 0:1/dFs:dT-1/dFs;             % dT*dFs samples, last instant excluded
-dw  = 2*pi*dF0;
+dFs = 16384;
+sF0 = 440;
+sDur = 0.5;
+vt = (0:1/dFs:sDur-1/dFs).';    % sDur*dFs samples, last instant excluded
+sOmega = 2*pi*sF0;
 ```
 
 The square wave is the Example 1 idiom again — a comparison, scaled:
 
 ```matlab
-vySquare = 0.6*(sin(dw*vt) > 0);
+vySquare = 0.6*(sin(sOmega*vt) > 0);
 ```
 
-The three-sine sound written out, and the same thing as one expression you can
-extend by editing a single amplitude vector:
+The three-sine sound written out, and the same thing as a matrix product you
+can extend by editing a single amplitude vector:
 
 ```matlab
-vy3 = 0.6*sin(dw*vt) + 0.3*sin(2*dw*vt) + 0.1*sin(4*dw*vt);
+vy3 = 0.6*sin(sOmega*vt) + 0.3*sin(2*sOmega*vt) + 0.1*sin(4*sOmega*vt);
 
-vAmp = [0.6 0.3 0 0.1];             % harmonics 1..4
-vy3  = vAmp * sin(dw*(1:numel(vAmp)).' * vt);     % outer product, no loop
+vAmp = [0.6; 0.3; 0; 0.1];      % harmonics 1..4
+mHarm = sin(vt * (sOmega*(1:numel(vAmp))));
+vy3 = mHarm * vAmp;
 ```
 
 Plot a few periods rather than all $8192$ samples, or the figure is a solid
 block:
 
 ```matlab
-plot(vt(1:200), vy3), grid on, xlabel('t / s')
+plot(vt(1:200), vy3)
+grid on
+xlabel('t / s')
 ```
 
 For the triangular wave, the applet answers two separate questions: *which*
@@ -572,8 +606,8 @@ $h[n]$ at all?
 
 ### Thinking aid
 
-`tempC` is a column vector — keep your functions consistent about orientation,
-or `plot` will complain about dimensions.
+`tempC` is a column vector, which is the default orientation anyway — keep
+your functions consistent about it, or `plot` will complain about dimensions.
 
 The moving average is a convolution with a rectangular kernel. `conv` with
 `'same'` keeps the output length and centres the window, while the `filter`
@@ -581,17 +615,18 @@ reference above is causal — that difference is exactly what part (a) asks you
 to look at:
 
 ```matlab
-vy = conv(signal, ones(1,sampleLength)/sampleLength, 'same');
+vy = conv(signal, ones(sampleLength, 1)/sampleLength, 'same');
 ```
 
 For the median, a loop is legitimate: `median` has no sliding-window mode. The
 window has to be clipped at both ends of the signal:
 
 ```matlab
-iHalf = floor(sampleLength/2);
+sHalf = floor(sampleLength/2);
+vy = zeros(numel(signal), 1);
 for n = 1:numel(signal)
-    viIdx = max(1, n-iHalf) : min(numel(signal), n+iHalf);
-    vy(n) = median(signal(viIdx));
+  vIdx = max(1, n-sHalf) : min(numel(signal), n+sHalf);
+  vy(n) = median(signal(vIdx));
 end
 ```
 
@@ -604,20 +639,22 @@ For (d), superposition and homogeneity can be tested in one line, and $\alpha$,
 $\beta$ random as the text asks:
 
 ```matlab
-fFilt = @(v) myMedianFilt(v, 5);          % one candidate at a time
-dAlpha = randn;  dBeta = randn;
-vx1 = randn(1,200);  vx2 = randn(1,200);
+fFilt = @(v) myMedianFilt(v, 5);     % one candidate at a time
+sAlpha = randn;
+sBeta = randn;
+vx1 = randn(200, 1);
+vx2 = randn(200, 1);
 
-dDev = max(abs( fFilt(dAlpha*vx1 + dBeta*vx2) ...
-              - (dAlpha*fFilt(vx1) + dBeta*fFilt(vx2)) ));
-fprintf('largest deviation: %.3e\n', dDev);
+sDev = max(abs( fFilt(sAlpha*vx1 + sBeta*vx2) ...
+                - (sAlpha*fFilt(vx1) + sBeta*fFilt(vx2)) ));
+fprintf('largest deviation: %.3e\n', sDev);
 ```
 
 Random signals will expose the nonlinear filter, but they will not *explain*
 it. For the short hand-made pair, think about what each operator does to the
 **ordering** of the values inside one window, and what adding two signals does
-to that ordering. Test homogeneity separately — `fFilt(dAlpha*vx)` against
-`dAlpha*fFilt(vx)` — because the two properties can fail independently.
+to that ordering. Test homogeneity separately — `fFilt(sAlpha*vx)` against
+`sAlpha*fFilt(vx)` — because the two properties can fail independently.
 
 For (e), the question of which filter has an $h[n]$ at all is answered by your
 own measurements in (d).
@@ -659,7 +696,7 @@ In MATLAB, with $K$ frequency points and $N$ samples:
 
 ```matlab
 mE = exp(-1j * vw(:) * vn(:).');     % K x N, the exponential kernel
-vX = (mE * vx(:)).';                 % 1 x K
+vX = mE * vx(:);                     % K x 1
 ```
 
 `vw(:)` is a column, `vn(:).'` a row — that is what makes the product a matrix
@@ -669,12 +706,19 @@ the caller orients its vectors.
 For (b), magnitude and phase separately; $X(\omega)$ is complex:
 
 ```matlab
-vw = linspace(-pi, pi, 1000);
-vX = asp.computeDTFT(0:4, vx, vw);
+vw = linspace(-pi, pi, 1000).';
+vX = asp.computeDTFT((0:4).', vx, vw);
 
-subplot(2,1,1), plot(vw, abs(vX)),   ylabel('|X(\omega)|'), grid on
-subplot(2,1,2), plot(vw, angle(vX)), ylabel('\angle X(\omega)'), grid on
+subplot(2, 1, 1)
+plot(vw, abs(vX))
+ylabel('|X(\omega)|')
+grid on
+
+subplot(2, 1, 2)
+plot(vw, angle(vX))
+ylabel('\angle X(\omega)')
 xlabel('\omega')
+grid on
 ```
 
 For (c), the comparison only means something if both calculations are asked for
@@ -683,7 +727,7 @@ evaluate the transform for a length-$N$ signal, and which $n$ does it assume
 the samples sit at? Build `vw` accordingly, then:
 
 ```matlab
-dErr = norm(vX1 - vX2, 2);
+sErr = norm(vX1 - vX2, 2);
 ```
 
 If the magnitudes match but the phases do not, the assumption about $n$ is the
@@ -739,7 +783,7 @@ asks what your approach costs before (h) puts it on a live input.
 |---|---|---|
 | $f_0$ | estimated fundamental frequency of the tone | `dF0` |
 | $f_\mathrm{ref}$ | concert pitch, the anchor of the note grid, $A_4$ | `dFref` |
-| $m$ | semitone distance from $f_\mathrm{ref}$ to the nearest note | `iM` |
+| $m$ | semitone distance from $f_\mathrm{ref}$ to the nearest note | `sM` |
 | $f_m$ | frequency of that nearest note | `dFm` |
 | $\Delta$ | deviation in cents, $100$ per semitone, $1200$ per octave | `dCents` |
 | $N$ | number of samples analysed | `numel(vx)` |
@@ -824,12 +868,12 @@ question about the file is about what happens to samples on the way to disk.
 
 ```matlab
 dFs = 44100;
-vt  = 0:1/dFs:1-1/dFs;
-vx  = 0.8*sin(2*pi*440*vt);
+vt = (0:1/dFs:1-1/dFs).';
+vx = 0.8*sin(2*pi*440*vt);
 
 audiowrite('a440.wav', vx, dFs);
-[vxFile, dFsFile] = audioread('a440.wav');
-max(abs(vx(:) - vxFile(:)))            % small, but not zero
+[vxFile, sFsFile] = audioread('a440.wav');
+max(abs(vx - vxFile))                % small, but not zero
 ```
 
 `doc audiowrite` lists the parameter that explains the size of that number, and
@@ -840,22 +884,26 @@ encounter with the two resolutions. The frequency axis is a rescaled $\omega$
 axis; the peak index comes from the second output of `max`:
 
 ```matlab
-vw = linspace(0, pi, 2000);
-vX = asp.computeDTFT(0:numel(vx)-1, vx, vw);
+vn = (0:numel(vx)-1).';
+vw = linspace(0, pi, 2000).';
+vX = asp.computeDTFT(vn, vx, vw);
 vf = vw*dFs/(2*pi);
 
-plot(vf, abs(vX)), xlim([0 1000]), grid on, xlabel('f / Hz')
+plot(vf, abs(vX))
+xlim([0 1000])
+grid on
+xlabel('f / Hz')
 
-[~, iPk]  = max(abs(vX));
-dF0       = vf(iPk);
-dCents    = 1200*log2(dF0/440);
+[~, sPk] = max(abs(vX));
+dF0 = vf(sPk);
+dCents = 1200*log2(dF0/440);
 ```
 
 The two quantities the task asks you to compare, side by side:
 
 ```matlab
-dGridHz = vf(2) - vf(1);               % spacing of your own omega grid
-dResHz  = dFs/numel(vx);               % resolution from the signal length
+sGridHz = vf(2) - vf(1);             % spacing of your own omega grid
+sResHz = dFs/numel(vx);              % resolution from the signal length
 ```
 
 With $2000$ points spread over $0\ldots\pi$, the grid is the coarser of the
@@ -867,8 +915,8 @@ instead of on $22\,\text{kHz}$ costs nothing and buys three orders of magnitude
 in grid spacing. The zoom is nothing but a different `vw`:
 
 ```matlab
-vwZoom = 2*pi*linspace(dF0-20, dF0+20, 2000)/dFs;
-vXZoom = asp.computeDTFT(0:numel(vx)-1, vx, vwZoom);
+vwZoom = 2*pi*linspace(dF0-20, dF0+20, 2000).'/dFs;
+vXZoom = asp.computeDTFT(vn, vx, vwZoom);
 ```
 
 Keep the two effects apart when you answer *why `fft` cannot do this*: zero-
@@ -879,9 +927,9 @@ always hands you the whole range $0\ldots 2\pi$, never a window inside it.
 statement. Both formulas are in the task text; in code they read:
 
 ```matlab
-iM     = round(12*log2(dF0/dFref));
-dFm    = dFref * 2^(iM/12);
-dCents = 1200*log2(dF0/dFm);           % now relative to the NEAREST note
+sM = round(12*log2(dF0/dFref));
+sFm = dFref * 2^(sM/12);
+dCents = 1200*log2(dF0/sFm);         % now relative to the NEAREST note
 assert(abs(dCents) <= 50);
 ```
 
@@ -890,7 +938,7 @@ against $440\,\text{Hz}$, here against $f_m$. That is what bounds the result to
 $\pm 50$ — half a semitone in either direction, because `round` always picks
 the closer note.
 
-For the name, `mod(iM,12)` indexes a cell array of the twelve names — but
+For the name, `mod(sM, 12)` indexes a cell array of the twelve names — but
 which name belongs to index $0$ follows from $f_\mathrm{ref}$, and the octave
 number from the integer division (`floor`, `idivide`) must be consistent with
 that choice. Verify with frequencies whose names you already know, e.g.
@@ -913,7 +961,7 @@ search to a plausible range for $f_0$ costs one line:
 
 ```matlab
 vbBand = (vf > 50) & (vf < 1200);
-[~, iPk] = max(abs(vX) .* vbBand);
+[~, sPk] = max(abs(vX) .* vbBand);
 ```
 
 Which part of the recording to analyse is the other half: a decaying tone has
@@ -925,9 +973,9 @@ second, you decide which transform to use on evidence rather than taste.
 is pure arithmetic once you know that one complex double occupies $16$ bytes:
 
 ```matlab
-dTdtft = timeit(@() asp.computeDTFT(0:numel(vx)-1, vx, vw));
-dTfft  = timeit(@() fft(vx));
-dMemGB = numel(vx)*numel(vw)*16/2^30;
+sTdtft = timeit(@() asp.computeDTFT(vn, vx, vw));
+sTfft = timeit(@() fft(vx));
+sMemGB = numel(vx)*numel(vw)*16/2^30;
 ```
 
 If that matrix does not fit in memory, the answer is not "use `fft`" but
@@ -941,13 +989,13 @@ the silence case the task asks about:
 ```matlab
 oRec = audiorecorder(dFs, 16, 1);
 for k = 1:40
-    recordblocking(oRec, dBlockSec);
-    vBlk = getaudiodata(oRec).';
-    if max(abs(vBlk)) < 0.01           % threshold of your choosing
-        continue
-    end
-    [dF0, dCents, sNote] = asp.aspTuner(vBlk, dFs, 440);
-    fprintf('%-3s %+6.1f cents\n', sNote, dCents);
+  recordblocking(oRec, sBlockSec);
+  vBlk = getaudiodata(oRec);
+  if max(abs(vBlk)) < 0.01           % threshold of your choosing
+    continue
+  end
+  [dF0, dCents, sNote] = asp.aspTuner(vBlk, dFs, 440);
+  fprintf('%-3s %+6.1f cents\n', sNote, dCents);
 end
 ```
 
@@ -963,8 +1011,8 @@ single DTFT over a whole file averages that away. A short window, tapered to
 keep the edges from dominating the spectrum:
 
 ```matlab
-iWin = round(0.030*dFs);               % 30 ms
-vSeg = vx(1:iWin) .* hann(iWin).';
+sWin = round(0.030*dFs);             % 30 ms
+vSeg = vx(1:sWin) .* hann(sWin);
 ```
 
 Run the same analysis on two such windows from different times, and compare the
