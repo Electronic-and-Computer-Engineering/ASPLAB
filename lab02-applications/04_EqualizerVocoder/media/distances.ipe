@@ -1,7 +1,6 @@
-<?xml version="1.0"?>
-<!DOCTYPE ipe SYSTEM "ipe.dtd">
+<?xml version='1.0' encoding='UTF-8'?>
 <ipe version="70218" creator="Ipe 7.2.28">
-<info created="D:20261202120000" modified="D:20261202120000"/>
+<info created="D:20261202120000" modified="D:20261202120000" />
 <ipestyle name="asp">
 <symbol name="arrow/normal(spx)">
 <path stroke="sym-stroke" fill="sym-stroke" pen="sym-pen">
@@ -11,41 +10,47 @@
 h
 </path>
 </symbol>
-<arrowsize name="normal" value="7"/>
-<arrowsize name="small" value="5"/>
-<color name="black" value="0"/>
-<color name="white" value="1"/>
-<color name="gray" value="0.5"/>
-<color name="lightgray" value="0.85"/>
-<color name="boxfill" value="0.796 0.886 0.929"/>
-<color name="signal" value="0.12 0.39 0.66"/>
-<color name="shifted" value="0.85 0.40 0.10"/>
-<color name="accent" value="0.80 0.15 0.15"/>
-<color name="good" value="0.13 0.55 0.25"/>
-<color name="shade" value="0.93 0.93 0.93"/>
-<color name="okfill" value="0.8 0.91 0.87"/>
-<dashstyle name="dashed" value="[3] 0"/>
-<dashstyle name="dotted" value="[1 2] 0"/>
-<opacity name="opaque" value="1"/>
-<pen name="thin" value="0.3"/>
-<pen name="normal" value="0.4"/>
-<pen name="heavier" value="0.8"/>
-<pen name="fat" value="1.2"/>
-<textsize name="tiny" value="\footnotesize"/>
-<textsize name="footnote" value="\small"/>
-<textsize name="small" value="\normalsize"/>
-<textsize name="normal" value="\normalsize"/>
-<textsize name="large" value="\large"/>
-<textsize name="Large" value="\Large"/>
-<textsize name="huge" value="\huge"/>
-<textstyle name="normal" begin="" end=""/>
+<arrowsize name="normal" value="7" />
+<arrowsize name="small" value="5" />
+<color name="black" value="0" />
+<color name="white" value="1" />
+<color name="gray" value="0.5" />
+<color name="lightgray" value="0.85" />
+<color name="boxfill" value="0.796 0.886 0.929" />
+<color name="signal" value="0.12 0.39 0.66" />
+<color name="shifted" value="0.85 0.40 0.10" />
+<color name="accent" value="0.80 0.15 0.15" />
+<color name="good" value="0.13 0.55 0.25" />
+<color name="shade" value="0.93 0.93 0.93" />
+<color name="okfill" value="0.8 0.91 0.87" />
+<dashstyle name="dashed" value="[3] 0" />
+<dashstyle name="dotted" value="[1 2] 0" />
+<opacity name="opaque" value="1" />
+<pen name="thin" value="0.3" />
+<pen name="normal" value="0.4" />
+<pen name="heavier" value="0.8" />
+<pen name="fat" value="1.2" />
+<textsize name="tiny" value="\footnotesize" />
+<textsize name="footnote" value="\small" />
+<textsize name="small" value="\normalsize" />
+<textsize name="normal" value="\normalsize" />
+<textsize name="large" value="\large" />
+<textsize name="Large" value="\Large" />
+<textsize name="huge" value="\huge" />
+<textstyle name="normal" begin="" end="" />
 <preamble>\usepackage[utf8]{inputenc}\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{amsmath}\usepackage{amssymb}\renewcommand{\familydefault}{\sfdefault}</preamble>
-<layout paper="580 270" origin="0 0" frame="580 270"/>
+<layout paper="580 270" origin="0 0" frame="580 270" />
 </ipestyle>
 <page>
-<layer name="alpha"/>
-<view layers="alpha" active="alpha"/>
-<path stroke="gray" pen="thin">
+<layer name="alpha" />
+<view layers="alpha" active="alpha" />
+<path stroke="white" fill="white">
+0 0 m
+580 0 l
+580 270 l
+0 270 l
+h
+</path><path stroke="gray" pen="thin">
 20 140 m
 250 140 l
 </path>
@@ -511,6 +516,6 @@ h
 <text pos="550 51" stroke="black" type="label" halign="center" valign="center" size="footnote">$f_s/2$</text>
 <text pos="440 236" stroke="black" type="label" halign="center" valign="center" size="footnote">walk around the circle:</text>
 <text pos="440 224" stroke="black" type="label" halign="center" valign="center" size="footnote">close to the pole $\Rightarrow$ $d_p$ small $\Rightarrow$ loud</text>
-<text pos="290 245" stroke="black" type="label" halign="center" valign="center" size="footnote"></text>
+<text pos="290 245" stroke="black" type="label" halign="center" valign="center" size="footnote" />
 </page>
 </ipe>

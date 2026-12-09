@@ -1,120 +1,120 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="660" height="280" viewBox="0 0 660 280">
-  <title>lab01-signals-and-systems — native Ipe drawing</title>
-  <path d="M 0 280 L 660 280 L 660 0 L 0 0 Z" stroke="#ffffff" fill="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <text x="20" y="20" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="16" text-anchor="start" dominant-baseline="central">Echo impulse response: alpha = 0.7, N = 4 samples</text>
-  <path d="M 65 215 L 615 215" stroke="#c7cfd6" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <path d="M 65 215 L 65 70" stroke="#c7cfd6" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <path d="M 65 201.2992 L 615 201.2992" stroke="#c7cfd6" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <text x="615" y="61" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central" />
-  <text x="65" y="61" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="start" dominant-baseline="central" />
-  <text x="65" y="55" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="start" dominant-baseline="central">Impulse response h[n]</text>
-  <text x="340" y="246" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">Sample index n</text>
-  <path d="M 78.0952 215 L 78.0952 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
-  <text x="78.0952" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">-20</text>
-  <path d="M 182.8571 215 L 182.8571 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
-  <text x="182.8571" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">-12</text>
-  <path d="M 287.619 215 L 287.619 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
-  <text x="287.619" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">-4</text>
-  <path d="M 340 215 L 340 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
-  <text x="340" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">0</text>
-  <path d="M 392.381 215 L 392.381 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
-  <text x="392.381" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">4</text>
-  <path d="M 444.7619 215 L 444.7619 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
-  <text x="444.7619" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">8</text>
-  <path d="M 497.1429 215 L 497.1429 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
-  <text x="497.1429" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">12</text>
-  <path d="M 549.5238 215 L 549.5238 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
-  <text x="549.5238" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">16</text>
-  <path d="M 601.9048 215 L 601.9048 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
-  <text x="601.9048" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">20</text>
-  <path d="M 62 201.2992 L 65 201.2992" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
-  <text x="57" y="201.2992" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central">0</text>
-  <path d="M 62 144.2126 L 65 144.2126" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
-  <text x="57" y="144.2126" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central">0.5</text>
-  <path d="M 62 87.126 L 65 87.126" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
-  <text x="57" y="87.126" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central">1</text>
-  <path d="M 78.0952 201.2992 L 78.0952 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="78.0952" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 91.1905 201.2992 L 91.1905 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="91.1905" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 104.2857 201.2992 L 104.2857 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="104.2857" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 117.381 201.2992 L 117.381 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="117.381" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 130.4762 201.2992 L 130.4762 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="130.4762" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 143.5714 201.2992 L 143.5714 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="143.5714" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 156.6667 201.2992 L 156.6667 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="156.6667" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 169.7619 201.2992 L 169.7619 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="169.7619" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 182.8571 201.2992 L 182.8571 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="182.8571" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 195.9524 201.2992 L 195.9524 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="195.9524" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 209.0476 201.2992 L 209.0476 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="209.0476" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 222.1429 201.2992 L 222.1429 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="222.1429" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 235.2381 201.2992 L 235.2381 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="235.2381" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 248.3333 201.2992 L 248.3333 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="248.3333" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 261.4286 201.2992 L 261.4286 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="261.4286" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 274.5238 201.2992 L 274.5238 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="274.5238" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 287.619 201.2992 L 287.619 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="287.619" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 300.7143 201.2992 L 300.7143 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="300.7143" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 313.8095 201.2992 L 313.8095 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="313.8095" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 326.9048 201.2992 L 326.9048 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="326.9048" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 340 201.2992 L 340 87.126" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="340" cy="87.126" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 353.0952 201.2992 L 353.0952 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="353.0952" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 366.1905 201.2992 L 366.1905 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="366.1905" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 379.2857 201.2992 L 379.2857 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="379.2857" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 392.381 201.2992 L 392.381 121.378" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="392.381" cy="121.378" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 405.4762 201.2992 L 405.4762 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="405.4762" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 418.5714 201.2992 L 418.5714 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="418.5714" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 431.6667 201.2992 L 431.6667 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="431.6667" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 444.7619 201.2992 L 444.7619 145.3543" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="444.7619" cy="145.3543" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 457.8571 201.2992 L 457.8571 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="457.8571" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 470.9524 201.2992 L 470.9524 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="470.9524" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 484.0476 201.2992 L 484.0476 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="484.0476" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 497.1429 201.2992 L 497.1429 162.1378" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="497.1429" cy="162.1378" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 510.2381 201.2992 L 510.2381 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="510.2381" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 523.3333 201.2992 L 523.3333 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="523.3333" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 536.4286 201.2992 L 536.4286 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="536.4286" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 549.5238 201.2992 L 549.5238 173.8862" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="549.5238" cy="173.8862" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 562.619 201.2992 L 562.619 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="562.619" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 575.7143 201.2992 L 575.7143 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="575.7143" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 588.8095 201.2992 L 588.8095 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="588.8095" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <path d="M 601.9048 201.2992 L 601.9048 182.1101" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
-  <ellipse cx="601.9048" cy="182.1101" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
-  <text x="330" y="262" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">The tap spacing is four samples; each successive tap is scaled by 0.7.</text>
-</svg>
+<?xml version='1.0' encoding='UTF-8'?>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="660" height="280" viewBox="0 0 660 280">
+  <ns0:title>lab01-signals-and-systems — native Ipe drawing</ns0:title>
+  <ns0:rect x="0" y="0" width="660" height="280" fill="white" /><ns0:path d="M 0 280 L 660 280 L 660 0 L 0 0 Z" stroke="#ffffff" fill="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:text x="20" y="20" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="16" text-anchor="start" dominant-baseline="central">Echo impulse response: alpha = 0.7, N = 4 samples</ns0:text>
+  <ns0:path d="M 65 215 L 615 215" stroke="#c7cfd6" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:path d="M 65 215 L 65 70" stroke="#c7cfd6" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:path d="M 65 201.2992 L 615 201.2992" stroke="#c7cfd6" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:text x="615" y="61" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central" />
+  <ns0:text x="65" y="61" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="start" dominant-baseline="central" />
+  <ns0:text x="65" y="55" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="start" dominant-baseline="central">Impulse response h[n]</ns0:text>
+  <ns0:text x="340" y="246" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">Sample index n</ns0:text>
+  <ns0:path d="M 78.0952 215 L 78.0952 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:text x="78.0952" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">-20</ns0:text>
+  <ns0:path d="M 182.8571 215 L 182.8571 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:text x="182.8571" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">-12</ns0:text>
+  <ns0:path d="M 287.619 215 L 287.619 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:text x="287.619" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">-4</ns0:text>
+  <ns0:path d="M 340 215 L 340 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:text x="340" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">0</ns0:text>
+  <ns0:path d="M 392.381 215 L 392.381 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:text x="392.381" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">4</ns0:text>
+  <ns0:path d="M 444.7619 215 L 444.7619 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:text x="444.7619" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">8</ns0:text>
+  <ns0:path d="M 497.1429 215 L 497.1429 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:text x="497.1429" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">12</ns0:text>
+  <ns0:path d="M 549.5238 215 L 549.5238 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:text x="549.5238" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">16</ns0:text>
+  <ns0:path d="M 601.9048 215 L 601.9048 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:text x="601.9048" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">20</ns0:text>
+  <ns0:path d="M 62 201.2992 L 65 201.2992" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:text x="57" y="201.2992" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central">0</ns0:text>
+  <ns0:path d="M 62 144.2126 L 65 144.2126" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:text x="57" y="144.2126" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central">0.5</ns0:text>
+  <ns0:path d="M 62 87.126 L 65 87.126" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:text x="57" y="87.126" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central">1</ns0:text>
+  <ns0:path d="M 78.0952 201.2992 L 78.0952 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="78.0952" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 91.1905 201.2992 L 91.1905 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="91.1905" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 104.2857 201.2992 L 104.2857 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="104.2857" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 117.381 201.2992 L 117.381 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="117.381" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 130.4762 201.2992 L 130.4762 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="130.4762" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 143.5714 201.2992 L 143.5714 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="143.5714" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 156.6667 201.2992 L 156.6667 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="156.6667" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 169.7619 201.2992 L 169.7619 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="169.7619" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 182.8571 201.2992 L 182.8571 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="182.8571" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 195.9524 201.2992 L 195.9524 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="195.9524" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 209.0476 201.2992 L 209.0476 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="209.0476" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 222.1429 201.2992 L 222.1429 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="222.1429" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 235.2381 201.2992 L 235.2381 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="235.2381" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 248.3333 201.2992 L 248.3333 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="248.3333" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 261.4286 201.2992 L 261.4286 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="261.4286" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 274.5238 201.2992 L 274.5238 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="274.5238" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 287.619 201.2992 L 287.619 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="287.619" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 300.7143 201.2992 L 300.7143 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="300.7143" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 313.8095 201.2992 L 313.8095 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="313.8095" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 326.9048 201.2992 L 326.9048 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="326.9048" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 340 201.2992 L 340 87.126" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="340" cy="87.126" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 353.0952 201.2992 L 353.0952 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="353.0952" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 366.1905 201.2992 L 366.1905 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="366.1905" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 379.2857 201.2992 L 379.2857 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="379.2857" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 392.381 201.2992 L 392.381 121.378" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="392.381" cy="121.378" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 405.4762 201.2992 L 405.4762 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="405.4762" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 418.5714 201.2992 L 418.5714 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="418.5714" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 431.6667 201.2992 L 431.6667 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="431.6667" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 444.7619 201.2992 L 444.7619 145.3543" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="444.7619" cy="145.3543" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 457.8571 201.2992 L 457.8571 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="457.8571" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 470.9524 201.2992 L 470.9524 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="470.9524" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 484.0476 201.2992 L 484.0476 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="484.0476" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 497.1429 201.2992 L 497.1429 162.1378" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="497.1429" cy="162.1378" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 510.2381 201.2992 L 510.2381 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="510.2381" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 523.3333 201.2992 L 523.3333 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="523.3333" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 536.4286 201.2992 L 536.4286 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="536.4286" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 549.5238 201.2992 L 549.5238 173.8862" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="549.5238" cy="173.8862" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 562.619 201.2992 L 562.619 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="562.619" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 575.7143 201.2992 L 575.7143 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="575.7143" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 588.8095 201.2992 L 588.8095 201.2992" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="588.8095" cy="201.2992" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:path d="M 601.9048 201.2992 L 601.9048 182.1101" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ns0:ellipse cx="601.9048" cy="182.1101" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <ns0:text x="330" y="262" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">The tap spacing is four samples; each successive tap is scaled by 0.7.</ns0:text>
+</ns0:svg>

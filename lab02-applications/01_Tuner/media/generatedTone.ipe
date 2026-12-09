@@ -1,5 +1,4 @@
-<?xml version="1.0"?>
-<!DOCTYPE ipe SYSTEM "ipe.dtd">
+<?xml version='1.0' encoding='UTF-8'?>
 <ipe version="70218" creator="ASPLAB native Ipe generator">
   <ipestyle name="ASPLAB">
     <layout paper="660 260" origin="0 0" frame="660 260" />
@@ -16,7 +15,13 @@
   <page>
     <layer name="alpha" />
     <view layers="alpha" active="alpha" />
-    <path stroke="grid" pen="thin">
+    <path stroke="white" fill="white">
+0 0 m
+660 0 l
+660 260 l
+0 260 l
+h
+</path><path stroke="grid" pen="thin">
 54.000 50.111 m
 638.000 50.111 l
 </path>
