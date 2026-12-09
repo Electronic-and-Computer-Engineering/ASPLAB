@@ -29,7 +29,7 @@ corresponding `task*.m` scripts. Call package functions using
 A synthetic tone provides a known reference for testing the tuner.
 
 ```math
-N=\operatorname{round}(Tf_s),\qquad
+N=\mathrm{round}(Tf_s),\qquad
 n=0,\ldots,N-1,\qquad t[n]=\frac{n}{f_s}
 ```
 
@@ -121,7 +121,7 @@ f(m)=f_\mathrm{ref}2^{(m-69)/12}
 ```
 
 ```math
-m=\operatorname{round}\left(69+12\log_2\frac{\hat f_0}{f_\mathrm{ref}}\right)
+m=\mathrm{round}\left(69+12\log_2\frac{\hat f_0}{f_\mathrm{ref}}\right)
 ```
 
 The pitch class is $`m\bmod 12`$ (0 = C, 1 = C#, etc.); the octave is
