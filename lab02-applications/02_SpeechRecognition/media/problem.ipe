@@ -1,153 +1,148 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<ipe version="70218" creator="Ipe 7.2.28">
-<info created="D:20261202120000" modified="D:20261202120000" />
-<ipestyle name="asp">
-<symbol name="arrow/normal(spx)">
-<path stroke="sym-stroke" fill="sym-stroke" pen="sym-pen">
-0 0 m
--1 0.333 l
--1 -0.333 l
+<?xml version="1.0"?>
+<!DOCTYPE ipe SYSTEM "ipe.dtd">
+<ipe version="70218" creator="ASPLAB native vector source">
+  <ipestyle name="ASPLAB">
+    <layout paper="760 320" origin="0 0" frame="760 320" />
+    <preamble>\usepackage[T1]{fontenc}\renewcommand{\familydefault}{\sfdefault}</preamble>
+    <color name="ink" value="0.0902 0.1451 0.2" />
+    <color name="muted" value="0.2941 0.349 0.3922" />
+    <color name="grid" value="0.8431 0.8784 0.898" />
+    <color name="blue" value="0.0784 0.3529 0.5725" />
+    <color name="orange" value="0.7255 0.3647 0.0745" />
+    <color name="green" value="0.0824 0.502 0.3569" />
+    <color name="red" value="0.702 0.149 0.2" />
+    <color name="pale" value="0.9176 0.9529 0.9765" />
+    <color name="palegreen" value="0.9098 0.9569 0.9255" />
+    <color name="palered" value="0.9804 0.9137 0.9137" />
+    <color name="white" value="1 1 1" />
+    <color name="purple" value="0.4627 0.3255 0.651" />
+    <color name="black" value="0 0 0" />
+    <pen name="hair" value=".6" />
+    <pen name="normal" value="1.2" />
+    <pen name="bold" value="2.1" />
+    <textsize name="small" value="\fontsize{12}{15}\selectfont" />
+    <textsize name="normal" value="\fontsize{14}{17}\selectfont" />
+    <textsize name="medium" value="\fontsize{16}{19}\selectfont" />
+    <textsize name="heading" value="\fontsize{19}{22}\selectfont" />
+    <textstyle name="normal" begin="" end="" />
+  </ipestyle>
+  <page>
+    <layer name="alpha" />
+    <view layers="alpha" active="alpha" />
+    <path stroke="white" pen="hair" fill="white">
+0 320 m
+760 320 l
+760 0 l
+0 0 l
 h
 </path>
-</symbol>
-<arrowsize name="normal" value="7" />
-<arrowsize name="small" value="5" />
-<color name="black" value="0" />
-<color name="white" value="1" />
-<color name="gray" value="0.5" />
-<color name="lightgray" value="0.85" />
-<color name="boxfill" value="0.796 0.886 0.929" />
-<color name="signal" value="0.12 0.39 0.66" />
-<color name="shifted" value="0.85 0.40 0.10" />
-<color name="accent" value="0.80 0.15 0.15" />
-<color name="good" value="0.13 0.55 0.25" />
-<color name="shade" value="0.93 0.93 0.93" />
-<color name="okfill" value="0.8 0.91 0.87" />
-<dashstyle name="dashed" value="[3] 0" />
-<dashstyle name="dotted" value="[1 2] 0" />
-<opacity name="opaque" value="1" />
-<pen name="thin" value="0.3" />
-<pen name="normal" value="0.4" />
-<pen name="heavier" value="0.8" />
-<pen name="fat" value="1.2" />
-<textsize name="tiny" value="\footnotesize" />
-<textsize name="footnote" value="\small" />
-<textsize name="small" value="\normalsize" />
-<textsize name="normal" value="\normalsize" />
-<textsize name="large" value="\large" />
-<textsize name="Large" value="\Large" />
-<textsize name="huge" value="\huge" />
-<textstyle name="normal" begin="" end="" />
-<preamble>\usepackage[utf8]{inputenc}\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{amssymb}\renewcommand{\familydefault}{\sfdefault}</preamble>
-<layout paper="560 210" origin="0 0" frame="560 210" />
-</ipestyle>
-<page>
-<layer name="alpha" />
-<view layers="alpha" active="alpha" />
-<path stroke="white" fill="white">
-0 0 m
-560 0 l
-560 210 l
-0 210 l
+    <text pos="24 298" stroke="ink" type="label" halign="left" valign="center" size="heading">Whole-word comparison can confuse similar words</text>
+    <path stroke="grid" pen="hair">
+76 70 m
+726 70 l
+</path>
+    <text pos="67 70" stroke="ink" type="label" halign="right" valign="center" size="small">0</text>
+    <path stroke="grid" pen="hair">
+76 111.1111 m
+726 111.1111 l
+</path>
+    <text pos="67 111.1111" stroke="ink" type="label" halign="right" valign="center" size="small">10</text>
+    <path stroke="grid" pen="hair">
+76 152.2222 m
+726 152.2222 l
+</path>
+    <text pos="67 152.2222" stroke="ink" type="label" halign="right" valign="center" size="small">20</text>
+    <path stroke="grid" pen="hair">
+76 193.3333 m
+726 193.3333 l
+</path>
+    <text pos="67 193.3333" stroke="ink" type="label" halign="right" valign="center" size="small">30</text>
+    <path stroke="grid" pen="hair">
+76 234.4444 m
+726 234.4444 l
+</path>
+    <text pos="67 234.4444" stroke="ink" type="label" halign="right" valign="center" size="small">40</text>
+    <path stroke="ink" pen="normal">
+76 255 m
+76 70 l
+</path>
+    <path stroke="ink" pen="normal">
+76 70 m
+726 70 l
+</path>
+    <text pos="76 269" stroke="ink" type="label" halign="left" valign="center" size="normal">Error</text>
+    <path stroke="blue" pen="hair" fill="blue">
+99.7805 221.7193 m
+147.3415 221.7193 l
+147.3415 70 l
+99.7805 70 l
 h
-</path><path stroke="lightgray" pen="normal">
-40 115.556 m
-260 115.556 l
 </path>
-<path stroke="shifted" pen="heavier" dash="dashed">
-40 109.816 m
-54.667 109.18 l
-69.333 111.877 l
-84 121.071 l
-98.667 136.14 l
-113.333 122.985 l
-128 122.965 l
-142.667 145.038 l
-157.333 125.174 l
-172 119.006 l
-186.667 138.889 l
-201.333 131.724 l
-216 114.211 l
-230.667 91.183 l
-245.333 79.776 l
-260 69.854 l
+    <text pos="123.561 233.7193" stroke="ink" type="label" halign="center" valign="center" size="small">36.9</text>
+    <text pos="123.561 55" stroke="ink" type="label" halign="center" valign="center" size="normal">yes</text>
+    <path stroke="blue" pen="hair" fill="blue">
+179.0488 163.478 m
+226.6098 163.478 l
+226.6098 70 l
+179.0488 70 l
+h
 </path>
-<path stroke="signal" pen="heavier">
-40 106.749 m
-54.667 102.393 l
-69.333 106.377 l
-84 122.113 l
-98.667 137.976 l
-113.333 121.01 l
-128 126.805 l
-142.667 139.786 l
-157.333 124.539 l
-172 136.396 l
-186.667 115.073 l
-201.333 119.292 l
-216 116.099 l
-230.667 95.453 l
-245.333 87.99 l
-260 90.836 l
+    <text pos="202.8293 175.478" stroke="ink" type="label" halign="center" valign="center" size="small">22.7</text>
+    <text pos="202.8293 55" stroke="ink" type="label" halign="center" valign="center" size="normal">no</text>
+    <path stroke="blue" pen="hair" fill="blue">
+258.3171 203.4059 m
+305.878 203.4059 l
+305.878 70 l
+258.3171 70 l
+h
 </path>
-<text pos="40 174" stroke="black" type="label" halign="left" valign="center" size="footnote">new “right” vs. reference “down”</text>
-<text pos="260 51" stroke="black" type="label" halign="right" valign="center" size="footnote">band 16</text>
-<text pos="40 51" stroke="black" type="label" halign="left" valign="center" size="footnote">1</text>
-<text pos="150 36" stroke="good" type="label" halign="center" valign="center" size="small">distance $d = 19$</text>
-<path stroke="lightgray" pen="normal">
-310 115.556 m
-530 115.556 l
+    <text pos="282.0976 215.4059" stroke="ink" type="label" halign="center" valign="center" size="small">32.5</text>
+    <text pos="282.0976 55" stroke="ink" type="label" halign="center" valign="center" size="normal">up</text>
+    <path stroke="red" pen="hair" fill="red">
+337.5854 146.0616 m
+385.1463 146.0616 l
+385.1463 70 l
+337.5854 70 l
+h
 </path>
-<path stroke="shifted" pen="heavier" dash="dashed">
-310 105.484 m
-324.667 92.764 l
-339.333 106.802 l
-354 115.863 l
-368.667 133.566 l
-383.333 121.364 l
-398 118.7 l
-412.667 130.58 l
-427.333 120.369 l
-442 127.857 l
-456.667 112.287 l
-471.333 117.092 l
-486 110.542 l
-500.667 95.933 l
-515.333 113.534 l
-530 126.152 l
+    <text pos="361.3659 158.0616" stroke="ink" type="label" halign="center" valign="center" size="small">18.5</text>
+    <text pos="361.3659 55" stroke="ink" type="label" halign="center" valign="center" size="normal">down</text>
+    <path stroke="blue" pen="hair" fill="blue">
+416.8537 162.5226 m
+464.4146 162.5226 l
+464.4146 70 l
+416.8537 70 l
+h
 </path>
-<path stroke="signal" pen="heavier">
-310 106.749 m
-324.667 102.393 l
-339.333 106.377 l
-354 122.113 l
-368.667 137.976 l
-383.333 121.01 l
-398 126.805 l
-412.667 139.786 l
-427.333 124.539 l
-442 136.396 l
-456.667 115.073 l
-471.333 119.292 l
-486 116.099 l
-500.667 95.453 l
-515.333 87.99 l
-530 90.836 l
+    <text pos="440.6341 174.5226" stroke="ink" type="label" halign="center" valign="center" size="small">22.5</text>
+    <text pos="440.6341 55" stroke="ink" type="label" halign="center" valign="center" size="normal">left</text>
+    <path stroke="blue" pen="hair" fill="blue">
+496.122 159.4382 m
+543.6829 159.4382 l
+543.6829 70 l
+496.122 70 l
+h
 </path>
-<text pos="310 174" stroke="black" type="label" halign="left" valign="center" size="footnote">new “right” vs. reference “right”</text>
-<text pos="530 51" stroke="black" type="label" halign="right" valign="center" size="footnote">band 16</text>
-<text pos="310 51" stroke="black" type="label" halign="left" valign="center" size="footnote">1</text>
-<text pos="420 36" stroke="accent" type="label" halign="center" valign="center" size="small">distance $d = 22$</text>
-<path stroke="signal" pen="heavier">
-150 195 m
-170 195 l
+    <text pos="519.9024 171.4382" stroke="ink" type="label" halign="center" valign="center" size="small">21.8</text>
+    <text pos="519.9024 55" stroke="ink" type="label" halign="center" valign="center" size="normal">right</text>
+    <path stroke="blue" pen="hair" fill="blue">
+575.3902 158.5659 m
+622.9512 158.5659 l
+622.9512 70 l
+575.3902 70 l
+h
 </path>
-<text pos="174 195" stroke="signal" type="label" halign="left" valign="center" size="footnote">new word</text>
-<path stroke="shifted" pen="heavier" dash="dashed">
-270 195 m
-290 195 l
+    <text pos="599.1707 170.5659" stroke="ink" type="label" halign="center" valign="center" size="small">21.5</text>
+    <text pos="599.1707 55" stroke="ink" type="label" halign="center" valign="center" size="normal">go</text>
+    <path stroke="blue" pen="hair" fill="blue">
+654.6585 167.0853 m
+702.2195 167.0853 l
+702.2195 70 l
+654.6585 70 l
+h
 </path>
-<text pos="294 195" stroke="shifted" type="label" halign="left" valign="center" size="footnote">reference</text>
-<text pos="280 8" stroke="gray" type="label" halign="center" valign="center" size="footnote">whole word: “right” is closer to “down” \textendash{} wrong</text>
-</page>
+    <text pos="678.439 179.0853" stroke="ink" type="label" halign="center" valign="center" size="small">23.6</text>
+    <text pos="678.439 55" stroke="ink" type="label" halign="center" valign="center" size="normal">stop</text>
+    <text pos="24 19" stroke="ink" type="label" halign="left" valign="center" size="normal">Test recording: right. The smallest error is not the correct word.</text>
+  </page>
 </ipe>

@@ -5,9 +5,11 @@
 Build four applications using the signal-processing concepts from LAB 1 & 2.
 Work independently. Open the current example folder in MATLAB; each has its
 own `+asp` package. Do not add all example folders to the MATLAB path.
-Complete the functions and experiment scripts, replacing intentional `error`
-statements. Run each `taskNN` script from its example folder. The scripts
-initialise their own data. Start audio playback at low volume.
+Follow the task table in each example README. Implement the listed functions
+in `+asp`; the provided experiment scripts load the data, call your functions
+and display the results. Run each script from its example folder. Change
+parameters and develop your own experiments as needed. Start audio playback
+at low volume.
 
 | Example | Application |
 |---|---|
@@ -16,8 +18,9 @@ initialise their own data. Start audio playback at low volume.
 | [3 — STFT and Inverse STFT](03_STFT/README.md) | Remove a changing interference tone |
 | [4 — Equalizer and Vocoder](04_EqualizerVocoder/README.md) | Shape sound with filters |
 
-Use the entire repository: the STFT and equalizer use the clarinet recording
-from LAB 1 & 2. Example 4 uses spectrograms to interpret the vocoder output;
+The STFT and equalizer use the shared [clarinet recording](files/aclarinet.mp3),
+an unchanged copy of the LAB 1 & 2 audio. Keep the whole `lab02-applications`
+folder together. Example 4 uses spectrograms to interpret the vocoder output;
 the vocoder itself is a time-domain filter bank.
 
 ## Submitting

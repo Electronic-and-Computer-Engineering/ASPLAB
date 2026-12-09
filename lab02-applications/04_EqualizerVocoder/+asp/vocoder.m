@@ -1,5 +1,5 @@
 function vy = vocoder(vVoice, vCarrier, dFs, vFc)
-% Combine channels and normalise the final result.
-    % TODO: Implement the mathematical model from the README.
-    error('Implement this function first.');
+% Student function: combine arbitrary numbers of channels; normalise once.
+    % TODO: Develop the complete vocoder using your single-channel function.
+    error('Implement asp.vocoder (Task 4b).');
 end

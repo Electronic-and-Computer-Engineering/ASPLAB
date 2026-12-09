@@ -1,5 +1,6 @@
 function [sWord, vD] = recognize(mF, cRefs, cWords)
-% Return the recognised label and one error per reference.
-    % TODO: Implement the mathematical model from the README.
-    error('Implement this function first.');
+% Student function: return the recognised label and one error per reference.
+% cRefs{i}: reference matrix, cWords{i}: corresponding character vector.
+    % TODO: Develop the classification algorithm from the error measure.
+    error('Implement asp.recognize (Task 3).');
 end

@@ -2,151 +2,188 @@
 
 # Example 2 — Speech Recognition
 
-Recognise a spoken word by comparing its spectral features with reference
-recordings. No neural network or training is needed.
+Build a word recogniser. Instead of comparing audio samples directly, describe
+words by their spectral energy distribution and compare these descriptions.
 
-<img src="media/blockDiagram.svg" alt="Word recogniser" width="100%">
+![Word recognition processing chain](media/blockDiagram.svg)
 
-**Data:** [`files/words`](files/words) contains 16 speakers (`s01`–`s16`),
-each with eight words and a separate reference (`_ref.wav`) and test
-(`_test.wav`) recording. All recordings use 16 kHz. Work in this example folder.
+## Start here
 
-## Tasks
+Open `lab02-applications/02_SpeechRecognition` as the MATLAB **Current Folder**.
+The recordings in [`files/words`](files/words) contain eight words from 16
+speakers, sampled at 16 kHz. Each word has separate reference and test files.
 
-| Task | Goal |
-|---|---|
-| [1](#task-1--inspect-the-recordings) | Compare two spoken words |
-| [2](#task-2--extract-a-fingerprint) | Describe the spectrum with 16 numbers |
-| [3](#task-3--recognise-a-word) | Develop a classifier |
-| [4](#task-4--extend-the-vocabulary) | Recognise eight words |
-| [5](#task-5--preserve-temporal-information) | Improve recognition with time segments |
+Implement only the functions listed below. The experiment scripts are complete.
+Run them in the Command Window, inspect the results and change parameters as
+needed. Remove the intentional `error` in each function you implement.
 
-## Task 1 — Inspect the recordings
+| Task | Implement in `+asp/` | Run |
+|---|---|---|
+| [1 — Inspect speech](#task-1--inspect-speech) | None | `task01` |
+| [2 — Fingerprint](#task-2--extract-a-fingerprint) | `fingerprint.m` (one part) | `task02` |
+| [3 — Classifier](#task-3--recognise-a-word) | `recognize.m` | `task03` |
+| [4 — Vocabulary](#task-4--extend-the-vocabulary) | None | `task04` |
+| [5 — Time segments](#task-5--preserve-temporal-information) | Extend `fingerprint.m` | `task05` |
 
-Speech contains silence and different sounds. The given `asp.trimWord`
-extracts a word using energy in 10 ms frames and a threshold 20 dB below
-the loudest frame. It joins nearby active regions.
+## Task 1 — Inspect speech
 
-<img src="media/trimming.svg" alt="Word extraction" width="100%">
-<img src="media/wordSpectrum.svg" alt="Power spectra of yes and no" width="100%">
+Run [`task01.m`](task01.m). It loads `yes_ref.wav` and `no_ref.wav` from
+speaker `s01`, removes surrounding silence using the given `asp.trimWord`,
+and displays the original signals, trimmed signals and spectra. Set
+`bPlay = true` to listen at low volume.
 
-**Experiment:** Complete [`task01.m`](task01.m). Listen to the reference
-recordings of `yes` and `no` from `s01`, plot their original and trimmed
-signals and compare their one-sided squared FFT magnitudes in dB using
-16384 FFT points. Use a small positive floor before the logarithm.
+![Speech activity and trimmed word](media/trimming.svg)
 
-**Discuss:** Which sound in `yes` produces strong high-frequency energy?
-Why is it useful to remove silence before comparison?
+![Spectral comparison of two words](media/wordSpectrum.svg)
+
+The trim function uses 10 ms frames and a threshold 20 dB below the strongest
+frame; it joins nearby active frames and retains the intervening samples.
+It returns a mono sample vector, not a feature vector. Spectra use 16384 FFT points. Which frequency ranges distinguish the
+words? Why is comparing samples directly problematic?
 
 ## Task 2 — Extract a fingerprint
 
-Instead of comparing thousands of FFT bins, group squared magnitudes into
-16 frequency bands. The band edges are 0 Hz followed by 16 logarithmically
-spaced values between 100 and 8000 Hz, inclusive.
-
-<img src="media/bands.svg" alt="Spectral band energies" width="100%">
-
-For a segment with FFT length $`L=16384`$, use its nonnegative frequencies
-$`f_k=kf_s/L`$, including Nyquist. For band $`b`$ with lower and upper edges
-$`e_b,e_{b+1}`$, define
-
-```math
-E_b=\sum_{k:e_b\le f_k<e_{b+1}}|X[k]|^2
-```
-
-Convert the energy shares to dB and centre the result:
-
-```math
-q_b=10\log_{10}\left(\frac{E_b}{\sum_{i=1}^{16}E_i}+10^{-4}\right),
-\qquad F_b=q_b-\frac{1}{16}\sum_{i=1}^{16}q_i
-```
-
-Assume nonzero energy in the retained bands. Normalising by total energy
-removes constant amplitude scaling; centring describes relative spectral shape.
-
-**Worked example:** Four illustrative bands have energies `[1 1 2 4]`.
-Their sum is 8. After normalisation, dB conversion and centring, the values
-are approximately `[-2.26 -2.26 0.75 3.76]` dB.
-
-**Implement** [`+asp/fingerprint.m`](+asp/fingerprint.m):
+**Implement** [`+asp/fingerprint.m`](+asp/fingerprint.m).
 
 ```matlab
-mF = asp.fingerprint(vw, dFs, iK)
+function mF = fingerprint(vw, dFs, iK)
 ```
 
-Return a 16-by-`iK` matrix. Begin with `iK = 1` (whole word); extend the
-function to multiple parts in Task 5. Use `fft`, `abs`, `sum` and `log10`.
+Start with `iK = 1`. The input `vw` is a trimmed mono recording; `dFs = 16000`.
+Return a column of 16 features (`mF`). For the supplied recordings, each
+segment is shorter than the FFT length. Reduce the squared FFT magnitudes
+to 16 band energies instead of comparing every bin.
 
-**Experiment:** Complete [`task02.m`](task02.m). Plot the fingerprints of
-`yes` and `no` with `bar`. Compare a recording with a scaled copy.
+Use the following notation:
 
-**Expected:** For `s01/yes_ref.wav`, first and last feature approximately
-−7.11 and 9.34 dB; mean approximately zero. Scaling a nonzero recording
-should not change its fingerprint except for rounding.
+| Symbol | Meaning |
+|---|---|
+| $`f_s`$ | Sampling frequency (`dFs`), 16000 Hz |
+| $`L`$ | FFT length, 16384 |
+| $`k`$ | Zero-based FFT bin index |
+| $`f_k`$ | Bin frequency in Hz |
+| $`X[k]`$ | Complex FFT coefficient of the trimmed signal or segment |
+| $`b`$ | Band index, 1 to 16 |
+| $`e_b`$ | Upper frequency edge of band b in Hz; $`e_0=0`$ |
+| $`E_b`$ | Sum of squared FFT magnitudes in band b |
+| $`q_b`$ | Relative band energy in dB |
+| $`F_b`$ | Mean-centred feature in dB, row b of `mF` |
+
+Use these 17 edges:
+
+```math
+e_0=0,\qquad e_b=100\cdot80^{(b-1)/15}\ \mathrm{Hz},\quad b=1,\ldots,16
+```
+
+![Logarithmically spaced band edges and 16 features](media/bands.svg)
+
+For each band, sum the squared magnitudes of the nonnegative-frequency bins
+inside it. Band 1 spans 0 to 100 Hz; the last edge is 8000 Hz.
+Use the lower edge inclusively and the upper edge exclusively. The final
+Nyquist bin is therefore excluded. The mathematical bin k corresponds to
+MATLAB index k+1.
+
+```math
+E_b=\sum_{k:e_{b-1}\le f_k<e_b}|X[k]|^2,\quad f_k=kf_s/L,\quad L=16384
+```
+
+Normalise the energies by their sum, convert to dB and subtract the mean:
+
+```math
+q_b=10\log_{10}\left(\frac{E_b}{\sum_{i=1}^{16}E_i}+10^{-4}\right)
+```
+
+```math
+F_b=q_b-\frac{1}{16}\sum_{i=1}^{16}q_i
+```
+
+The summation index $`i`$ runs over all 16 bands. The constant $`10^{-4}`$
+is a dimensionless floor added after normalisation, preventing a logarithm
+of zero. The same constant must be used for every band. Normalisation
+removes the effect of a constant nonzero amplitude scaling; mean subtraction
+centres the dB features around zero. For a zero-energy segment, return 16 zeros. MATLAB tools: `fft`, `abs`,
+`sum`, `log10`, `mean`; use the frequency-axis construction from the tuner.
+
+**Example:** For four illustrative energies `[1 1 2 4]`, the centred values
+are approximately `[-2.26 -2.26 0.75 3.76]` dB.
+
+**Run** [`task02.m`](task02.m). It plots both fingerprints and compares `yes`
+with a scaled copy. Expected: 16 values, mean near zero; `yes` first and last
+features approximately -7.11 and 9.34 dB. Scaling must not change the result.
 
 ## Task 3 — Recognise a word
 
-Compare the fingerprint of an unknown recording with a reference using
-this error measure (both matrices must have the same size; K is the
-number of time segments, initially one):
+Run [`task03.m`](task03.m) with `bClassify = false`. It creates three variables
+in the workspace: `mUnknown` (`yes_test.wav`), `mYes` and `mNo` (references).
+The script does not use your classifier in this mode.
+
+Calculate the two errors yourself in the Command Window or a script of your
+choice. Let $`F`$ be the unknown fingerprint (`mUnknown`) and $`R`$ one
+reference (`mYes` or `mNo`). Both have 16 rows (frequency bands) and
+$`K`$ columns (time segments; currently K = 1). $`F_{b,k}`$ and $`R_{b,k}`$
+are the features at band b and segment k, in dB. The scalar $`e(F,R)`$
+is their Euclidean distance; zero means identical features. Use:
 
 ```math
 e(F,R)=\sqrt{\sum_{b=1}^{16}\sum_{k=1}^{K}(F_{b,k}-R_{b,k})^2}
 ```
 
-A smaller error means a more similar fingerprint.
+![Unknown fingerprint compared with two references](media/compare.svg)
 
-<img src="media/compare.svg" alt="Comparing fingerprints of two words" width="100%">
+Expected: approximately 16 and 37 for the `yes` and `no` references.
+Which word is more similar? How can the decision be automated for any number
+of references?
 
-**Experiment:** In [`task03.m`](task03.m), manually load the two reference
-recordings and `yes_test.wav`, trim them, generate fingerprints and compute
-both errors. How would you decide which word was spoken?
-
-**Implement** [`+asp/recognize.m`](+asp/recognize.m):
+**Implement** [`+asp/recognize.m`](+asp/recognize.m).
 
 ```matlab
-[sWord, vD] = asp.recognize(mF, cRefs, cWords)
+function [sWord, vD] = recognize(mF, cRefs, cWords)
 ```
 
-Develop an algorithm for any number of references. `cRefs{i}` is one
-reference matrix and `cWords{i}` its label; return the recognised label and
-an error for every reference in the same order. Cell arrays use `{}` for
-accessing their contents. Call your function for both test words.
+`mF` is the unknown fingerprint. `cRefs{i}` is the i-th reference matrix;
+`cWords{i}` is its label. For example, `cWords = {'yes','no'}` and
+`cRefs = {mYes,mNo}`. All matrices have the same size. Return the recognised
+word (character vector) and a row vector `vD` with one error per reference,
+in the original order. Develop your own decision algorithm; do not assume two
+references or a particular number of columns.
 
-**Expected:** For the `s01` test word `yes`, errors of about 16 and 37 to
-`yes` and `no`, respectively. The recognised word is `yes`.
+Set `bClassify = true` in `task03.m` and rerun. Both test words should be
+classified correctly. The script displays the errors and predicted labels.
 
 ## Task 4 — Extend the vocabulary
 
-Use the same recognition function for eight words: `yes`, `no`, `up`,
-`down`, `left`, `right`, `go`, `stop`. The given `loadReferences` loads the
-reference fingerprints for a speaker; `testAll(cWords,iK)` evaluates each
-speaker's test recordings against that speaker's own references.
+Run [`task04.m`](task04.m). It uses the given `loadReferences` and `testAll`
+to evaluate two and eight words. Each test recording is compared only with
+that speaker's own reference recordings. The script also plots the eight
+errors for `s01/right_test.wav`.
 
-**Experiment:** Complete [`task04.m`](task04.m). Evaluate yes/no and all
-eight words, then classify `s01/right_test.wav` and plot its eight errors.
+![Ambiguity when comparing whole-word fingerprints](media/problem.svg)
 
-<img src="media/problem.svg" alt="A confused word" width="100%">
-
-**Expected:** 31/32 for yes/no, about 80/128 for all words. With one part,
-`right` may be confused with `down` (errors approximately 22 and 19).
-Why does a spectrum of the entire word lose information about sound order?
+Expected: about 31/32 and 80/128 correct, respectively. `right` may be mistaken
+for `down`. Why does a single whole-word fingerprint lose sound-order information?
 
 ## Task 5 — Preserve temporal information
 
-Divide the trimmed word into $`K`$ consecutive parts of equal length
-$`\lfloor N/K\rfloor`$ (discard any remainder). Compute the fingerprint of
-each part independently and store its 16 features in one column.
+**Extend** [`+asp/fingerprint.m`](+asp/fingerprint.m). The parameter `iK` now
+specifies the number of consecutive equal-length parts $`K`$. Let $`N`$
+be the number of samples in the trimmed input `vw`, and $`L_p`$ the
+number of samples per part (not the FFT length L):
 
-<img src="media/parts.svg" alt="Temporal fingerprint matrix" width="100%">
+```math
+L_p=\left\lfloor N/K\right\rfloor
+```
 
-**Implement:** Extend `asp.fingerprint` to support arbitrary positive `iK`
-with nonempty parts. The same error measure and classifier must work
-without changes for matrices of size 16-by-`iK`.
+Use a positive integer K with nonempty parts. Part 1 starts at the first
+sample; each subsequent part starts exactly $`L_p`$ samples later.
+Discard the remaining samples.
+Calculate one fingerprint per part and return
+one column per part in a 16-by-K matrix. Reuse your Task 2 calculation.
+`asp.recognize` must work unchanged.
 
-**Experiment:** Complete [`task05.m`](task05.m). Plot the 16-by-4 fingerprint
-of `yes` with `imagesc`. Evaluate $`K=1,2,4,8`$ for all three vocabularies and
-repeat the `right` classification at $`K=4`$.
+![Temporal segments and fingerprint matrix](media/parts.svg)
+
+Run [`task05.m`](task05.m). Compare the recognition counts and errors and
+inspect the 16-by-4 fingerprint. Reference counts for the supplied recordings:
 
 | K | Yes/no (32) | Down/right (32) | All words (128) |
 |---:|---:|---:|---:|
@@ -155,13 +192,11 @@ repeat the `right` classification at $`K=4`$.
 | 4 | 29 | 28 | 93 |
 | 8 | 27 | 25 | 90 |
 
-These are reference counts for the specified data and feature definition.
-
-**Discuss:** Why can additional parts make recognition worse? How would you
-extend the same classifier to multiple reference recordings per word from
-different speakers? Keep reference and test recordings separate.
+Why does increasing K not always improve recognition? Try other words or
+segment counts. As an extension, test multiple references per word from
+other speakers; keep test recordings out of the reference set.
 
 ## To document
 
-Submit your functions and scripts, spectra and fingerprints, recognition
-errors for the `right` example, recognition counts and interpretation.
+Submit your functions, representative spectra and fingerprints, the two
+manual errors, recognition counts and an explanation of the `right` example.

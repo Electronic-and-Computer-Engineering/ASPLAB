@@ -1,0 +1,344 @@
+<?xml version="1.0"?>
+<!DOCTYPE ipe SYSTEM "ipe.dtd">
+<ipe version="70218" creator="ASPLAB native vector source">
+  <ipestyle name="ASPLAB">
+    <layout paper="760 370" origin="0 0" frame="760 370" />
+    <preamble>\usepackage[T1]{fontenc}\renewcommand{\familydefault}{\sfdefault}</preamble>
+    <color name="ink" value="0.0902 0.1451 0.2" />
+    <color name="muted" value="0.2941 0.349 0.3922" />
+    <color name="grid" value="0.8431 0.8784 0.898" />
+    <color name="blue" value="0.0784 0.3529 0.5725" />
+    <color name="orange" value="0.7255 0.3647 0.0745" />
+    <color name="green" value="0.0824 0.502 0.3569" />
+    <color name="red" value="0.702 0.149 0.2" />
+    <color name="pale" value="0.9176 0.9529 0.9765" />
+    <color name="palegreen" value="0.9098 0.9569 0.9255" />
+    <color name="palered" value="0.9804 0.9137 0.9137" />
+    <color name="white" value="1 1 1" />
+    <color name="purple" value="0.4627 0.3255 0.651" />
+    <color name="black" value="0 0 0" />
+    <pen name="hair" value=".6" />
+    <pen name="normal" value="1.2" />
+    <pen name="bold" value="2.1" />
+    <textsize name="small" value="\fontsize{12}{15}\selectfont" />
+    <textsize name="normal" value="\fontsize{14}{17}\selectfont" />
+    <textsize name="medium" value="\fontsize{16}{19}\selectfont" />
+    <textsize name="heading" value="\fontsize{19}{22}\selectfont" />
+    <textstyle name="normal" begin="" end="" />
+  </ipestyle>
+  <page>
+    <layer name="alpha" />
+    <view layers="alpha" active="alpha" />
+    <path stroke="white" pen="hair" fill="white">
+0 370 m
+760 370 l
+760 0 l
+0 0 l
+h
+</path>
+    <text pos="24 348" stroke="ink" type="label" halign="left" valign="center" size="heading">Inverse STFT: add frames, then divide by the window sum</text>
+    <text pos="24 292" stroke="ink" type="label" halign="left" valign="center" size="normal">Padded index</text>
+    <text pos="239 292" stroke="ink" type="label" halign="center" valign="center" size="normal">5</text>
+    <path stroke="grid" pen="hair" fill="palegreen">
+200 277 m
+278 277 l
+278 251 l
+200 251 l
+h
+</path>
+    <text pos="239 264" stroke="ink" type="label" halign="center" valign="center" size="normal">1</text>
+    <text pos="317 292" stroke="ink" type="label" halign="center" valign="center" size="normal">6</text>
+    <path stroke="grid" pen="hair" fill="palegreen">
+278 277 m
+356 277 l
+356 251 l
+278 251 l
+h
+</path>
+    <text pos="317 264" stroke="ink" type="label" halign="center" valign="center" size="normal">2</text>
+    <text pos="395 292" stroke="ink" type="label" halign="center" valign="center" size="normal">7</text>
+    <path stroke="grid" pen="hair" fill="palegreen">
+356 277 m
+434 277 l
+434 251 l
+356 251 l
+h
+</path>
+    <text pos="395 264" stroke="ink" type="label" halign="center" valign="center" size="normal">3</text>
+    <text pos="473 292" stroke="ink" type="label" halign="center" valign="center" size="normal">8</text>
+    <path stroke="grid" pen="hair" fill="palegreen">
+434 277 m
+512 277 l
+512 251 l
+434 251 l
+h
+</path>
+    <text pos="473 264" stroke="ink" type="label" halign="center" valign="center" size="normal">4</text>
+    <text pos="551 292" stroke="ink" type="label" halign="center" valign="center" size="normal">9</text>
+    <path stroke="grid" pen="hair" fill="palegreen">
+512 277 m
+590 277 l
+590 251 l
+512 251 l
+h
+</path>
+    <text pos="551 264" stroke="ink" type="label" halign="center" valign="center" size="normal">5</text>
+    <text pos="629 292" stroke="ink" type="label" halign="center" valign="center" size="normal">10</text>
+    <path stroke="grid" pen="hair" fill="palegreen">
+590 277 m
+668 277 l
+668 251 l
+590 251 l
+h
+</path>
+    <text pos="629 264" stroke="ink" type="label" halign="center" valign="center" size="normal">6</text>
+    <text pos="24 264" stroke="ink" type="label" halign="left" valign="center" size="normal">Original samples</text>
+    <text pos="24 229" stroke="ink" type="label" halign="left" valign="center" size="small">IFFT frame 2</text>
+    <path stroke="blue" pen="hair" fill="pale">
+200 242 m
+278 242 l
+278 216 l
+200 216 l
+h
+</path>
+    <text pos="239 229" stroke="ink" type="label" halign="center" valign="center" size="normal">1</text>
+    <path stroke="blue" pen="hair" fill="pale">
+278 242 m
+356 242 l
+356 216 l
+278 216 l
+h
+</path>
+    <text pos="317 229" stroke="ink" type="label" halign="center" valign="center" size="normal">2</text>
+    <text pos="24 197" stroke="ink" type="label" halign="left" valign="center" size="small">IFFT frame 3</text>
+    <path stroke="blue" pen="hair" fill="pale">
+200 210 m
+278 210 l
+278 184 l
+200 184 l
+h
+</path>
+    <text pos="239 197" stroke="ink" type="label" halign="center" valign="center" size="normal">1</text>
+    <path stroke="blue" pen="hair" fill="pale">
+278 210 m
+356 210 l
+356 184 l
+278 184 l
+h
+</path>
+    <text pos="317 197" stroke="ink" type="label" halign="center" valign="center" size="normal">2</text>
+    <path stroke="blue" pen="hair" fill="pale">
+356 210 m
+434 210 l
+434 184 l
+356 184 l
+h
+</path>
+    <text pos="395 197" stroke="ink" type="label" halign="center" valign="center" size="normal">3</text>
+    <path stroke="blue" pen="hair" fill="pale">
+434 210 m
+512 210 l
+512 184 l
+434 184 l
+h
+</path>
+    <text pos="473 197" stroke="ink" type="label" halign="center" valign="center" size="normal">4</text>
+    <text pos="24 165" stroke="ink" type="label" halign="left" valign="center" size="small">IFFT frame 4</text>
+    <path stroke="blue" pen="hair" fill="pale">
+356 178 m
+434 178 l
+434 152 l
+356 152 l
+h
+</path>
+    <text pos="395 165" stroke="ink" type="label" halign="center" valign="center" size="normal">3</text>
+    <path stroke="blue" pen="hair" fill="pale">
+434 178 m
+512 178 l
+512 152 l
+434 152 l
+h
+</path>
+    <text pos="473 165" stroke="ink" type="label" halign="center" valign="center" size="normal">4</text>
+    <path stroke="blue" pen="hair" fill="pale">
+512 178 m
+590 178 l
+590 152 l
+512 152 l
+h
+</path>
+    <text pos="551 165" stroke="ink" type="label" halign="center" valign="center" size="normal">5</text>
+    <path stroke="blue" pen="hair" fill="pale">
+590 178 m
+668 178 l
+668 152 l
+590 152 l
+h
+</path>
+    <text pos="629 165" stroke="ink" type="label" halign="center" valign="center" size="normal">6</text>
+    <text pos="24 133" stroke="ink" type="label" halign="left" valign="center" size="small">IFFT frame 5</text>
+    <path stroke="blue" pen="hair" fill="pale">
+512 146 m
+590 146 l
+590 120 l
+512 120 l
+h
+</path>
+    <text pos="551 133" stroke="ink" type="label" halign="center" valign="center" size="normal">5</text>
+    <path stroke="blue" pen="hair" fill="pale">
+590 146 m
+668 146 l
+668 120 l
+590 120 l
+h
+</path>
+    <text pos="629 133" stroke="ink" type="label" halign="center" valign="center" size="normal">6</text>
+    <text pos="24 97" stroke="ink" type="label" halign="left" valign="center" size="normal">Sum s</text>
+    <path stroke="grid" pen="hair" fill="pale">
+200 110 m
+278 110 l
+278 84 l
+200 84 l
+h
+</path>
+    <text pos="239 97" stroke="ink" type="label" halign="center" valign="center" size="normal">2</text>
+    <path stroke="grid" pen="hair" fill="pale">
+278 110 m
+356 110 l
+356 84 l
+278 84 l
+h
+</path>
+    <text pos="317 97" stroke="ink" type="label" halign="center" valign="center" size="normal">4</text>
+    <path stroke="grid" pen="hair" fill="pale">
+356 110 m
+434 110 l
+434 84 l
+356 84 l
+h
+</path>
+    <text pos="395 97" stroke="ink" type="label" halign="center" valign="center" size="normal">6</text>
+    <path stroke="grid" pen="hair" fill="pale">
+434 110 m
+512 110 l
+512 84 l
+434 84 l
+h
+</path>
+    <text pos="473 97" stroke="ink" type="label" halign="center" valign="center" size="normal">8</text>
+    <path stroke="grid" pen="hair" fill="pale">
+512 110 m
+590 110 l
+590 84 l
+512 84 l
+h
+</path>
+    <text pos="551 97" stroke="ink" type="label" halign="center" valign="center" size="normal">10</text>
+    <path stroke="grid" pen="hair" fill="pale">
+590 110 m
+668 110 l
+668 84 l
+590 84 l
+h
+</path>
+    <text pos="629 97" stroke="ink" type="label" halign="center" valign="center" size="normal">12</text>
+    <text pos="24 67" stroke="ink" type="label" halign="left" valign="center" size="normal">Window sum a</text>
+    <path stroke="grid" pen="hair" fill="palered">
+200 80 m
+278 80 l
+278 54 l
+200 54 l
+h
+</path>
+    <text pos="239 67" stroke="ink" type="label" halign="center" valign="center" size="normal">2</text>
+    <path stroke="grid" pen="hair" fill="palered">
+278 80 m
+356 80 l
+356 54 l
+278 54 l
+h
+</path>
+    <text pos="317 67" stroke="ink" type="label" halign="center" valign="center" size="normal">2</text>
+    <path stroke="grid" pen="hair" fill="palered">
+356 80 m
+434 80 l
+434 54 l
+356 54 l
+h
+</path>
+    <text pos="395 67" stroke="ink" type="label" halign="center" valign="center" size="normal">2</text>
+    <path stroke="grid" pen="hair" fill="palered">
+434 80 m
+512 80 l
+512 54 l
+434 54 l
+h
+</path>
+    <text pos="473 67" stroke="ink" type="label" halign="center" valign="center" size="normal">2</text>
+    <path stroke="grid" pen="hair" fill="palered">
+512 80 m
+590 80 l
+590 54 l
+512 54 l
+h
+</path>
+    <text pos="551 67" stroke="ink" type="label" halign="center" valign="center" size="normal">2</text>
+    <path stroke="grid" pen="hair" fill="palered">
+590 80 m
+668 80 l
+668 54 l
+590 54 l
+h
+</path>
+    <text pos="629 67" stroke="ink" type="label" halign="center" valign="center" size="normal">2</text>
+    <text pos="24 37" stroke="ink" type="label" halign="left" valign="center" size="normal">Reconstructed s/a</text>
+    <path stroke="grid" pen="hair" fill="palegreen">
+200 50 m
+278 50 l
+278 24 l
+200 24 l
+h
+</path>
+    <text pos="239 37" stroke="ink" type="label" halign="center" valign="center" size="normal">1</text>
+    <path stroke="grid" pen="hair" fill="palegreen">
+278 50 m
+356 50 l
+356 24 l
+278 24 l
+h
+</path>
+    <text pos="317 37" stroke="ink" type="label" halign="center" valign="center" size="normal">2</text>
+    <path stroke="grid" pen="hair" fill="palegreen">
+356 50 m
+434 50 l
+434 24 l
+356 24 l
+h
+</path>
+    <text pos="395 37" stroke="ink" type="label" halign="center" valign="center" size="normal">3</text>
+    <path stroke="grid" pen="hair" fill="palegreen">
+434 50 m
+512 50 l
+512 24 l
+434 24 l
+h
+</path>
+    <text pos="473 37" stroke="ink" type="label" halign="center" valign="center" size="normal">4</text>
+    <path stroke="grid" pen="hair" fill="palegreen">
+512 50 m
+590 50 l
+590 24 l
+512 24 l
+h
+</path>
+    <text pos="551 37" stroke="ink" type="label" halign="center" valign="center" size="normal">5</text>
+    <path stroke="grid" pen="hair" fill="palegreen">
+590 50 m
+668 50 l
+668 24 l
+590 24 l
+h
+</path>
+    <text pos="629 37" stroke="ink" type="label" halign="center" valign="center" size="normal">6</text>
+  </page>
+</ipe>

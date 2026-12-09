@@ -1,5 +1,6 @@
 function mX = removeWhistle(mX, vf, dFlo, dFhi, iK)
-% Remove the interference in each frame while preserving symmetry.
-    % TODO: Implement the mathematical model from the README.
-    error('Implement this function first.');
+% Student function: remove one spectral neighbourhood per column.
+% Preserve conjugate symmetry and the size of the full FFT matrix.
+    % TODO: Implement the interference removal described in the README.
+    error('Implement asp.removeWhistle (Task 3).');
 end

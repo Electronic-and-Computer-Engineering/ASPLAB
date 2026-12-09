@@ -1,452 +1,497 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<ipe version="70218" creator="Ipe 7.2.28">
-<info created="D:20261202120000" modified="D:20261202120000" />
-<ipestyle name="asp">
-<symbol name="arrow/normal(spx)">
-<path stroke="sym-stroke" fill="sym-stroke" pen="sym-pen">
-0 0 m
--1 0.333 l
--1 -0.333 l
+<?xml version="1.0"?>
+<!DOCTYPE ipe SYSTEM "ipe.dtd">
+<ipe version="70218" creator="ASPLAB native vector source">
+  <ipestyle name="ASPLAB">
+    <layout paper="760 335" origin="0 0" frame="760 335" />
+    <preamble>\usepackage[T1]{fontenc}\renewcommand{\familydefault}{\sfdefault}</preamble>
+    <color name="ink" value="0.0902 0.1451 0.2" />
+    <color name="muted" value="0.2941 0.349 0.3922" />
+    <color name="grid" value="0.8431 0.8784 0.898" />
+    <color name="blue" value="0.0784 0.3529 0.5725" />
+    <color name="orange" value="0.7255 0.3647 0.0745" />
+    <color name="green" value="0.0824 0.502 0.3569" />
+    <color name="red" value="0.702 0.149 0.2" />
+    <color name="pale" value="0.9176 0.9529 0.9765" />
+    <color name="palegreen" value="0.9098 0.9569 0.9255" />
+    <color name="palered" value="0.9804 0.9137 0.9137" />
+    <color name="white" value="1 1 1" />
+    <color name="purple" value="0.4627 0.3255 0.651" />
+    <color name="black" value="0 0 0" />
+    <pen name="hair" value=".6" />
+    <pen name="normal" value="1.2" />
+    <pen name="bold" value="2.1" />
+    <textsize name="small" value="\fontsize{12}{15}\selectfont" />
+    <textsize name="normal" value="\fontsize{14}{17}\selectfont" />
+    <textsize name="medium" value="\fontsize{16}{19}\selectfont" />
+    <textsize name="heading" value="\fontsize{19}{22}\selectfont" />
+    <textstyle name="normal" begin="" end="" />
+  </ipestyle>
+  <page>
+    <layer name="alpha" />
+    <view layers="alpha" active="alpha" />
+    <path stroke="white" pen="hair" fill="white">
+0 335 m
+760 335 l
+760 0 l
+0 0 l
 h
 </path>
-</symbol>
-<arrowsize name="normal" value="7" />
-<arrowsize name="small" value="5" />
-<color name="black" value="0" />
-<color name="white" value="1" />
-<color name="gray" value="0.5" />
-<color name="lightgray" value="0.85" />
-<color name="boxfill" value="0.796 0.886 0.929" />
-<color name="signal" value="0.12 0.39 0.66" />
-<color name="shifted" value="0.85 0.40 0.10" />
-<color name="accent" value="0.80 0.15 0.15" />
-<color name="good" value="0.13 0.55 0.25" />
-<color name="shade" value="0.93 0.93 0.93" />
-<color name="okfill" value="0.8 0.91 0.87" />
-<dashstyle name="dashed" value="[3] 0" />
-<dashstyle name="dotted" value="[1 2] 0" />
-<opacity name="opaque" value="1" />
-<pen name="thin" value="0.3" />
-<pen name="normal" value="0.4" />
-<pen name="heavier" value="0.8" />
-<pen name="fat" value="1.2" />
-<textsize name="tiny" value="\footnotesize" />
-<textsize name="footnote" value="\small" />
-<textsize name="small" value="\normalsize" />
-<textsize name="normal" value="\normalsize" />
-<textsize name="large" value="\large" />
-<textsize name="Large" value="\Large" />
-<textsize name="huge" value="\huge" />
-<textstyle name="normal" begin="" end="" />
-<preamble>\usepackage[utf8]{inputenc}\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{amsmath}\usepackage{amssymb}\renewcommand{\familydefault}{\sfdefault}</preamble>
-<layout paper="620 230" origin="0 0" frame="620 230" />
-</ipestyle>
-<page>
-<layer name="alpha" />
-<view layers="alpha" active="alpha" />
-<path stroke="white" fill="white">
-0 0 m
-620 0 l
-620 230 l
-0 230 l
-h
-</path><path stroke="signal" pen="heavier">
-51.099 50 m
-51.099 110.329 l
-</path>
-<path stroke="signal" pen="heavier">
-54.329 50 m
-54.329 114.012 l
-</path>
-<path stroke="signal" pen="heavier">
-57.559 50 m
-57.559 119.568 l
-</path>
-<path stroke="signal" pen="heavier">
-60.789 50 m
-60.789 116.726 l
-</path>
-<path stroke="signal" pen="heavier">
-64.019 50 m
-64.019 115.843 l
-</path>
-<path stroke="signal" pen="heavier">
-67.249 50 m
-67.249 116.488 l
-</path>
-<path stroke="signal" pen="heavier">
-70.479 50 m
-70.479 117.104 l
-</path>
-<path stroke="signal" pen="heavier">
-73.708 50 m
-73.708 117.719 l
-</path>
-<path stroke="signal" pen="heavier">
-76.938 50 m
-76.938 117.574 l
-</path>
-<path stroke="signal" pen="heavier">
-80.168 50 m
-80.168 117.731 l
-</path>
-<path stroke="signal" pen="heavier">
-83.398 50 m
-83.398 118.69 l
-</path>
-<path stroke="signal" pen="heavier">
-86.628 50 m
-86.628 118.902 l
-</path>
-<path stroke="signal" pen="heavier">
-89.858 50 m
-89.858 113.378 l
-</path>
-<path stroke="signal" pen="heavier">
-93.088 50 m
-93.088 120.157 l
-</path>
-<path stroke="signal" pen="heavier">
-96.318 50 m
-96.318 120.478 l
-</path>
-<path stroke="signal" pen="heavier">
-99.548 50 m
-99.548 120.284 l
-</path>
-<path stroke="signal" pen="heavier">
-102.778 50 m
-102.778 122.849 l
-</path>
-<path stroke="signal" pen="heavier">
-106.008 50 m
-106.008 122.153 l
-</path>
-<path stroke="signal" pen="heavier">
-109.238 50 m
-109.238 123.177 l
-</path>
-<path stroke="signal" pen="heavier">
-112.468 50 m
-112.468 123.827 l
-</path>
-<path stroke="signal" pen="heavier">
-115.698 50 m
-115.698 125.282 l
-</path>
-<path stroke="signal" pen="heavier">
-118.928 50 m
-118.928 126.806 l
-</path>
-<path stroke="signal" pen="heavier">
-122.158 50 m
-122.158 128.131 l
-</path>
-<path stroke="signal" pen="heavier">
-125.388 50 m
-125.388 127.969 l
-</path>
-<path stroke="signal" pen="heavier">
-128.618 50 m
-128.618 129.139 l
-</path>
-<path stroke="signal" pen="heavier">
-131.848 50 m
-131.848 130.796 l
-</path>
-<path stroke="signal" pen="heavier">
-135.078 50 m
-135.078 133.119 l
-</path>
-<path stroke="signal" pen="heavier">
-138.308 50 m
-138.308 135.435 l
-</path>
-<path stroke="signal" pen="heavier">
-141.538 50 m
-141.538 138.02 l
-</path>
-<path stroke="signal" pen="heavier">
-144.768 50 m
-144.768 141.496 l
-</path>
-<path stroke="accent" pen="heavier">
-147.998 50 m
-147.998 145.847 l
-</path>
-<path stroke="accent" pen="heavier">
-151.228 50 m
-151.228 152.616 l
-</path>
-<path stroke="accent" pen="heavier">
-154.458 50 m
-154.458 164.429 l
-</path>
-<path stroke="accent" pen="heavier">
-157.688 50 m
-157.688 175.301 l
-</path>
-<path stroke="accent" pen="heavier">
-160.918 50 m
-160.918 157.392 l
-</path>
-<path stroke="accent" pen="heavier">
-164.148 50 m
-164.148 148.51 l
-</path>
-<path stroke="accent" pen="heavier">
-167.378 50 m
-167.378 143.279 l
-</path>
-<path stroke="signal" pen="heavier">
-170.608 50 m
-170.608 139.519 l
-</path>
-<path stroke="signal" pen="heavier">
-173.838 50 m
-173.838 136.648 l
-</path>
-<path stroke="signal" pen="heavier">
-177.068 50 m
-177.068 134.273 l
-</path>
-<path stroke="signal" pen="heavier">
-180.298 50 m
-180.298 132.389 l
-</path>
-<path stroke="signal" pen="heavier">
-183.528 50 m
-183.528 130.423 l
-</path>
-<path stroke="signal" pen="heavier">
-186.758 50 m
-186.758 128.771 l
-</path>
-<path stroke="signal" pen="heavier">
-189.988 50 m
-189.988 128.065 l
-</path>
-<path stroke="signal" pen="heavier">
-193.218 50 m
-193.218 126.443 l
-</path>
-<path stroke="signal" pen="heavier">
-196.448 50 m
-196.448 125.257 l
-</path>
-<path stroke="signal" pen="heavier">
-199.678 50 m
-199.678 124.405 l
-</path>
-<path stroke="signal" pen="heavier">
-202.908 50 m
-202.908 123.454 l
-</path>
-<path stroke="signal" pen="heavier">
-206.138 50 m
-206.138 122.343 l
-</path>
-<path stroke="signal" pen="heavier">
-209.368 50 m
-209.368 121.506 l
-</path>
-<path stroke="signal" pen="heavier">
-212.598 50 m
-212.598 120.922 l
-</path>
-<path stroke="signal" pen="heavier">
-215.828 50 m
-215.828 119.86 l
-</path>
-<path stroke="signal" pen="heavier">
-219.058 50 m
-219.058 118.654 l
-</path>
-<path stroke="signal" pen="heavier">
-222.288 50 m
-222.288 119.601 l
-</path>
-<path stroke="signal" pen="heavier">
-225.518 50 m
-225.518 118.294 l
-</path>
-<path stroke="signal" pen="heavier">
-228.748 50 m
-228.748 117.652 l
-</path>
-<path stroke="signal" pen="heavier">
-231.978 50 m
-231.978 117.006 l
-</path>
-<path stroke="signal" pen="heavier">
-235.208 50 m
-235.208 116.464 l
-</path>
-<path stroke="signal" pen="heavier">
-238.438 50 m
-238.438 115.957 l
-</path>
-<path stroke="signal" pen="heavier">
-241.667 50 m
-241.667 115.489 l
-</path>
-<path stroke="signal" pen="heavier">
-244.897 50 m
-244.897 114.991 l
-</path>
-<path stroke="signal" pen="heavier">
-248.127 50 m
-248.127 114.397 l
-</path>
-<path stroke="signal" pen="heavier">
-251.357 50 m
-251.357 114.193 l
-</path>
-<path stroke="signal" pen="heavier">
-254.587 50 m
-254.587 113.822 l
-</path>
-<path stroke="signal" pen="heavier">
-257.817 50 m
-257.817 113.356 l
-</path>
-<path stroke="signal" pen="heavier">
-261.047 50 m
-261.047 112.395 l
-</path>
-<path stroke="signal" pen="heavier">
-264.277 50 m
-264.277 112.389 l
-</path>
-<path stroke="signal" pen="heavier">
-267.507 50 m
-267.507 112.043 l
-</path>
-<path stroke="signal" pen="heavier">
-270.737 50 m
-270.737 111.537 l
-</path>
-<path stroke="signal" pen="heavier">
-273.967 50 m
-273.967 111.038 l
-</path>
-<path stroke="signal" pen="heavier">
-277.197 50 m
-277.197 111 l
-</path>
-<path stroke="signal" pen="heavier">
-280.427 50 m
-280.427 110.346 l
-</path>
-<path stroke="signal" pen="heavier">
-283.657 50 m
-283.657 110.19 l
-</path>
-<path stroke="signal" pen="heavier">
-286.887 50 m
-286.887 109.926 l
-</path>
-<path stroke="signal" pen="heavier">
-290.117 50 m
-290.117 109.838 l
-</path>
-<path stroke="signal" pen="heavier">
-293.347 50 m
-293.347 109.365 l
-</path>
-<path stroke="signal" pen="heavier">
-296.577 50 m
-296.577 109.237 l
-</path>
-<path stroke="signal" pen="heavier">
-299.807 50 m
-299.807 108.514 l
-</path>
-<path stroke="signal" pen="heavier">
-303.037 50 m
-303.037 108.682 l
-</path>
-<path stroke="signal" pen="heavier">
-306.267 50 m
-306.267 108.249 l
-</path>
-<path stroke="signal" pen="heavier">
-309.497 50 m
-309.497 108.027 l
-</path>
-<path stroke="signal" pen="heavier">
-312.727 50 m
-312.727 107.727 l
-</path>
-<path stroke="signal" pen="heavier">
-315.957 50 m
-315.957 107.51 l
-</path>
-<path stroke="signal" pen="heavier">
-319.187 50 m
-319.187 107.531 l
-</path>
-<path stroke="signal" pen="heavier">
-322.417 50 m
-322.417 106.914 l
-</path>
-<path stroke="signal" pen="heavier">
-325.647 50 m
-325.647 106.669 l
-</path>
-<path stroke="signal" pen="heavier">
-328.877 50 m
-328.877 106.236 l
-</path>
-<path stroke="signal" pen="heavier">
-332.107 50 m
-332.107 106.364 l
-</path>
-<path stroke="signal" pen="heavier">
-335.337 50 m
-335.337 106.417 l
-</path>
-<path stroke="signal" pen="heavier">
-338.567 50 m
-338.567 106.094 l
-</path>
-<path stroke="signal" pen="heavier">
-341.797 50 m
-341.797 105.806 l
-</path>
-<path stroke="signal" pen="heavier">
-345.027 50 m
-345.027 105.447 l
-</path>
-<path stroke="signal" pen="heavier">
-348.257 50 m
-348.257 105.242 l
-</path>
-<path stroke="accent" pen="normal" dash="dashed">
-144.998 50 m
-170.378 50 l
-170.378 180 l
-144.998 180 l
+    <text pos="24 313" stroke="ink" type="label" halign="left" valign="center" size="heading">Remove the strongest spectral neighbourhood in each frame</text>
+    <path stroke="grid" pen="hair">
+74 80 m
+724 80 l
+</path>
+    <text pos="65 80" stroke="ink" type="label" halign="right" valign="center" size="small">-90</text>
+    <path stroke="grid" pen="hair">
+74 129.3333 m
+724 129.3333 l
+</path>
+    <text pos="65 129.3333" stroke="ink" type="label" halign="right" valign="center" size="small">-70</text>
+    <path stroke="grid" pen="hair">
+74 178.6667 m
+724 178.6667 l
+</path>
+    <text pos="65 178.6667" stroke="ink" type="label" halign="right" valign="center" size="small">-50</text>
+    <path stroke="grid" pen="hair">
+74 228 m
+724 228 l
+</path>
+    <text pos="65 228" stroke="ink" type="label" halign="right" valign="center" size="small">-30</text>
+    <path stroke="grid" pen="hair">
+74 265 m
+74 80 l
+</path>
+    <text pos="74 65" stroke="ink" type="label" halign="center" valign="center" size="small">3</text>
+    <path stroke="grid" pen="hair">
+155.25 265 m
+155.25 80 l
+</path>
+    <text pos="155.25 65" stroke="ink" type="label" halign="center" valign="center" size="small">3.5</text>
+    <path stroke="grid" pen="hair">
+236.5 265 m
+236.5 80 l
+</path>
+    <text pos="236.5 65" stroke="ink" type="label" halign="center" valign="center" size="small">4</text>
+    <path stroke="grid" pen="hair">
+317.75 265 m
+317.75 80 l
+</path>
+    <text pos="317.75 65" stroke="ink" type="label" halign="center" valign="center" size="small">4.5</text>
+    <path stroke="grid" pen="hair">
+399 265 m
+399 80 l
+</path>
+    <text pos="399 65" stroke="ink" type="label" halign="center" valign="center" size="small">5</text>
+    <path stroke="grid" pen="hair">
+480.25 265 m
+480.25 80 l
+</path>
+    <text pos="480.25 65" stroke="ink" type="label" halign="center" valign="center" size="small">5.5</text>
+    <path stroke="grid" pen="hair">
+561.5 265 m
+561.5 80 l
+</path>
+    <text pos="561.5 65" stroke="ink" type="label" halign="center" valign="center" size="small">6</text>
+    <path stroke="grid" pen="hair">
+642.75 265 m
+642.75 80 l
+</path>
+    <text pos="642.75 65" stroke="ink" type="label" halign="center" valign="center" size="small">6.5</text>
+    <path stroke="grid" pen="hair">
+724 265 m
+724 80 l
+</path>
+    <text pos="724 65" stroke="ink" type="label" halign="center" valign="center" size="small">7</text>
+    <path stroke="ink" pen="normal">
+74 265 m
+74 80 l
+</path>
+    <path stroke="ink" pen="normal">
+74 80 m
+724 80 l
+</path>
+    <text pos="74 279" stroke="ink" type="label" halign="left" valign="center" size="normal">Magnitude / dB</text>
+    <text pos="399 46" stroke="ink" type="label" halign="center" valign="center" size="normal">Frequency / kHz</text>
+    <path stroke="grid" pen="hair" fill="pale">
+155.25 265 m
+642.75 265 l
+642.75 80 l
+155.25 80 l
 h
 </path>
-<text pos="157.688 192" stroke="accent" type="label" halign="center" valign="center" size="footnote">strongest bin $\pm 3$: set to 0</text>
-<text pos="44 175.301" stroke="black" type="label" halign="right" valign="center" size="footnote">0</text>
-<text pos="44 112.651" stroke="black" type="label" halign="right" valign="center" size="footnote">-40</text>
-<text pos="44 50" stroke="black" type="label" halign="right" valign="center" size="footnote">-80</text>
-<text pos="44 192" stroke="black" type="label" halign="right" valign="center" size="footnote">dB</text>
-<text pos="50 41" stroke="black" type="label" halign="center" valign="center" size="footnote">3</text>
-<text pos="125 41" stroke="black" type="label" halign="center" valign="center" size="footnote">4</text>
-<text pos="200 41" stroke="black" type="label" halign="center" valign="center" size="footnote">5</text>
-<text pos="275 41" stroke="black" type="label" halign="center" valign="center" size="footnote">6</text>
-<text pos="350 41" stroke="black" type="label" halign="center" valign="center" size="footnote">7</text>
-<text pos="350 28" stroke="black" type="label" halign="right" valign="center" size="footnote">$f$ / kHz</text>
-<text pos="200 205" stroke="black" type="label" halign="center" valign="center" size="footnote">in every frame (here at 3 s): find the whistle, remove it</text>
-<text pos="470 160" stroke="black" type="label" halign="center" valign="center" size="footnote">search only between</text>
-<text pos="470 146" stroke="black" type="label" halign="center" valign="center" size="footnote">3.5 and 6.5 kHz:</text>
-<text pos="470 126" stroke="black" type="label" halign="center" valign="center" size="footnote">there the whistle is</text>
-<text pos="470 112" stroke="black" type="label" halign="center" valign="center" size="footnote">louder than the clarinet</text>
-<text pos="470 80" stroke="black" type="label" halign="center" valign="center" size="footnote">do the same for the</text>
-<text pos="470 66" stroke="black" type="label" halign="center" valign="center" size="footnote">mirror above $f_s/2$</text>
-<text pos="310 10" stroke="gray" type="label" halign="center" valign="center" size="footnote">the change happens in the spectrum, frame by frame</text>
-</page>
+    <path stroke="blue" pen="normal">
+76.3804 80 m
+76.3804 131.836 l
+</path>
+    <path stroke="blue" pen="normal">
+83.3787 80 m
+83.3787 137.6468 l
+</path>
+    <path stroke="blue" pen="normal">
+90.377 80 m
+90.377 146.3834 l
+</path>
+    <path stroke="blue" pen="normal">
+97.3752 80 m
+97.3752 141.9224 l
+</path>
+    <path stroke="blue" pen="normal">
+104.3735 80 m
+104.3735 140.5313 l
+</path>
+    <path stroke="blue" pen="normal">
+111.3718 80 m
+111.3718 141.5355 l
+</path>
+    <path stroke="blue" pen="normal">
+118.3701 80 m
+118.3701 142.5062 l
+</path>
+    <path stroke="blue" pen="normal">
+125.3684 80 m
+125.3684 143.482 l
+</path>
+    <path stroke="blue" pen="normal">
+132.3667 80 m
+132.3667 143.2533 l
+</path>
+    <path stroke="blue" pen="normal">
+139.365 80 m
+139.365 143.5119 l
+</path>
+    <path stroke="blue" pen="normal">
+146.3633 80 m
+146.3633 145.0025 l
+</path>
+    <path stroke="blue" pen="normal">
+153.3616 80 m
+153.3616 145.3402 l
+</path>
+    <path stroke="blue" pen="normal">
+160.3599 80 m
+160.3599 136.6636 l
+</path>
+    <path stroke="blue" pen="normal">
+167.3582 80 m
+167.3582 147.3136 l
+</path>
+    <path stroke="blue" pen="normal">
+174.3564 80 m
+174.3564 147.8178 l
+</path>
+    <path stroke="blue" pen="normal">
+181.3547 80 m
+181.3547 147.5224 l
+</path>
+    <path stroke="blue" pen="normal">
+188.353 80 m
+188.353 151.5438 l
+</path>
+    <path stroke="blue" pen="normal">
+195.3513 80 m
+195.3513 150.4586 l
+</path>
+    <path stroke="blue" pen="normal">
+202.3496 80 m
+202.3496 152.0646 l
+</path>
+    <path stroke="blue" pen="normal">
+209.3479 80 m
+209.3479 153.0969 l
+</path>
+    <path stroke="blue" pen="normal">
+216.3462 80 m
+216.3462 155.3903 l
+</path>
+    <path stroke="blue" pen="normal">
+223.3445 80 m
+223.3445 157.7864 l
+</path>
+    <path stroke="blue" pen="normal">
+230.3428 80 m
+230.3428 159.8814 l
+</path>
+    <path stroke="blue" pen="normal">
+237.3411 80 m
+237.3411 159.6251 l
+</path>
+    <path stroke="blue" pen="normal">
+244.3394 80 m
+244.3394 161.4617 l
+</path>
+    <path stroke="blue" pen="normal">
+251.3376 80 m
+251.3376 164.0725 l
+</path>
+    <path stroke="blue" pen="normal">
+258.3359 80 m
+258.3359 167.7319 l
+</path>
+    <path stroke="blue" pen="normal">
+265.3342 80 m
+265.3342 171.3777 l
+</path>
+    <path stroke="blue" pen="normal">
+272.3325 80 m
+272.3325 175.4519 l
+</path>
+    <path stroke="blue" pen="normal">
+279.3308 80 m
+279.3308 180.9236 l
+</path>
+    <path stroke="red" pen="bold">
+286.3291 80 m
+286.3291 187.7766 l
+</path>
+    <path stroke="red" pen="bold">
+293.3274 80 m
+293.3274 198.4361 l
+</path>
+    <path stroke="red" pen="bold">
+300.3257 80 m
+300.3257 217.0411 l
+</path>
+    <path stroke="red" pen="bold">
+307.324 80 m
+307.324 234.1632 l
+</path>
+    <path stroke="red" pen="bold">
+314.3223 80 m
+314.3223 205.9591 l
+</path>
+    <path stroke="red" pen="bold">
+321.3206 80 m
+321.3206 191.9709 l
+</path>
+    <path stroke="red" pen="bold">
+328.3188 80 m
+328.3188 183.7334 l
+</path>
+    <path stroke="blue" pen="normal">
+335.3171 80 m
+335.3171 177.8088 l
+</path>
+    <path stroke="blue" pen="normal">
+342.3154 80 m
+342.3154 173.2889 l
+</path>
+    <path stroke="blue" pen="normal">
+349.3137 80 m
+349.3137 169.547 l
+</path>
+    <path stroke="blue" pen="normal">
+356.312 80 m
+356.312 166.5842 l
+</path>
+    <path stroke="blue" pen="normal">
+363.3103 80 m
+363.3103 163.4838 l
+</path>
+    <path stroke="blue" pen="normal">
+370.3086 80 m
+370.3086 160.8827 l
+</path>
+    <path stroke="blue" pen="normal">
+377.3069 80 m
+377.3069 159.7747 l
+</path>
+    <path stroke="blue" pen="normal">
+384.3052 80 m
+384.3052 157.2128 l
+</path>
+    <path stroke="blue" pen="normal">
+391.3035 80 m
+391.3035 155.3554 l
+</path>
+    <path stroke="blue" pen="normal">
+398.3018 80 m
+398.3018 154.0097 l
+</path>
+    <path stroke="blue" pen="normal">
+405.3 80 m
+405.3 152.508 l
+</path>
+    <path stroke="blue" pen="normal">
+412.2983 80 m
+412.2983 150.7669 l
+</path>
+    <path stroke="blue" pen="normal">
+419.2966 80 m
+419.2966 149.4371 l
+</path>
+    <path stroke="blue" pen="normal">
+426.2949 80 m
+426.2949 148.5176 l
+</path>
+    <path stroke="blue" pen="normal">
+433.2932 80 m
+433.2932 146.8479 l
+</path>
+    <path stroke="blue" pen="normal">
+440.2915 80 m
+440.2915 144.9484 l
+</path>
+    <path stroke="blue" pen="normal">
+447.2898 80 m
+447.2898 146.4381 l
+</path>
+    <path stroke="blue" pen="normal">
+454.2881 80 m
+454.2881 144.3776 l
+</path>
+    <path stroke="blue" pen="normal">
+461.2864 80 m
+461.2864 143.3685 l
+</path>
+    <path stroke="blue" pen="normal">
+468.2847 80 m
+468.2847 142.3663 l
+</path>
+    <path stroke="blue" pen="normal">
+475.283 80 m
+475.283 141.5046 l
+</path>
+    <path stroke="blue" pen="normal">
+482.2813 80 m
+482.2813 140.699 l
+</path>
+    <path stroke="blue" pen="normal">
+489.2795 80 m
+489.2795 139.9599 l
+</path>
+    <path stroke="blue" pen="normal">
+496.2778 80 m
+496.2778 139.1881 l
+</path>
+    <path stroke="blue" pen="normal">
+503.2761 80 m
+503.2761 138.2521 l
+</path>
+    <path stroke="blue" pen="normal">
+510.2744 80 m
+510.2744 137.9074 l
+</path>
+    <path stroke="blue" pen="normal">
+517.2727 80 m
+517.2727 137.3322 l
+</path>
+    <path stroke="blue" pen="normal">
+524.271 80 m
+524.271 136.617 l
+</path>
+    <path stroke="blue" pen="normal">
+531.2693 80 m
+531.2693 135.1036 l
+</path>
+    <path stroke="blue" pen="normal">
+538.2676 80 m
+538.2676 135.0861 l
+</path>
+    <path stroke="blue" pen="normal">
+545.2659 80 m
+545.2659 134.5253 l
+</path>
+    <path stroke="blue" pen="normal">
+552.2642 80 m
+552.2642 133.7405 l
+</path>
+    <path stroke="blue" pen="normal">
+559.2625 80 m
+559.2625 132.9467 l
+</path>
+    <path stroke="blue" pen="normal">
+566.2607 80 m
+566.2607 132.9009 l
+</path>
+    <path stroke="blue" pen="normal">
+573.259 80 m
+573.259 131.8476 l
+</path>
+    <path stroke="blue" pen="normal">
+580.2573 80 m
+580.2573 131.6161 l
+</path>
+    <path stroke="blue" pen="normal">
+587.2556 80 m
+587.2556 131.2077 l
+</path>
+    <path stroke="blue" pen="normal">
+594.2539 80 m
+594.2539 131.064 l
+</path>
+    <path stroke="blue" pen="normal">
+601.2522 80 m
+601.2522 130.3147 l
+</path>
+    <path stroke="blue" pen="normal">
+608.2505 80 m
+608.2505 130.1002 l
+</path>
+    <path stroke="blue" pen="normal">
+615.2488 80 m
+615.2488 129.0148 l
+</path>
+    <path stroke="blue" pen="normal">
+622.2471 80 m
+622.2471 129.2312 l
+</path>
+    <path stroke="blue" pen="normal">
+629.2454 80 m
+629.2454 128.5827 l
+</path>
+    <path stroke="blue" pen="normal">
+636.2437 80 m
+636.2437 128.2144 l
+</path>
+    <path stroke="blue" pen="normal">
+643.2419 80 m
+643.2419 127.7447 l
+</path>
+    <path stroke="blue" pen="normal">
+650.2402 80 m
+650.2402 127.4084 l
+</path>
+    <path stroke="blue" pen="normal">
+657.2385 80 m
+657.2385 127.4459 l
+</path>
+    <path stroke="blue" pen="normal">
+664.2368 80 m
+664.2368 126.4357 l
+</path>
+    <path stroke="blue" pen="normal">
+671.2351 80 m
+671.2351 126.0604 l
+</path>
+    <path stroke="blue" pen="normal">
+678.2334 80 m
+678.2334 125.4092 l
+</path>
+    <path stroke="blue" pen="normal">
+685.2317 80 m
+685.2317 125.5752 l
+</path>
+    <path stroke="blue" pen="normal">
+692.23 80 m
+692.23 125.6501 l
+</path>
+    <path stroke="blue" pen="normal">
+699.2283 80 m
+699.2283 125.2047 l
+</path>
+    <path stroke="blue" pen="normal">
+706.2266 80 m
+706.2266 124.7214 l
+</path>
+    <path stroke="blue" pen="normal">
+713.2249 80 m
+713.2249 124.1353 l
+</path>
+    <path stroke="blue" pen="normal">
+720.2231 80 m
+720.2231 123.8154 l
+</path>
+    <text pos="307.324 284" stroke="red" type="label" halign="center" valign="center" size="normal">Remove 7 bins</text>
+    <text pos="24 21" stroke="ink" type="label" halign="left" valign="center" size="normal">Also remove the corresponding seven negative-frequency bins.</text>
+  </page>
 </ipe>

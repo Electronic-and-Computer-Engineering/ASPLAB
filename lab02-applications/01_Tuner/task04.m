@@ -1,6 +1,12 @@
-% Investigate the relationship between musical notes and frequencies.
+% PROVIDED EXPERIMENT: Investigate the relationship between musical notes and frequencies.
 clear; clc;
 dFref = 440;
-% TODO EXPERIMENT 4: Use your MIDI conversion for notes 60 through 72.
-% Display the frequency of each note. Test nearestNote for 440 and 445 Hz.
-% Change the A4 reference to 442 Hz and compare the results.
+vMidi = (60:72)';
+vF = asp.midiToFrequency(vMidi,dFref);
+disp(table(vMidi,vF,'VariableNames',{'MIDI','Frequency_Hz'}));
+for dFref = [440 442]
+    for dF0 = [440 442 445]
+        [sNote,dCents,iMidi] = asp.nearestNote(dF0,dFref);
+        fprintf('A4 ref %.0f Hz: %.0f Hz -> %s (%d), %+.2f cents\n',dFref,dF0,sNote,iMidi,dCents);
+    end
+end

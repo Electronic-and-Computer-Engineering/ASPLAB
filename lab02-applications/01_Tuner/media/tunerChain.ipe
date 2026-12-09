@@ -1,0 +1,131 @@
+<?xml version="1.0"?>
+<!DOCTYPE ipe SYSTEM "ipe.dtd">
+<ipe version="70218" creator="ASPLAB native vector source">
+<ipestyle name="asp">
+<layout paper="760 330" origin="0 0" frame="760 330"/>
+<color name="ink" value="0.09020 0.13725 0.17647"/>
+<color name="blue" value="0.07843 0.35686 0.58824"/>
+<color name="red" value="0.70196 0.18039 0.15686"/>
+<color name="grid" value="0.83922 0.86275 0.88235"/>
+<color name="gray" value="0.29804 0.34510 0.39216"/>
+<color name="white" value="1.00000 1.00000 1.00000"/>
+<color name="fill" value="0.90588 0.94902 0.98039"/>
+<color name="green" value="0.10980 0.43922 0.27451"/>
+<color name="greenfill" value="0.86275 0.93725 0.88235"/>
+<textsize name="s10" value="\fontsize{10}{13}\selectfont"/>
+<textsize name="s11" value="\fontsize{11}{14}\selectfont"/>
+<textsize name="s12" value="\fontsize{12}{15}\selectfont"/>
+<textsize name="s13" value="\fontsize{13}{16}\selectfont"/>
+<textsize name="s14" value="\fontsize{14}{17}\selectfont"/>
+<textsize name="s15" value="\fontsize{15}{18}\selectfont"/>
+<textsize name="s16" value="\fontsize{16}{19}\selectfont"/>
+<textsize name="s17" value="\fontsize{17}{20}\selectfont"/>
+<textsize name="s18" value="\fontsize{18}{21}\selectfont"/>
+<textsize name="s19" value="\fontsize{19}{22}\selectfont"/>
+<textsize name="s20" value="\fontsize{20}{23}\selectfont"/>
+<textsize name="s21" value="\fontsize{21}{24}\selectfont"/>
+<textsize name="s22" value="\fontsize{22}{25}\selectfont"/>
+<textsize name="s23" value="\fontsize{23}{26}\selectfont"/>
+<textsize name="s24" value="\fontsize{24}{27}\selectfont"/>
+<dashstyle name="dashed" value="[5 4] 0"/>
+<preamble>\usepackage[T1]{fontenc}\usepackage{lmodern}\renewcommand{\familydefault}{\sfdefault}</preamble>
+</ipestyle>
+<page>
+<layer name="alpha"/>
+<view layers="alpha" active="alpha"/>
+<path stroke="white" pen="0.5" fill="white">
+0.000 330.000 m
+760.000 330.000 l
+760.000 0.000 l
+0.000 0.000 l
+h
+</path>
+<text pos="380 306" stroke="ink" type="label" halign="center" valign="center" size="s20">\textbf{Tuner: connect the implemented functions}</text>
+<path stroke="blue" pen="0.5" fill="fill">
+38.000 260.000 m
+238.000 260.000 l
+238.000 172.000 l
+38.000 172.000 l
+h
+</path>
+<text pos="138.0 234" stroke="ink" type="label" halign="center" valign="center" size="s16">\textbf{Audio block}</text>
+<text pos="138.0 206" stroke="ink" type="label" halign="center" valign="center" size="s14">vx</text>
+<path stroke="blue" pen="0.5" fill="fill">
+282.000 260.000 m
+482.000 260.000 l
+482.000 172.000 l
+282.000 172.000 l
+h
+</path>
+<text pos="382.0 234" stroke="ink" type="label" halign="center" valign="center" size="s16">\textbf{magSpectrum}</text>
+<text pos="382.0 206" stroke="ink" type="label" halign="center" valign="center" size="s14">vX, vf</text>
+<path stroke="blue" pen="0.5" fill="fill">
+526.000 260.000 m
+726.000 260.000 l
+726.000 172.000 l
+526.000 172.000 l
+h
+</path>
+<text pos="626.0 234" stroke="ink" type="label" halign="center" valign="center" size="s16">\textbf{estimateFrequency}</text>
+<text pos="626.0 206" stroke="ink" type="label" halign="center" valign="center" size="s14">dF0 (Hz)</text>
+<path stroke="blue" pen="0.5" fill="fill">
+282.000 115.000 m
+482.000 115.000 l
+482.000 35.000 l
+282.000 35.000 l
+h
+</path>
+<text pos="382.0 89" stroke="ink" type="label" halign="center" valign="center" size="s16">\textbf{nearestNote}</text>
+<text pos="382.0 61" stroke="ink" type="label" halign="center" valign="center" size="s14">sNote, dCents, iMidi</text>
+<path stroke="blue" pen="0.5" fill="fill">
+38.000 115.000 m
+238.000 115.000 l
+238.000 35.000 l
+38.000 35.000 l
+h
+</path>
+<text pos="138.0 89" stroke="ink" type="label" halign="center" valign="center" size="s16">\textbf{Tuner output}</text>
+<text pos="138.0 61" stroke="ink" type="label" halign="center" valign="center" size="s14">Frequency + note data</text>
+<path stroke="ink" pen="1.5">
+238.000 216.000 m
+282.000 216.000 l
+</path>
+<path stroke="ink" pen="1.5">
+273.000 212.000 m
+282.000 216.000 l
+273.000 220.000 l
+</path>
+<path stroke="ink" pen="1.5">
+482.000 216.000 m
+526.000 216.000 l
+</path>
+<path stroke="ink" pen="1.5">
+517.000 212.000 m
+526.000 216.000 l
+517.000 220.000 l
+</path>
+<path stroke="ink" pen="1.5">
+626.000 172.000 m
+626.000 75.000 l
+482.000 75.000 l
+</path>
+<path stroke="ink" pen="1.5">
+491.000 79.000 m
+482.000 75.000 l
+491.000 71.000 l
+</path>
+<path stroke="ink" pen="1.5">
+282.000 75.000 m
+238.000 75.000 l
+</path>
+<path stroke="ink" pen="1.5">
+247.000 79.000 m
+238.000 75.000 l
+247.000 71.000 l
+</path>
+<text pos="382 153" stroke="gray" type="label" halign="center" valign="center" size="s13">dFs, iNfft</text>
+<text pos="626 152" stroke="gray" type="label" halign="center" valign="center" size="s13">vRange</text>
+<text pos="382 131" stroke="gray" type="label" halign="center" valign="center" size="s13">dFref</text>
+<text pos="382 18" stroke="gray" type="label" halign="center" valign="center" size="s13">nearestNote reuses midiToFrequency.</text>
+</page>
+</ipe>

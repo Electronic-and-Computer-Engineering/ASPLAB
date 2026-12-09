@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="370" viewBox="0 0 760 370">
+  <title>Inverse STFT: add frames, then divide by the window sum</title>
+  <rect x="0.0" y="0.0" width="760.0" height="370.0" fill="#ffffff" /><path d="M 0 0 L 760 0 L 760 370 L 0 370 Z" stroke="#ffffff" fill="#ffffff" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="24" y="22" fill="#172533" font-family="Arial, sans-serif" font-size="19" text-anchor="start" dominant-baseline="central">Inverse STFT: add frames, then divide by the window sum</text>
+  <text x="24" y="78" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="central">Padded index</text>
+  <text x="239" y="78" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">5</text>
+  <path d="M 200 93 L 278 93 L 278 119 L 200 119 Z" stroke="#d7e0e5" fill="#e8f4ec" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="239" y="106" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">1</text>
+  <text x="317" y="78" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">6</text>
+  <path d="M 278 93 L 356 93 L 356 119 L 278 119 Z" stroke="#d7e0e5" fill="#e8f4ec" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="317" y="106" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">2</text>
+  <text x="395" y="78" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">7</text>
+  <path d="M 356 93 L 434 93 L 434 119 L 356 119 Z" stroke="#d7e0e5" fill="#e8f4ec" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="395" y="106" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">3</text>
+  <text x="473" y="78" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">8</text>
+  <path d="M 434 93 L 512 93 L 512 119 L 434 119 Z" stroke="#d7e0e5" fill="#e8f4ec" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="473" y="106" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">4</text>
+  <text x="551" y="78" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">9</text>
+  <path d="M 512 93 L 590 93 L 590 119 L 512 119 Z" stroke="#d7e0e5" fill="#e8f4ec" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="551" y="106" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">5</text>
+  <text x="629" y="78" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">10</text>
+  <path d="M 590 93 L 668 93 L 668 119 L 590 119 Z" stroke="#d7e0e5" fill="#e8f4ec" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="629" y="106" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">6</text>
+  <text x="24" y="106" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="central">Original samples</text>
+  <text x="24" y="141" fill="#172533" font-family="Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="central">IFFT frame 2</text>
+  <path d="M 200 128 L 278 128 L 278 154 L 200 154 Z" stroke="#145a92" fill="#eaf3f9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="239" y="141" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">1</text>
+  <path d="M 278 128 L 356 128 L 356 154 L 278 154 Z" stroke="#145a92" fill="#eaf3f9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="317" y="141" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">2</text>
+  <text x="24" y="173" fill="#172533" font-family="Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="central">IFFT frame 3</text>
+  <path d="M 200 160 L 278 160 L 278 186 L 200 186 Z" stroke="#145a92" fill="#eaf3f9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="239" y="173" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">1</text>
+  <path d="M 278 160 L 356 160 L 356 186 L 278 186 Z" stroke="#145a92" fill="#eaf3f9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="317" y="173" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">2</text>
+  <path d="M 356 160 L 434 160 L 434 186 L 356 186 Z" stroke="#145a92" fill="#eaf3f9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="395" y="173" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">3</text>
+  <path d="M 434 160 L 512 160 L 512 186 L 434 186 Z" stroke="#145a92" fill="#eaf3f9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="473" y="173" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">4</text>
+  <text x="24" y="205" fill="#172533" font-family="Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="central">IFFT frame 4</text>
+  <path d="M 356 192 L 434 192 L 434 218 L 356 218 Z" stroke="#145a92" fill="#eaf3f9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="395" y="205" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">3</text>
+  <path d="M 434 192 L 512 192 L 512 218 L 434 218 Z" stroke="#145a92" fill="#eaf3f9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="473" y="205" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">4</text>
+  <path d="M 512 192 L 590 192 L 590 218 L 512 218 Z" stroke="#145a92" fill="#eaf3f9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="551" y="205" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">5</text>
+  <path d="M 590 192 L 668 192 L 668 218 L 590 218 Z" stroke="#145a92" fill="#eaf3f9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="629" y="205" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">6</text>
+  <text x="24" y="237" fill="#172533" font-family="Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="central">IFFT frame 5</text>
+  <path d="M 512 224 L 590 224 L 590 250 L 512 250 Z" stroke="#145a92" fill="#eaf3f9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="551" y="237" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">5</text>
+  <path d="M 590 224 L 668 224 L 668 250 L 590 250 Z" stroke="#145a92" fill="#eaf3f9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="629" y="237" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">6</text>
+  <text x="24" y="273" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="central">Sum s</text>
+  <path d="M 200 260 L 278 260 L 278 286 L 200 286 Z" stroke="#d7e0e5" fill="#eaf3f9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="239" y="273" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">2</text>
+  <path d="M 278 260 L 356 260 L 356 286 L 278 286 Z" stroke="#d7e0e5" fill="#eaf3f9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="317" y="273" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">4</text>
+  <path d="M 356 260 L 434 260 L 434 286 L 356 286 Z" stroke="#d7e0e5" fill="#eaf3f9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="395" y="273" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">6</text>
+  <path d="M 434 260 L 512 260 L 512 286 L 434 286 Z" stroke="#d7e0e5" fill="#eaf3f9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="473" y="273" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">8</text>
+  <path d="M 512 260 L 590 260 L 590 286 L 512 286 Z" stroke="#d7e0e5" fill="#eaf3f9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="551" y="273" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">10</text>
+  <path d="M 590 260 L 668 260 L 668 286 L 590 286 Z" stroke="#d7e0e5" fill="#eaf3f9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="629" y="273" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">12</text>
+  <text x="24" y="303" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="central">Window sum a</text>
+  <path d="M 200 290 L 278 290 L 278 316 L 200 316 Z" stroke="#d7e0e5" fill="#fae9e9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="239" y="303" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">2</text>
+  <path d="M 278 290 L 356 290 L 356 316 L 278 316 Z" stroke="#d7e0e5" fill="#fae9e9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="317" y="303" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">2</text>
+  <path d="M 356 290 L 434 290 L 434 316 L 356 316 Z" stroke="#d7e0e5" fill="#fae9e9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="395" y="303" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">2</text>
+  <path d="M 434 290 L 512 290 L 512 316 L 434 316 Z" stroke="#d7e0e5" fill="#fae9e9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="473" y="303" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">2</text>
+  <path d="M 512 290 L 590 290 L 590 316 L 512 316 Z" stroke="#d7e0e5" fill="#fae9e9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="551" y="303" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">2</text>
+  <path d="M 590 290 L 668 290 L 668 316 L 590 316 Z" stroke="#d7e0e5" fill="#fae9e9" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="629" y="303" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">2</text>
+  <text x="24" y="333" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="central">Reconstructed s/a</text>
+  <path d="M 200 320 L 278 320 L 278 346 L 200 346 Z" stroke="#d7e0e5" fill="#e8f4ec" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="239" y="333" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">1</text>
+  <path d="M 278 320 L 356 320 L 356 346 L 278 346 Z" stroke="#d7e0e5" fill="#e8f4ec" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="317" y="333" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">2</text>
+  <path d="M 356 320 L 434 320 L 434 346 L 356 346 Z" stroke="#d7e0e5" fill="#e8f4ec" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="395" y="333" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">3</text>
+  <path d="M 434 320 L 512 320 L 512 346 L 434 346 Z" stroke="#d7e0e5" fill="#e8f4ec" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="473" y="333" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">4</text>
+  <path d="M 512 320 L 590 320 L 590 346 L 512 346 Z" stroke="#d7e0e5" fill="#e8f4ec" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="551" y="333" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">5</text>
+  <path d="M 590 320 L 668 320 L 668 346 L 590 346 Z" stroke="#d7e0e5" fill="#e8f4ec" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="629" y="333" fill="#172533" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central">6</text>
+</svg>

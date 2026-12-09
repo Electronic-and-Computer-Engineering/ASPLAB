@@ -1,5 +1,5 @@
 function [vy, vV, vEnv, vC] = vocoderChannel(vVoice, vCarrier, dFs, dFc)
-% Return one unnormalised channel and its intermediate signals.
-    % TODO: Implement the mathematical model from the README.
-    error('Implement this function first.');
+% Student function: one unnormalised channel and three intermediate columns.
+    % TODO: Implement the channel shown in the README.
+    error('Implement asp.vocoderChannel (Task 4a).');
 end
