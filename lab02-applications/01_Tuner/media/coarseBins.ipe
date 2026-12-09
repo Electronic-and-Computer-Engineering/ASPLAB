@@ -1,0 +1,125 @@
+<?xml version="1.0"?>
+<!DOCTYPE ipe SYSTEM "ipe.dtd">
+<ipe version="70218" creator="Ipe 7.2.28">
+<info created="D:20261202120000" modified="D:20261202120000"/>
+<ipestyle name="asp">
+<symbol name="arrow/normal(spx)">
+<path stroke="sym-stroke" fill="sym-stroke" pen="sym-pen">
+0 0 m
+-1 0.333 l
+-1 -0.333 l
+h
+</path>
+</symbol>
+<arrowsize name="normal" value="7"/>
+<arrowsize name="small" value="5"/>
+<color name="black" value="0"/>
+<color name="white" value="1"/>
+<color name="gray" value="0.5"/>
+<color name="lightgray" value="0.85"/>
+<color name="boxfill" value="0.796 0.886 0.929"/>
+<color name="signal" value="0.12 0.39 0.66"/>
+<color name="shifted" value="0.85 0.40 0.10"/>
+<color name="accent" value="0.80 0.15 0.15"/>
+<color name="good" value="0.13 0.55 0.25"/>
+<color name="shade" value="0.93 0.93 0.93"/>
+<color name="okfill" value="0.8 0.91 0.87"/>
+<dashstyle name="dashed" value="[3] 0"/>
+<dashstyle name="dotted" value="[1 2] 0"/>
+<opacity name="opaque" value="1"/>
+<pen name="thin" value="0.3"/>
+<pen name="normal" value="0.4"/>
+<pen name="heavier" value="0.8"/>
+<pen name="fat" value="1.2"/>
+<textsize name="tiny" value="\footnotesize"/>
+<textsize name="footnote" value="\small"/>
+<textsize name="small" value="\normalsize"/>
+<textsize name="normal" value="\normalsize"/>
+<textsize name="large" value="\large"/>
+<textsize name="Large" value="\Large"/>
+<textsize name="huge" value="\huge"/>
+<textstyle name="normal" begin="" end=""/>
+<preamble>\usepackage[utf8]{inputenc}\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{amssymb}\renewcommand{\familydefault}{\sfdefault}</preamble>
+<layout paper="520 185" origin="0 0" frame="520 185"/>
+</ipestyle>
+<page>
+<layer name="alpha"/>
+<view layers="alpha" active="alpha"/>
+<path stroke="black" pen="normal" arrow="normal/small">
+40 35 m
+501.25 35 l
+</path>
+<path stroke="signal" pen="heavier">
+68.125 35 m
+68.125 42.213 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+2.2 0 0 2.2 68.125 42.213 e
+</path>
+<text pos="68.125 25" stroke="black" type="label" halign="center" valign="center" size="footnote">50</text>
+<path stroke="signal" pen="heavier">
+124.375 35 m
+124.375 45.313 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+2.2 0 0 2.2 124.375 45.313 e
+</path>
+<text pos="124.375 25" stroke="black" type="label" halign="center" valign="center" size="footnote">60</text>
+<path stroke="signal" pen="heavier">
+180.625 35 m
+180.625 53.551 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+2.2 0 0 2.2 180.625 53.551 e
+</path>
+<text pos="180.625 25" stroke="black" type="label" halign="center" valign="center" size="footnote">70</text>
+<path stroke="accent" pen="heavier">
+236.875 35 m
+236.875 130.652 l
+</path>
+<path stroke="accent" pen="normal" fill="accent">
+2.2 0 0 2.2 236.875 130.652 e
+</path>
+<text pos="236.875 25" stroke="black" type="label" halign="center" valign="center" size="footnote">80</text>
+<path stroke="signal" pen="heavier">
+293.125 35 m
+293.125 65.52 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+2.2 0 0 2.2 293.125 65.52 e
+</path>
+<text pos="293.125 25" stroke="black" type="label" halign="center" valign="center" size="footnote">90</text>
+<path stroke="signal" pen="heavier">
+349.375 35 m
+349.375 48.264 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+2.2 0 0 2.2 349.375 48.264 e
+</path>
+<text pos="349.375 25" stroke="black" type="label" halign="center" valign="center" size="footnote">100</text>
+<path stroke="signal" pen="heavier">
+405.625 35 m
+405.625 43.529 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+2.2 0 0 2.2 405.625 43.529 e
+</path>
+<text pos="405.625 25" stroke="black" type="label" halign="center" valign="center" size="footnote">110</text>
+<path stroke="signal" pen="heavier">
+461.875 35 m
+461.875 41.319 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+2.2 0 0 2.2 461.875 41.319 e
+</path>
+<text pos="461.875 25" stroke="black" type="label" halign="center" valign="center" size="footnote">120</text>
+<text pos="501.25 25" stroke="black" type="label" halign="left" valign="center" size="footnote">$f$ / Hz</text>
+<path stroke="good" pen="normal" dash="dashed">
+250.431 35 m
+250.431 142.13 l
+</path>
+<text pos="254.431 142.13" stroke="good" type="label" halign="left" valign="center" size="footnote">true note: 82.41 Hz $=$ E2</text>
+<text pos="230.875 116.304" stroke="accent" type="label" halign="right" valign="center" size="footnote">largest value: 80 Hz $\rightarrow$ D$\sharp$2</text>
+<text pos="260 8" stroke="gray" type="label" halign="center" valign="center" size="footnote">the FFT only looks every 10 Hz \textendash{} there is no value at 82.41 Hz</text>
+</page>
+</ipe>

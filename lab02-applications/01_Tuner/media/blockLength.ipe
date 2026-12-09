@@ -1,0 +1,393 @@
+<?xml version="1.0"?>
+<!DOCTYPE ipe SYSTEM "ipe.dtd">
+<ipe version="70218" creator="Ipe 7.2.28">
+<info created="D:20261202120000" modified="D:20261202120000"/>
+<ipestyle name="asp">
+<symbol name="arrow/normal(spx)">
+<path stroke="sym-stroke" fill="sym-stroke" pen="sym-pen">
+0 0 m
+-1 0.333 l
+-1 -0.333 l
+h
+</path>
+</symbol>
+<arrowsize name="normal" value="7"/>
+<arrowsize name="small" value="5"/>
+<color name="black" value="0"/>
+<color name="white" value="1"/>
+<color name="gray" value="0.5"/>
+<color name="lightgray" value="0.85"/>
+<color name="boxfill" value="0.796 0.886 0.929"/>
+<color name="signal" value="0.12 0.39 0.66"/>
+<color name="shifted" value="0.85 0.40 0.10"/>
+<color name="accent" value="0.80 0.15 0.15"/>
+<color name="good" value="0.13 0.55 0.25"/>
+<color name="shade" value="0.93 0.93 0.93"/>
+<color name="okfill" value="0.8 0.91 0.87"/>
+<dashstyle name="dashed" value="[3] 0"/>
+<dashstyle name="dotted" value="[1 2] 0"/>
+<opacity name="opaque" value="1"/>
+<pen name="thin" value="0.3"/>
+<pen name="normal" value="0.4"/>
+<pen name="heavier" value="0.8"/>
+<pen name="fat" value="1.2"/>
+<textsize name="tiny" value="\footnotesize"/>
+<textsize name="footnote" value="\small"/>
+<textsize name="small" value="\normalsize"/>
+<textsize name="normal" value="\normalsize"/>
+<textsize name="large" value="\large"/>
+<textsize name="Large" value="\Large"/>
+<textsize name="huge" value="\huge"/>
+<textstyle name="normal" begin="" end=""/>
+<preamble>\usepackage[utf8]{inputenc}\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{amssymb}\renewcommand{\familydefault}{\sfdefault}</preamble>
+<layout paper="540 330" origin="0 0" frame="540 330"/>
+</ipestyle>
+<page>
+<layer name="alpha"/>
+<view layers="alpha" active="alpha"/>
+<path stroke="black" pen="normal" arrow="normal/small">
+40 240 m
+456 240 l
+</path>
+<path stroke="signal" pen="heavier">
+40 240 m
+40 249.697 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 40 249.697 e
+</path>
+<path stroke="accent" pen="heavier">
+200 240 m
+200 290 l
+</path>
+<path stroke="accent" pen="normal" fill="accent">
+1.8 0 0 1.8 200 290 e
+</path>
+<path stroke="signal" pen="heavier">
+360 240 m
+360 255.954 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 360 255.954 e
+</path>
+<path stroke="good" pen="normal" dash="dashed">
+238.56 240 m
+238.56 295 l
+</path>
+<text pos="40 307" stroke="black" type="label" halign="left" valign="center" size="footnote">block 0.1 s: \ one value every 10 Hz</text>
+<text pos="464 270" stroke="accent" type="label" halign="left" valign="center" size="footnote">$\rightarrow$ 80 Hz $=$ D$\sharp$2 \ $\times$</text>
+<text pos="40 231" stroke="black" type="label" halign="center" valign="center" size="footnote">70</text>
+<text pos="120 231" stroke="black" type="label" halign="center" valign="center" size="footnote">75</text>
+<text pos="200 231" stroke="black" type="label" halign="center" valign="center" size="footnote">80</text>
+<text pos="280 231" stroke="black" type="label" halign="center" valign="center" size="footnote">85</text>
+<text pos="360 231" stroke="black" type="label" halign="center" valign="center" size="footnote">90</text>
+<text pos="456 231" stroke="black" type="label" halign="left" valign="center" size="footnote">$f$ / Hz</text>
+<path stroke="black" pen="normal" arrow="normal/small">
+40 140 m
+456 140 l
+</path>
+<path stroke="signal" pen="heavier">
+40 140 m
+40 141.619 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 40 141.619 e
+</path>
+<path stroke="signal" pen="heavier">
+72 140 m
+72 141.936 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 72 141.936 e
+</path>
+<path stroke="signal" pen="heavier">
+104 140 m
+104 142.405 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 104 142.405 e
+</path>
+<path stroke="signal" pen="heavier">
+136 140 m
+136 143.165 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 136 143.165 e
+</path>
+<path stroke="signal" pen="heavier">
+168 140 m
+168 144.616 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 168 144.616 e
+</path>
+<path stroke="signal" pen="heavier">
+200 140 m
+200 148.477 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 200 148.477 e
+</path>
+<path stroke="shifted" pen="heavier">
+232 140 m
+232 190 l
+</path>
+<path stroke="shifted" pen="normal" fill="shifted">
+1.8 0 0 1.8 232 190 e
+</path>
+<path stroke="signal" pen="heavier">
+264 140 m
+264 152.939 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 264 152.939 e
+</path>
+<path stroke="signal" pen="heavier">
+296 140 m
+296 145.751 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 296 145.751 e
+</path>
+<path stroke="signal" pen="heavier">
+328 140 m
+328 143.707 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 328 143.707 e
+</path>
+<path stroke="signal" pen="heavier">
+360 140 m
+360 142.74 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 360 142.74 e
+</path>
+<path stroke="signal" pen="heavier">
+392 140 m
+392 142.176 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 392 142.176 e
+</path>
+<path stroke="signal" pen="heavier">
+424 140 m
+424 141.807 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 424 141.807 e
+</path>
+<path stroke="good" pen="normal" dash="dashed">
+238.56 140 m
+238.56 195 l
+</path>
+<text pos="40 207" stroke="black" type="label" halign="left" valign="center" size="footnote">block 0.5 s: \ one value every 2 Hz</text>
+<text pos="464 170" stroke="shifted" type="label" halign="left" valign="center" size="footnote">$\rightarrow$ 82 Hz $=$ E2, $-8.6$ cents</text>
+<text pos="40 131" stroke="black" type="label" halign="center" valign="center" size="footnote">70</text>
+<text pos="120 131" stroke="black" type="label" halign="center" valign="center" size="footnote">75</text>
+<text pos="200 131" stroke="black" type="label" halign="center" valign="center" size="footnote">80</text>
+<text pos="280 131" stroke="black" type="label" halign="center" valign="center" size="footnote">85</text>
+<text pos="360 131" stroke="black" type="label" halign="center" valign="center" size="footnote">90</text>
+<text pos="456 131" stroke="black" type="label" halign="left" valign="center" size="footnote">$f$ / Hz</text>
+<path stroke="black" pen="normal" arrow="normal/small">
+40 40 m
+456 40 l
+</path>
+<path stroke="signal" pen="heavier">
+40 40 m
+40 41.762 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 40 41.762 e
+</path>
+<path stroke="signal" pen="heavier">
+56 40 m
+56 41.906 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 56 41.906 e
+</path>
+<path stroke="signal" pen="heavier">
+72 40 m
+72 42.077 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 72 42.077 e
+</path>
+<path stroke="signal" pen="heavier">
+88 40 m
+88 42.285 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 88 42.285 e
+</path>
+<path stroke="signal" pen="heavier">
+104 40 m
+104 42.543 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 104 42.543 e
+</path>
+<path stroke="signal" pen="heavier">
+120 40 m
+120 42.871 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 120 42.871 e
+</path>
+<path stroke="signal" pen="heavier">
+136 40 m
+136 43.3 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 136 43.3 e
+</path>
+<path stroke="signal" pen="heavier">
+152 40 m
+152 43.89 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 152 43.89 e
+</path>
+<path stroke="signal" pen="heavier">
+168 40 m
+168 44.746 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 168 44.746 e
+</path>
+<path stroke="signal" pen="heavier">
+184 40 m
+184 46.106 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 184 46.106 e
+</path>
+<path stroke="signal" pen="heavier">
+200 40 m
+200 48.594 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 200 48.594 e
+</path>
+<path stroke="signal" pen="heavier">
+216 40 m
+216 54.614 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 216 54.614 e
+</path>
+<path stroke="shifted" pen="heavier">
+232 40 m
+232 90 l
+</path>
+<path stroke="shifted" pen="normal" fill="shifted">
+1.8 0 0 1.8 232 90 e
+</path>
+<path stroke="signal" pen="heavier">
+248 40 m
+248 74.57 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 248 74.57 e
+</path>
+<path stroke="signal" pen="heavier">
+264 40 m
+264 52.763 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 264 52.763 e
+</path>
+<path stroke="signal" pen="heavier">
+280 40 m
+280 47.796 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 280 47.796 e
+</path>
+<path stroke="signal" pen="heavier">
+296 40 m
+296 45.597 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 296 45.597 e
+</path>
+<path stroke="signal" pen="heavier">
+312 40 m
+312 44.356 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 312 44.356 e
+</path>
+<path stroke="signal" pen="heavier">
+328 40 m
+328 43.56 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 328 43.56 e
+</path>
+<path stroke="signal" pen="heavier">
+344 40 m
+344 43.005 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 344 43.005 e
+</path>
+<path stroke="signal" pen="heavier">
+360 40 m
+360 42.597 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 360 42.597 e
+</path>
+<path stroke="signal" pen="heavier">
+376 40 m
+376 42.284 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 376 42.284 e
+</path>
+<path stroke="signal" pen="heavier">
+392 40 m
+392 42.036 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 392 42.036 e
+</path>
+<path stroke="signal" pen="heavier">
+408 40 m
+408 41.835 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 408 41.835 e
+</path>
+<path stroke="signal" pen="heavier">
+424 40 m
+424 41.669 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 424 41.669 e
+</path>
+<path stroke="signal" pen="heavier">
+440 40 m
+440 41.53 l
+</path>
+<path stroke="signal" pen="normal" fill="signal">
+1.8 0 0 1.8 440 41.53 e
+</path>
+<path stroke="good" pen="normal" dash="dashed">
+238.56 40 m
+238.56 95 l
+</path>
+<text pos="40 107" stroke="black" type="label" halign="left" valign="center" size="footnote">block 1 s: \ one value every 1 Hz</text>
+<text pos="464 70" stroke="shifted" type="label" halign="left" valign="center" size="footnote">$\rightarrow$ 82 Hz $=$ E2, $-8.6$ cents</text>
+<text pos="40 31" stroke="black" type="label" halign="center" valign="center" size="footnote">70</text>
+<text pos="120 31" stroke="black" type="label" halign="center" valign="center" size="footnote">75</text>
+<text pos="200 31" stroke="black" type="label" halign="center" valign="center" size="footnote">80</text>
+<text pos="280 31" stroke="black" type="label" halign="center" valign="center" size="footnote">85</text>
+<text pos="360 31" stroke="black" type="label" halign="center" valign="center" size="footnote">90</text>
+<text pos="456 31" stroke="black" type="label" halign="left" valign="center" size="footnote">$f$ / Hz</text>
+<text pos="241.56 322" stroke="good" type="label" halign="left" valign="center" size="footnote">82.41 Hz</text>
+<text pos="270 8" stroke="gray" type="label" halign="center" valign="center" size="footnote">longer block $\Rightarrow$ finer grid: \ $\Delta f = 1/T$</text>
+</page>
+</ipe>

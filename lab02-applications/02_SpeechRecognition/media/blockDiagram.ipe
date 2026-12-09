@@ -1,0 +1,165 @@
+<?xml version="1.0"?>
+<!DOCTYPE ipe SYSTEM "ipe.dtd">
+<ipe version="70218" creator="Ipe 7.2.28">
+<info created="D:20261202120000" modified="D:20261202120000"/>
+<ipestyle name="asp">
+<symbol name="arrow/normal(spx)">
+<path stroke="sym-stroke" fill="sym-stroke" pen="sym-pen">
+0 0 m
+-1 0.333 l
+-1 -0.333 l
+h
+</path>
+</symbol>
+<arrowsize name="normal" value="7"/>
+<arrowsize name="small" value="5"/>
+<color name="black" value="0"/>
+<color name="white" value="1"/>
+<color name="gray" value="0.5"/>
+<color name="lightgray" value="0.85"/>
+<color name="boxfill" value="0.796 0.886 0.929"/>
+<color name="signal" value="0.12 0.39 0.66"/>
+<color name="shifted" value="0.85 0.40 0.10"/>
+<color name="accent" value="0.80 0.15 0.15"/>
+<color name="good" value="0.13 0.55 0.25"/>
+<color name="shade" value="0.93 0.93 0.93"/>
+<color name="okfill" value="0.8 0.91 0.87"/>
+<dashstyle name="dashed" value="[3] 0"/>
+<dashstyle name="dotted" value="[1 2] 0"/>
+<opacity name="opaque" value="1"/>
+<pen name="thin" value="0.3"/>
+<pen name="normal" value="0.4"/>
+<pen name="heavier" value="0.8"/>
+<pen name="fat" value="1.2"/>
+<textsize name="tiny" value="\footnotesize"/>
+<textsize name="footnote" value="\small"/>
+<textsize name="small" value="\normalsize"/>
+<textsize name="normal" value="\normalsize"/>
+<textsize name="large" value="\large"/>
+<textsize name="Large" value="\Large"/>
+<textsize name="huge" value="\huge"/>
+<textstyle name="normal" begin="" end=""/>
+<preamble>\usepackage[utf8]{inputenc}\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{amssymb}\renewcommand{\familydefault}{\sfdefault}</preamble>
+<layout paper="720 210" origin="0 0" frame="720 210"/>
+</ipestyle>
+<page>
+<layer name="alpha"/>
+<view layers="alpha" active="alpha"/>
+<path stroke="black" pen="heavier" fill="white">
+6 120 m
+88 120 l
+88 164 l
+6 164 l
+h
+</path>
+<text pos="47 150" stroke="black" type="label" halign="center" valign="center" size="small">Recording</text>
+<text pos="47 133" stroke="black" type="label" halign="center" valign="center" size="footnote">\texttt{audioread}</text>
+<text pos="47 174" stroke="gray" type="label" halign="center" valign="center" size="footnote">given</text>
+<path stroke="black" pen="heavier" arrow="normal/normal">
+88 142 m
+108 142 l
+</path>
+<path stroke="black" pen="heavier" fill="white">
+108 120 m
+190 120 l
+190 164 l
+108 164 l
+h
+</path>
+<text pos="149 150" stroke="black" type="label" halign="center" valign="center" size="small">Cut out word</text>
+<text pos="149 133" stroke="black" type="label" halign="center" valign="center" size="footnote">\texttt{trimWord}</text>
+<text pos="149 174" stroke="gray" type="label" halign="center" valign="center" size="footnote">given</text>
+<path stroke="black" pen="heavier" arrow="normal/normal">
+190 142 m
+210 142 l
+</path>
+<path stroke="black" pen="heavier" fill="boxfill">
+210 120 m
+292 120 l
+292 164 l
+210 164 l
+h
+</path>
+<text pos="251 150" stroke="black" type="label" halign="center" valign="center" size="small">Split</text>
+<text pos="251 133" stroke="black" type="label" halign="center" valign="center" size="footnote">$K$ parts</text>
+<text pos="251 174" stroke="gray" type="label" halign="center" valign="center" size="footnote">task 2</text>
+<path stroke="black" pen="heavier" arrow="normal/normal">
+292 142 m
+312 142 l
+</path>
+<path stroke="black" pen="heavier" fill="boxfill">
+312 120 m
+394 120 l
+394 164 l
+312 164 l
+h
+</path>
+<text pos="353 150" stroke="black" type="label" halign="center" valign="center" size="small">FFT</text>
+<text pos="353 133" stroke="black" type="label" halign="center" valign="center" size="footnote">$|X|^2$ per part</text>
+<text pos="353 174" stroke="gray" type="label" halign="center" valign="center" size="footnote">task 2</text>
+<path stroke="black" pen="heavier" arrow="normal/normal">
+394 142 m
+414 142 l
+</path>
+<path stroke="black" pen="heavier" fill="boxfill">
+414 120 m
+496 120 l
+496 164 l
+414 164 l
+h
+</path>
+<text pos="455 150" stroke="black" type="label" halign="center" valign="center" size="small">16 bands</text>
+<text pos="455 133" stroke="black" type="label" halign="center" valign="center" size="footnote">sum, dB, $-$mean</text>
+<text pos="455 174" stroke="gray" type="label" halign="center" valign="center" size="footnote">task 2</text>
+<path stroke="black" pen="heavier" arrow="normal/normal">
+496 142 m
+516 142 l
+</path>
+<path stroke="black" pen="heavier" fill="boxfill">
+516 120 m
+598 120 l
+598 164 l
+516 164 l
+h
+</path>
+<text pos="557 150" stroke="black" type="label" halign="center" valign="center" size="small">Compare</text>
+<text pos="557 133" stroke="black" type="label" halign="center" valign="center" size="footnote">distance $d$</text>
+<text pos="557 174" stroke="gray" type="label" halign="center" valign="center" size="footnote">task 3</text>
+<path stroke="black" pen="heavier" arrow="normal/normal">
+598 142 m
+618 142 l
+</path>
+<path stroke="black" pen="heavier" fill="boxfill">
+618 120 m
+700 120 l
+700 164 l
+618 164 l
+h
+</path>
+<text pos="659 150" stroke="black" type="label" halign="center" valign="center" size="small">Word</text>
+<text pos="659 133" stroke="black" type="label" halign="center" valign="center" size="footnote">smallest $d$</text>
+<text pos="659 174" stroke="gray" type="label" halign="center" valign="center" size="footnote">task 3</text>
+<path stroke="gray" pen="normal" dash="dashed">
+204 112 m
+502 112 l
+502 186 l
+204 186 l
+h
+</path>
+<text pos="353 102" stroke="gray" type="label" halign="center" valign="center" size="footnote">\texttt{fingerprint}: 16 numbers per part</text>
+<path stroke="black" pen="heavier" fill="white">
+456 22 m
+596 22 l
+596 62 l
+456 62 l
+h
+</path>
+<text pos="526 49" stroke="black" type="label" halign="center" valign="center" size="footnote">reference fingerprints</text>
+<text pos="526 33" stroke="black" type="label" halign="center" valign="center" size="footnote">one per word (\texttt{\_ref} files)</text>
+<path stroke="black" pen="heavier" arrow="normal/normal">
+557 62 m
+557 120 l
+</path>
+<text pos="360 8" stroke="gray" type="label" halign="center" valign="center" size="footnote">the reference fingerprints are made once, with the same chain</text>
+</page>
+</ipe>

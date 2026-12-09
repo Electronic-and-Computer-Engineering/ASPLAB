@@ -1,0 +1,109 @@
+<?xml version="1.0"?>
+<!DOCTYPE ipe SYSTEM "ipe.dtd">
+<ipe version="70218" creator="Ipe 7.2.28">
+<info created="D:20261202120000" modified="D:20261202120000"/>
+<ipestyle name="asp">
+<symbol name="arrow/normal(spx)">
+<path stroke="sym-stroke" fill="sym-stroke" pen="sym-pen">
+0 0 m
+-1 0.333 l
+-1 -0.333 l
+h
+</path>
+</symbol>
+<arrowsize name="normal" value="7"/>
+<arrowsize name="small" value="5"/>
+<color name="black" value="0"/>
+<color name="white" value="1"/>
+<color name="gray" value="0.5"/>
+<color name="lightgray" value="0.85"/>
+<color name="boxfill" value="0.796 0.886 0.929"/>
+<color name="signal" value="0.12 0.39 0.66"/>
+<color name="shifted" value="0.85 0.40 0.10"/>
+<color name="accent" value="0.80 0.15 0.15"/>
+<color name="good" value="0.13 0.55 0.25"/>
+<color name="shade" value="0.93 0.93 0.93"/>
+<color name="okfill" value="0.8 0.91 0.87"/>
+<dashstyle name="dashed" value="[3] 0"/>
+<dashstyle name="dotted" value="[1 2] 0"/>
+<opacity name="opaque" value="1"/>
+<pen name="thin" value="0.3"/>
+<pen name="normal" value="0.4"/>
+<pen name="heavier" value="0.8"/>
+<pen name="fat" value="1.2"/>
+<textsize name="tiny" value="\footnotesize"/>
+<textsize name="footnote" value="\small"/>
+<textsize name="small" value="\normalsize"/>
+<textsize name="normal" value="\normalsize"/>
+<textsize name="large" value="\large"/>
+<textsize name="Large" value="\Large"/>
+<textsize name="huge" value="\huge"/>
+<textstyle name="normal" begin="" end=""/>
+<preamble>\usepackage[utf8]{inputenc}\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{amssymb}\renewcommand{\familydefault}{\sfdefault}</preamble>
+<layout paper="520 150" origin="0 0" frame="520 150"/>
+</ipestyle>
+<page>
+<layer name="alpha"/>
+<view layers="alpha" active="alpha"/>
+<path stroke="okfill" pen="thin" fill="okfill">
+210 56 m
+310 56 l
+310 84 l
+210 84 l
+h
+</path>
+<text pos="260 46" stroke="good" type="label" halign="center" valign="center" size="footnote">everything in here is called A4 ($\pm 50$ cents)</text>
+<path stroke="black" pen="normal" arrow="normal/small">
+30 70 m
+490 70 l
+</path>
+<path stroke="black" pen="heavier">
+60 64 m
+60 76 l
+</path>
+<text pos="60 86" stroke="black" type="label" halign="center" valign="center" size="small">G4</text>
+<path stroke="black" pen="heavier">
+160 64 m
+160 76 l
+</path>
+<text pos="160 86" stroke="black" type="label" halign="center" valign="center" size="small">G$\sharp$4</text>
+<path stroke="black" pen="heavier">
+260 64 m
+260 76 l
+</path>
+<text pos="260 86" stroke="black" type="label" halign="center" valign="center" size="small">A4</text>
+<path stroke="black" pen="heavier">
+360 64 m
+360 76 l
+</path>
+<text pos="360 86" stroke="black" type="label" halign="center" valign="center" size="small">A$\sharp$4</text>
+<path stroke="black" pen="heavier">
+460 64 m
+460 76 l
+</path>
+<text pos="460 86" stroke="black" type="label" halign="center" valign="center" size="small">B4</text>
+<text pos="60 102" stroke="gray" type="label" halign="center" valign="center" size="footnote">392.00</text>
+<text pos="160 102" stroke="gray" type="label" halign="center" valign="center" size="footnote">415.30</text>
+<text pos="260 102" stroke="gray" type="label" halign="center" valign="center" size="footnote">440.00</text>
+<text pos="360 102" stroke="gray" type="label" halign="center" valign="center" size="footnote">466.16</text>
+<text pos="460 102" stroke="gray" type="label" halign="center" valign="center" size="footnote">493.88</text>
+<text pos="490 102" stroke="gray" type="label" halign="left" valign="center" size="footnote">Hz</text>
+<path stroke="accent" pen="fat">
+279.56 66 m
+279.56 74 l
+</path>
+<path stroke="accent" pen="normal" fill="accent">
+3 0 0 3 279.56 70 e
+</path>
+<path stroke="accent" pen="normal" arrow="normal/small">
+260 118 m
+279.56 118 l
+</path>
+<text pos="283.56 118" stroke="accent" type="label" halign="left" valign="center" size="footnote">445 Hz: \ $\Delta = +19.6$ cents</text>
+<path stroke="accent" pen="normal">
+260 114 m
+260 122 l
+</path>
+<text pos="260 14" stroke="gray" type="label" halign="center" valign="center" size="footnote">equal steps on this axis are equal \emph{ratios}: each step multiplies $f$ by $2^{1/12} \approx 1.0595$</text>
+</page>
+</ipe>

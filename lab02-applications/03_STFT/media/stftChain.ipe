@@ -1,0 +1,136 @@
+<?xml version="1.0"?>
+<!DOCTYPE ipe SYSTEM "ipe.dtd">
+<ipe version="70218" creator="Ipe 7.2.28">
+<info created="D:20261202120000" modified="D:20261202120000"/>
+<ipestyle name="asp">
+<symbol name="arrow/normal(spx)">
+<path stroke="sym-stroke" fill="sym-stroke" pen="sym-pen">
+0 0 m
+-1 0.333 l
+-1 -0.333 l
+h
+</path>
+</symbol>
+<arrowsize name="normal" value="7"/>
+<arrowsize name="small" value="5"/>
+<color name="black" value="0"/>
+<color name="white" value="1"/>
+<color name="gray" value="0.5"/>
+<color name="lightgray" value="0.85"/>
+<color name="boxfill" value="0.796 0.886 0.929"/>
+<color name="signal" value="0.12 0.39 0.66"/>
+<color name="shifted" value="0.85 0.40 0.10"/>
+<color name="accent" value="0.80 0.15 0.15"/>
+<color name="good" value="0.13 0.55 0.25"/>
+<color name="shade" value="0.93 0.93 0.93"/>
+<color name="okfill" value="0.8 0.91 0.87"/>
+<dashstyle name="dashed" value="[3] 0"/>
+<dashstyle name="dotted" value="[1 2] 0"/>
+<opacity name="opaque" value="1"/>
+<pen name="thin" value="0.3"/>
+<pen name="normal" value="0.4"/>
+<pen name="heavier" value="0.8"/>
+<pen name="fat" value="1.2"/>
+<textsize name="tiny" value="\footnotesize"/>
+<textsize name="footnote" value="\small"/>
+<textsize name="small" value="\normalsize"/>
+<textsize name="normal" value="\normalsize"/>
+<textsize name="large" value="\large"/>
+<textsize name="Large" value="\Large"/>
+<textsize name="huge" value="\huge"/>
+<textstyle name="normal" begin="" end=""/>
+<preamble>\usepackage[utf8]{inputenc}\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{amsmath}\usepackage{amssymb}\renewcommand{\familydefault}{\sfdefault}</preamble>
+<layout paper="620 200" origin="0 0" frame="620 200"/>
+</ipestyle>
+<page>
+<layer name="alpha"/>
+<view layers="alpha" active="alpha"/>
+<path stroke="black" pen="heavier" fill="white">
+8 100 m
+100 100 l
+100 142 l
+8 142 l
+h
+</path>
+<text pos="54 129" stroke="black" type="label" halign="center" valign="center" size="small">Signal</text>
+<text pos="54 112" stroke="black" type="label" halign="center" valign="center" size="footnote">$x$</text>
+<path stroke="black" pen="heavier" arrow="normal/normal">
+100 121 m
+126 121 l
+</path>
+<path stroke="black" pen="heavier" fill="boxfill">
+126 100 m
+218 100 l
+218 142 l
+126 142 l
+h
+</path>
+<text pos="172 129" stroke="black" type="label" halign="center" valign="center" size="small">Frames</text>
+<text pos="172 112" stroke="black" type="label" halign="center" valign="center" size="footnote">cut</text>
+<path stroke="black" pen="heavier" arrow="normal/normal">
+218 121 m
+244 121 l
+</path>
+<path stroke="black" pen="heavier" fill="boxfill">
+244 100 m
+336 100 l
+336 142 l
+244 142 l
+h
+</path>
+<text pos="290 129" stroke="black" type="label" halign="center" valign="center" size="small">FFT</text>
+<text pos="290 112" stroke="black" type="label" halign="center" valign="center" size="footnote">each frame</text>
+<path stroke="black" pen="heavier" arrow="normal/normal">
+336 121 m
+362 121 l
+</path>
+<path stroke="black" pen="heavier" fill="okfill">
+362 100 m
+454 100 l
+454 142 l
+362 142 l
+h
+</path>
+<text pos="408 129" stroke="black" type="label" halign="center" valign="center" size="small">Change</text>
+<text pos="408 112" stroke="black" type="label" halign="center" valign="center" size="footnote">$X(k)$</text>
+<path stroke="black" pen="heavier" arrow="normal/normal">
+454 121 m
+480 121 l
+</path>
+<path stroke="black" pen="heavier" fill="boxfill">
+480 100 m
+572 100 l
+572 142 l
+480 142 l
+h
+</path>
+<text pos="526 129" stroke="black" type="label" halign="center" valign="center" size="small">IFFT</text>
+<text pos="526 112" stroke="black" type="label" halign="center" valign="center" size="footnote">each frame</text>
+<path stroke="black" pen="heavier" arrow="normal/normal">
+572 121 m
+598 121 l
+</path>
+<path stroke="black" pen="heavier" fill="boxfill">
+598 100 m
+690 100 l
+690 142 l
+598 142 l
+h
+</path>
+<text pos="644 129" stroke="black" type="label" halign="center" valign="center" size="small">Put back</text>
+<text pos="644 112" stroke="black" type="label" halign="center" valign="center" size="footnote">add up, $\div$ mask</text>
+<path stroke="signal" pen="heavier">
+120 88 m
+342 88 l
+</path>
+<text pos="231 76" stroke="signal" type="label" halign="center" valign="center" size="small">STFT \texttt{stft}</text>
+<path stroke="signal" pen="heavier">
+474 88 m
+696 88 l
+</path>
+<text pos="585 76" stroke="signal" type="label" halign="center" valign="center" size="small">inverse STFT \texttt{istft}</text>
+<text pos="408 156" stroke="good" type="label" halign="center" valign="center" size="footnote">your application</text>
+<text pos="310 185" stroke="black" type="label" halign="center" valign="center" size="small">nothing changed in the middle $\Rightarrow$ you get exactly $x$ back</text>
+<text pos="310 40" stroke="gray" type="label" halign="center" valign="center" size="footnote">the STFT takes the signal apart, the inverse STFT puts it together again</text>
+</page>
+</ipe>

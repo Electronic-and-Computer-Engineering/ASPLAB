@@ -1,0 +1,146 @@
+<?xml version="1.0"?>
+<!DOCTYPE ipe SYSTEM "ipe.dtd">
+<ipe version="70218" creator="Ipe 7.2.28">
+<info created="D:20261202120000" modified="D:20261202120000"/>
+<ipestyle name="asp">
+<symbol name="arrow/normal(spx)">
+<path stroke="sym-stroke" fill="sym-stroke" pen="sym-pen">
+0 0 m
+-1 0.333 l
+-1 -0.333 l
+h
+</path>
+</symbol>
+<arrowsize name="normal" value="7"/>
+<arrowsize name="small" value="5"/>
+<color name="black" value="0"/>
+<color name="white" value="1"/>
+<color name="gray" value="0.5"/>
+<color name="lightgray" value="0.85"/>
+<color name="boxfill" value="0.796 0.886 0.929"/>
+<color name="signal" value="0.12 0.39 0.66"/>
+<color name="shifted" value="0.85 0.40 0.10"/>
+<color name="accent" value="0.80 0.15 0.15"/>
+<color name="good" value="0.13 0.55 0.25"/>
+<color name="shade" value="0.93 0.93 0.93"/>
+<color name="okfill" value="0.8 0.91 0.87"/>
+<dashstyle name="dashed" value="[3] 0"/>
+<dashstyle name="dotted" value="[1 2] 0"/>
+<opacity name="opaque" value="1"/>
+<pen name="thin" value="0.3"/>
+<pen name="normal" value="0.4"/>
+<pen name="heavier" value="0.8"/>
+<pen name="fat" value="1.2"/>
+<textsize name="tiny" value="\footnotesize"/>
+<textsize name="footnote" value="\small"/>
+<textsize name="small" value="\normalsize"/>
+<textsize name="normal" value="\normalsize"/>
+<textsize name="large" value="\large"/>
+<textsize name="Large" value="\Large"/>
+<textsize name="huge" value="\huge"/>
+<textstyle name="normal" begin="" end=""/>
+<preamble>\usepackage[utf8]{inputenc}\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{amsmath}\usepackage{amssymb}\renewcommand{\familydefault}{\sfdefault}</preamble>
+<layout paper="640 260" origin="0 0" frame="640 260"/>
+</ipestyle>
+<page>
+<layer name="alpha"/>
+<view layers="alpha" active="alpha"/>
+<text pos="40 195" stroke="black" type="label" halign="center" valign="center" size="small">voice</text>
+<text pos="40 85" stroke="black" type="label" halign="center" valign="center" size="small">carrier</text>
+<text pos="40 181" stroke="gray" type="label" halign="center" valign="center" size="footnote">(modulator)</text>
+<text pos="40 71" stroke="gray" type="label" halign="center" valign="center" size="footnote">(sawtooth)</text>
+<path stroke="black" pen="heavier" arrow="normal/normal">
+75 190 m
+100 190 l
+</path>
+<path stroke="black" pen="heavier" arrow="normal/normal">
+75 80 m
+100 80 l
+</path>
+<path stroke="black" pen="heavier" fill="boxfill">
+100 175 m
+190 175 l
+190 205 l
+100 205 l
+h
+</path>
+<text pos="145 190" stroke="black" type="label" halign="center" valign="center" size="small">band-pass $k$</text>
+<path stroke="black" pen="heavier" fill="boxfill">
+100 65 m
+190 65 l
+190 95 l
+100 95 l
+h
+</path>
+<text pos="145 80" stroke="black" type="label" halign="center" valign="center" size="small">band-pass $k$</text>
+<path stroke="black" pen="heavier" arrow="normal/normal">
+190 190 m
+215 190 l
+</path>
+<path stroke="black" pen="heavier" fill="boxfill">
+215 175 m
+270 175 l
+270 205 l
+215 205 l
+h
+</path>
+<text pos="242.5 190" stroke="black" type="label" halign="center" valign="center" size="small">$|\cdot|$</text>
+<path stroke="black" pen="heavier" arrow="normal/normal">
+270 190 m
+295 190 l
+</path>
+<path stroke="black" pen="heavier" fill="boxfill">
+295 175 m
+375 175 l
+375 205 l
+295 205 l
+h
+</path>
+<text pos="335 196" stroke="black" type="label" halign="center" valign="center" size="small">low-pass</text>
+<text pos="335 182" stroke="black" type="label" halign="center" valign="center" size="footnote">20 Hz</text>
+<path stroke="black" pen="heavier">
+375 190 m
+430 190 l
+</path>
+<path stroke="black" pen="heavier" arrow="normal/normal">
+430 190 m
+430 128 l
+</path>
+<text pos="402 202" stroke="good" type="label" halign="center" valign="center" size="footnote">envelope</text>
+<path stroke="black" pen="heavier">
+190 80 m
+430 80 l
+</path>
+<path stroke="black" pen="heavier" arrow="normal/normal">
+430 80 m
+430 102 l
+</path>
+<path stroke="black" pen="heavier" fill="white">
+13 0 0 13 430 115 e
+</path>
+<text pos="430 115" stroke="black" type="label" halign="center" valign="center" size="large">$\times$</text>
+<path stroke="black" pen="heavier" arrow="normal/normal">
+443 115 m
+500 115 l
+</path>
+<path stroke="black" pen="heavier" fill="white">
+13 0 0 13 513 115 e
+</path>
+<text pos="513 115" stroke="black" type="label" halign="center" valign="center" size="large">$\Sigma$</text>
+<path stroke="black" pen="heavier" arrow="normal/normal">
+526 115 m
+570 115 l
+</path>
+<text pos="575 122" stroke="black" type="label" halign="left" valign="center" size="small">robot</text>
+<text pos="575 108" stroke="black" type="label" halign="left" valign="center" size="small">voice</text>
+<path stroke="gray" pen="normal" dash="dashed">
+92 45 m
+444 45 l
+444 230 l
+92 230 l
+h
+</path>
+<text pos="268 240" stroke="gray" type="label" halign="center" valign="center" size="footnote">one channel; there are 11, for $k = 1 \dots 11$ (200 Hz $\dots$ 6.4 kHz)</text>
+<text pos="320 12" stroke="gray" type="label" halign="center" valign="center" size="footnote">the voice only decides how loud each band of the carrier is</text>
+</page>
+</ipe>

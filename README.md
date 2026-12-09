@@ -1,89 +1,28 @@
 # Applied Signal Processing — Computer Laboratory
 
-FH JOANNEUM — University of Applied Sciences
-Electronics and Computer Engineering
+FH JOANNEUM — University of Applied Sciences  
+Electronics and Computer Engineering  
 Florian Mayer · <florian.mayer@fh-joanneum.at>
 
----
-
-## Read this first
-
-**→ [Before you start](NOTE.md)**
-
-Please read that page before the first exercise. It is short, and it explains
-what these exercises are actually for.
-
----
-
-## Laboratory blocks
+[Before you start](NOTE.md)
 
 | Block | Topic | Assignment |
 |---|---|---|
-| 1 & 2 | Discrete-Time Signals and Systems | [lab01-signals-and-systems](lab01-signals-and-systems/README.md) |
+| 1 & 2 | Discrete-Time Signals and Systems | [Laboratory 1 & 2](lab01-signals-and-systems/README.md) |
+| 3 & 4 | Applications in Signal Processing | [Laboratory 3 & 4](lab02-applications/README.md) |
 
----
+## MATLAB
 
-## What you need
-
-### MATLAB
-
-Any release from R2019b onwards will do. The exercises use only features that
-have been stable for years.
-
-### Toolboxes
-
-You need **one** toolbox beyond base MATLAB:
-
-| Toolbox | Needed for |
-|---|---|
-| **Signal Processing Toolbox** | `xcorr`, `chirp`, `findpeaks`, `hann`, and the `bostemp` data set used in Example 5 |
-
-Everything else — `audioread`, `audiowrite`, `sound`, `audiorecorder`,
-`conv`, `deconv`, `filter`, `median`, `toeplitz`, `fft` — is part of base
-MATLAB. You do **not** need the Audio Toolbox or the DSP System Toolbox.
-
-Check what you have installed:
-
-```matlab
-ver                                  % lists every installed toolbox
-license('test','Signal_Toolbox')     % 1 = Signal Processing Toolbox available
-```
-
-If it is missing, install it from the MATLAB desktop:
-**Home → Add-Ons → Get Add-Ons**, search for *Signal Processing Toolbox*.
-It is covered by the university campus licence.
-
-### Finding help
-
-MATLAB's own documentation is better than anything you will find elsewhere,
-and it is available offline:
-
-```matlab
-help findpeaks        % short description in the command window
-doc findpeaks         % full page with examples in the Help browser
-doc                   % opens the documentation home
-docsearch('window')   % full-text search across the documentation
-```
-
-Every task in this laboratory begins with a line listing the functions you
-will need. Start by reading their documentation — the examples at the bottom
-of each page are usually the fastest way in.
-
-Online equivalents:
-
-- MATLAB: <https://mathworks.com/help/matlab/>
-- Signal Processing Toolbox: <https://mathworks.com/help/signal/>
-
----
+Use MATLAB R2019b or later. LAB 1 & 2 uses base MATLAB; the temperature data
+is included. No additional toolbox is required for the specified tasks.
+LAB 3 & 4 requires Signal Processing Toolbox (`freqz`, `spectrogram`).
+The live tuner requires microphone access.
+Use `help` and `doc` for function documentation.
 
 ## Submitting
 
-Submit a single **zip** file containing your documentation and all simulation
-files (`*.m`). Make sure your approaches, procedures and results are clearly
-presented.
+Submit a single ZIP containing your documentation and MATLAB files. Present
+your approaches, procedures and results clearly. The delivery interview
+covers all computer exercises.
 
-There is a delivery interview at the end of the semester covering all
-computer exercises.
-
-> **For every exercise in which audio examples are played, start with a low
-> volume.**
+> Start audio playback at low volume.

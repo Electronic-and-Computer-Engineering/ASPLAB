@@ -1,0 +1,277 @@
+<?xml version="1.0"?>
+<!DOCTYPE ipe SYSTEM "ipe.dtd">
+<ipe version="70218" creator="Ipe 7.2.28">
+<info created="D:20261202120000" modified="D:20261202120000"/>
+<ipestyle name="asp">
+<symbol name="arrow/normal(spx)">
+<path stroke="sym-stroke" fill="sym-stroke" pen="sym-pen">
+0 0 m
+-1 0.333 l
+-1 -0.333 l
+h
+</path>
+</symbol>
+<arrowsize name="normal" value="7"/>
+<arrowsize name="small" value="5"/>
+<color name="black" value="0"/>
+<color name="white" value="1"/>
+<color name="gray" value="0.5"/>
+<color name="lightgray" value="0.85"/>
+<color name="boxfill" value="0.796 0.886 0.929"/>
+<color name="signal" value="0.12 0.39 0.66"/>
+<color name="shifted" value="0.85 0.40 0.10"/>
+<color name="accent" value="0.80 0.15 0.15"/>
+<color name="good" value="0.13 0.55 0.25"/>
+<color name="shade" value="0.93 0.93 0.93"/>
+<color name="okfill" value="0.8 0.91 0.87"/>
+<dashstyle name="dashed" value="[3] 0"/>
+<dashstyle name="dotted" value="[1 2] 0"/>
+<opacity name="opaque" value="1"/>
+<pen name="thin" value="0.3"/>
+<pen name="normal" value="0.4"/>
+<pen name="heavier" value="0.8"/>
+<pen name="fat" value="1.2"/>
+<textsize name="tiny" value="\footnotesize"/>
+<textsize name="footnote" value="\small"/>
+<textsize name="small" value="\normalsize"/>
+<textsize name="normal" value="\normalsize"/>
+<textsize name="large" value="\large"/>
+<textsize name="Large" value="\Large"/>
+<textsize name="huge" value="\huge"/>
+<textstyle name="normal" begin="" end=""/>
+<preamble>\usepackage[utf8]{inputenc}\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{amssymb}\renewcommand{\familydefault}{\sfdefault}</preamble>
+<layout paper="540 200" origin="0 0" frame="540 200"/>
+</ipestyle>
+<page>
+<layer name="alpha"/>
+<view layers="alpha" active="alpha"/>
+<path stroke="black" pen="normal" arrow="normal/small">
+40 35 m
+500 35 l
+</path>
+<path stroke="signal" pen="heavier">
+40.298 85.83 m
+43.662 80.143 l
+47.027 73.673 l
+50.391 66.569 l
+53.756 59.004 l
+57.12 51.18 l
+60.485 43.397 l
+63.849 37.689 l
+67.214 43.039 l
+70.579 49.969 l
+73.943 56.398 l
+77.308 62.064 l
+80.672 66.814 l
+84.037 70.538 l
+87.401 73.163 l
+90.766 74.652 l
+94.131 75.002 l
+97.495 74.247 l
+100.86 72.459 l
+104.224 69.737 l
+107.589 66.215 l
+110.953 62.049 l
+114.318 57.42 l
+117.682 52.525 l
+121.047 47.591 l
+124.412 42.911 l
+127.776 39.168 l
+131.141 38.79 l
+134.505 41.35 l
+137.87 43.938 l
+141.234 45.873 l
+144.599 46.979 l
+147.964 47.196 l
+151.328 46.521 l
+154.693 45.002 l
+158.057 42.732 l
+161.422 39.882 l
+164.786 37.071 l
+168.151 38.315 l
+171.516 42.018 l
+174.88 45.882 l
+178.245 49.537 l
+181.609 52.751 l
+184.974 55.319 l
+188.338 57.061 l
+191.703 57.82 l
+195.067 57.471 l
+198.432 55.925 l
+201.797 53.129 l
+205.161 49.073 l
+208.526 43.793 l
+211.89 37.404 l
+215.255 40.19 l
+218.619 48.548 l
+221.984 57.63 l
+225.349 67.213 l
+228.713 77.064 l
+232.078 86.937 l
+235.442 96.582 l
+238.807 105.748 l
+242.171 114.195 l
+245.536 121.702 l
+248.9 128.07 l
+252.265 133.131 l
+255.63 136.752 l
+258.994 138.841 l
+262.359 139.348 l
+265.723 138.264 l
+269.088 135.628 l
+272.452 131.516 l
+275.817 126.048 l
+279.182 119.376 l
+282.546 111.683 l
+285.911 103.177 l
+289.275 94.081 l
+292.64 84.63 l
+296.004 75.064 l
+299.369 65.616 l
+302.733 56.514 l
+306.098 47.986 l
+309.463 40.364 l
+312.827 37.982 l
+316.192 43.408 l
+319.556 48.282 l
+322.921 52.109 l
+326.285 54.835 l
+329.65 56.474 l
+333.015 57.077 l
+336.379 56.731 l
+339.744 55.546 l
+343.108 53.652 l
+346.473 51.195 l
+349.837 48.332 l
+353.202 45.221 l
+356.566 42.023 l
+359.931 38.908 l
+363.296 36.26 l
+366.66 37.132 l
+370.025 39.304 l
+373.389 41.103 l
+376.754 42.408 l
+380.118 43.188 l
+383.483 43.441 l
+386.848 43.195 l
+390.212 42.501 l
+393.577 41.433 l
+396.941 40.101 l
+400.306 38.674 l
+403.67 37.537 l
+407.035 37.495 l
+410.399 38.588 l
+413.764 40.007 l
+417.129 41.365 l
+420.493 42.507 l
+423.858 43.354 l
+427.222 43.859 l
+430.587 44.002 l
+433.951 43.781 l
+437.316 43.215 l
+440.681 42.338 l
+444.045 41.203 l
+447.41 39.878 l
+450.774 38.458 l
+454.139 37.118 l
+457.503 36.445 l
+460.868 37.129 l
+464.232 38.283 l
+467.597 39.381 l
+470.962 40.281 l
+474.326 40.918 l
+477.691 41.262 l
+481.055 41.298 l
+484.42 41.031 l
+487.784 40.478 l
+</path>
+<path stroke="gray" pen="heavier">
+40 35 m
+40 86.291 l
+</path>
+<path stroke="gray" pen="normal" fill="white">
+2.2 0 0 2.2 40 86.291 e
+</path>
+<text pos="40 25" stroke="black" type="label" halign="center" valign="center" size="footnote">150</text>
+<path stroke="gray" pen="heavier">
+90 35 m
+90 74.413 l
+</path>
+<path stroke="gray" pen="normal" fill="white">
+2.2 0 0 2.2 90 74.413 e
+</path>
+<text pos="90 25" stroke="black" type="label" halign="center" valign="center" size="footnote">160</text>
+<path stroke="gray" pen="heavier">
+140 35 m
+140 45.254 l
+</path>
+<path stroke="gray" pen="normal" fill="white">
+2.2 0 0 2.2 140 45.254 e
+</path>
+<text pos="140 25" stroke="black" type="label" halign="center" valign="center" size="footnote">170</text>
+<path stroke="gray" pen="heavier">
+190 35 m
+190 57.567 l
+</path>
+<path stroke="gray" pen="normal" fill="white">
+2.2 0 0 2.2 190 57.567 e
+</path>
+<text pos="190 25" stroke="black" type="label" halign="center" valign="center" size="footnote">180</text>
+<path stroke="accent" pen="heavier">
+240 35 m
+240 108.838 l
+</path>
+<path stroke="accent" pen="normal" fill="accent">
+2.2 0 0 2.2 240 108.838 e
+</path>
+<text pos="240 25" stroke="black" type="label" halign="center" valign="center" size="footnote">190</text>
+<path stroke="gray" pen="heavier">
+290 35 m
+290 92.067 l
+</path>
+<path stroke="gray" pen="normal" fill="white">
+2.2 0 0 2.2 290 92.067 e
+</path>
+<text pos="290 25" stroke="black" type="label" halign="center" valign="center" size="footnote">200</text>
+<path stroke="gray" pen="heavier">
+340 35 m
+340 55.425 l
+</path>
+<path stroke="gray" pen="normal" fill="white">
+2.2 0 0 2.2 340 55.425 e
+</path>
+<text pos="340 25" stroke="black" type="label" halign="center" valign="center" size="footnote">210</text>
+<path stroke="gray" pen="heavier">
+390 35 m
+390 42.556 l
+</path>
+<path stroke="gray" pen="normal" fill="white">
+2.2 0 0 2.2 390 42.556 e
+</path>
+<text pos="390 25" stroke="black" type="label" halign="center" valign="center" size="footnote">220</text>
+<path stroke="gray" pen="heavier">
+440 35 m
+440 42.538 l
+</path>
+<path stroke="gray" pen="normal" fill="white">
+2.2 0 0 2.2 440 42.538 e
+</path>
+<text pos="440 25" stroke="black" type="label" halign="center" valign="center" size="footnote">230</text>
+<path stroke="gray" pen="heavier">
+490 35 m
+490 39.975 l
+</path>
+<path stroke="gray" pen="normal" fill="white">
+2.2 0 0 2.2 490 39.975 e
+</path>
+<text pos="500 25" stroke="black" type="label" halign="right" valign="center" size="footnote">$f$ / Hz</text>
+<path stroke="good" pen="normal" dash="dashed">
+270 35 m
+270 151.87 l
+</path>
+<text pos="274 151.87" stroke="good" type="label" halign="left" valign="center" size="footnote">G3 $=$ 196.00 Hz</text>
+<text pos="256.359 141.435" stroke="signal" type="label" halign="right" valign="center" size="footnote">zero-padded: 194.47 Hz $\rightarrow$ G3, $-13.5$ cents</text>
+<text pos="220 92.391" stroke="accent" type="label" halign="right" valign="center" size="footnote">plain FFT: 190 Hz $\rightarrow$ F$\sharp$3</text>
+<text pos="270 8" stroke="gray" type="label" halign="center" valign="center" size="footnote">0.1 s of the G string from \texttt{guitarTunes.mp3}, starting at 9.3 s</text>
+</page>
+</ipe>

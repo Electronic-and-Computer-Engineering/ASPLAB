@@ -1,0 +1,148 @@
+<?xml version="1.0"?>
+<!DOCTYPE ipe SYSTEM "ipe.dtd">
+<ipe version="70218" creator="Ipe 7.2.28">
+<info created="D:20261202120000" modified="D:20261202120000"/>
+<ipestyle name="asp">
+<symbol name="arrow/normal(spx)">
+<path stroke="sym-stroke" fill="sym-stroke" pen="sym-pen">
+0 0 m
+-1 0.333 l
+-1 -0.333 l
+h
+</path>
+</symbol>
+<arrowsize name="normal" value="7"/>
+<arrowsize name="small" value="5"/>
+<color name="black" value="0"/>
+<color name="white" value="1"/>
+<color name="gray" value="0.5"/>
+<color name="lightgray" value="0.85"/>
+<color name="boxfill" value="0.796 0.886 0.929"/>
+<color name="signal" value="0.12 0.39 0.66"/>
+<color name="shifted" value="0.85 0.40 0.10"/>
+<color name="accent" value="0.80 0.15 0.15"/>
+<color name="good" value="0.13 0.55 0.25"/>
+<color name="shade" value="0.93 0.93 0.93"/>
+<color name="okfill" value="0.8 0.91 0.87"/>
+<dashstyle name="dashed" value="[3] 0"/>
+<dashstyle name="dotted" value="[1 2] 0"/>
+<opacity name="opaque" value="1"/>
+<pen name="thin" value="0.3"/>
+<pen name="normal" value="0.4"/>
+<pen name="heavier" value="0.8"/>
+<pen name="fat" value="1.2"/>
+<textsize name="tiny" value="\footnotesize"/>
+<textsize name="footnote" value="\small"/>
+<textsize name="small" value="\normalsize"/>
+<textsize name="normal" value="\normalsize"/>
+<textsize name="large" value="\large"/>
+<textsize name="Large" value="\Large"/>
+<textsize name="huge" value="\huge"/>
+<textstyle name="normal" begin="" end=""/>
+<preamble>\usepackage[utf8]{inputenc}\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{amssymb}\renewcommand{\familydefault}{\sfdefault}</preamble>
+<layout paper="560 210" origin="0 0" frame="560 210"/>
+</ipestyle>
+<page>
+<layer name="alpha"/>
+<view layers="alpha" active="alpha"/>
+<path stroke="lightgray" pen="normal">
+40 115.556 m
+260 115.556 l
+</path>
+<path stroke="shifted" pen="heavier" dash="dashed">
+40 99.756 m
+54.667 104.172 l
+69.333 107.268 l
+84 106.449 l
+98.667 125.535 l
+113.333 128.962 l
+128 125.609 l
+142.667 128.095 l
+157.333 107.274 l
+172 97.095 l
+186.667 116.94 l
+201.333 115.546 l
+216 112.701 l
+230.667 103.773 l
+245.333 133.399 l
+260 136.316 l
+</path>
+<path stroke="signal" pen="heavier">
+40 99.274 m
+54.667 90.299 l
+69.333 99.603 l
+84 116.24 l
+98.667 143.196 l
+113.333 127.058 l
+128 127.482 l
+142.667 135.386 l
+157.333 107.727 l
+172 101.64 l
+186.667 124.169 l
+201.333 120.35 l
+216 120.374 l
+230.667 92.579 l
+245.333 120.759 l
+260 122.752 l
+</path>
+<text pos="40 174" stroke="black" type="label" halign="left" valign="center" size="footnote">new word vs. reference “yes”</text>
+<text pos="260 51" stroke="black" type="label" halign="right" valign="center" size="footnote">band 16</text>
+<text pos="40 51" stroke="black" type="label" halign="left" valign="center" size="footnote">1</text>
+<text pos="150 36" stroke="good" type="label" halign="center" valign="center" size="small">distance $d = 16$</text>
+<path stroke="lightgray" pen="normal">
+310 115.556 m
+530 115.556 l
+</path>
+<path stroke="shifted" pen="heavier" dash="dashed">
+310 105.975 m
+324.667 108.409 l
+339.333 121.725 l
+354 135.812 l
+368.667 147.42 l
+383.333 141.933 l
+398 131.071 l
+412.667 139.653 l
+427.333 106.683 l
+442 118.327 l
+456.667 127.869 l
+471.333 120.907 l
+486 114.088 l
+500.667 85.69 l
+515.333 72.075 l
+530 71.251 l
+</path>
+<path stroke="signal" pen="heavier">
+310 99.274 m
+324.667 90.299 l
+339.333 99.603 l
+354 116.24 l
+368.667 143.196 l
+383.333 127.058 l
+398 127.482 l
+412.667 135.386 l
+427.333 107.727 l
+442 101.64 l
+456.667 124.169 l
+471.333 120.35 l
+486 120.374 l
+500.667 92.579 l
+515.333 120.759 l
+530 122.752 l
+</path>
+<text pos="310 174" stroke="black" type="label" halign="left" valign="center" size="footnote">new word vs. reference “no”</text>
+<text pos="530 51" stroke="black" type="label" halign="right" valign="center" size="footnote">band 16</text>
+<text pos="310 51" stroke="black" type="label" halign="left" valign="center" size="footnote">1</text>
+<text pos="420 36" stroke="accent" type="label" halign="center" valign="center" size="small">distance $d = 37$</text>
+<path stroke="signal" pen="heavier">
+150 195 m
+170 195 l
+</path>
+<text pos="174 195" stroke="signal" type="label" halign="left" valign="center" size="footnote">new word</text>
+<path stroke="shifted" pen="heavier" dash="dashed">
+270 195 m
+290 195 l
+</path>
+<text pos="294 195" stroke="shifted" type="label" halign="left" valign="center" size="footnote">reference</text>
+<text pos="280 8" stroke="gray" type="label" halign="center" valign="center" size="footnote">smallest distance wins: the new word is “yes”</text>
+</page>
+</ipe>
