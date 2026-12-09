@@ -1,0 +1,211 @@
+<?xml version="1.0"?>
+<!DOCTYPE ipe SYSTEM "ipe.dtd">
+<ipe version="70218" creator="ASPLAB native Ipe generator">
+  <ipestyle name="ASPLAB">
+    <layout paper="660 280" origin="0 0" frame="660 280" />
+    <preamble>\usepackage[T1]{fontenc}\renewcommand{\familydefault}{\sfdefault}</preamble>
+    <color name="ink" value="0.12 0.18 0.24" />
+    <color name="blue" value="0.12 0.39 0.66" />
+    <color name="orange" value="0.85 0.40 0.10" />
+    <color name="green" value="0.13 0.55 0.25" />
+    <color name="gray" value="0.78 0.81 0.84" />
+    <color name="white" value="1" />
+    <color name="pale" value="0.90 0.94 0.97" />
+    <color name="muted" value="0.40 0.44 0.49" />
+    <pen name="thin" value=".5" />
+    <pen name="normal" value="1" />
+    <pen name="bold" value="1.6" />
+    <textsize name="normal" value="\small" />
+    <textsize name="heading" value="\large" />
+    <textstyle name="normal" begin="" end="" />
+  </ipestyle>
+  <page>
+    <layer name="alpha" />
+    <view layers="alpha" active="alpha" />
+    <path stroke="white" pen="normal" fill="white">
+0 0 m
+660 0 l
+660 280 l
+0 280 l
+h
+</path>
+    <text pos="20 260" stroke="ink" type="label" halign="left" valign="center" size="heading">Six-tap audio echo: comparing two delays</text>
+    <path stroke="gray" pen="normal">
+55 67 m
+305 67 l
+</path>
+    <path stroke="gray" pen="normal">
+55 67 m
+55 212 l
+</path>
+    <path stroke="gray" pen="normal">
+55 78.6 m
+305 78.6 l
+</path>
+    <text pos="305 221" stroke="ink" type="label" halign="right" valign="center" size="normal" />
+    <text pos="55 221" stroke="ink" type="label" halign="left" valign="center" size="normal" />
+    <text pos="55 227" stroke="ink" type="label" halign="left" valign="center" size="normal">Delay: 100 ms</text>
+    <text pos="180 36" stroke="ink" type="label" halign="center" valign="center" size="normal">Delay (ms)</text>
+    <path stroke="ink" pen="thin">
+65.274 67 m
+65.274 64 l
+</path>
+    <text pos="65.274 55" stroke="ink" type="label" halign="center" valign="center" size="normal">0</text>
+    <path stroke="ink" pen="thin">
+179.4292 67 m
+179.4292 64 l
+</path>
+    <text pos="179.4292 55" stroke="ink" type="label" halign="center" valign="center" size="normal">500</text>
+    <path stroke="ink" pen="thin">
+293.5845 67 m
+293.5845 64 l
+</path>
+    <text pos="293.5845 55" stroke="ink" type="label" halign="center" valign="center" size="normal">1000</text>
+    <path stroke="ink" pen="thin">
+52 78.6 m
+55 78.6 l
+</path>
+    <text pos="47 78.6" stroke="ink" type="label" halign="right" valign="center" size="normal">0</text>
+    <path stroke="ink" pen="thin">
+52 136.6 m
+55 136.6 l
+</path>
+    <text pos="47 136.6" stroke="ink" type="label" halign="right" valign="center" size="normal">0.5</text>
+    <path stroke="ink" pen="thin">
+52 194.6 m
+55 194.6 l
+</path>
+    <text pos="47 194.6" stroke="ink" type="label" halign="right" valign="center" size="normal">1</text>
+    <path stroke="blue" pen="normal">
+65.274 78.6 m
+65.274 194.6 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 65.274 194.6 e
+</path>
+    <path stroke="blue" pen="normal">
+88.105 78.6 m
+88.105 159.8 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 88.105 159.8 e
+</path>
+    <path stroke="blue" pen="normal">
+110.9361 78.6 m
+110.9361 135.44 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 110.9361 135.44 e
+</path>
+    <path stroke="blue" pen="normal">
+133.7671 78.6 m
+133.7671 118.388 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 133.7671 118.388 e
+</path>
+    <path stroke="blue" pen="normal">
+156.5982 78.6 m
+156.5982 106.4516 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 156.5982 106.4516 e
+</path>
+    <path stroke="blue" pen="normal">
+179.4292 78.6 m
+179.4292 98.0961 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 179.4292 98.0961 e
+</path>
+    <path stroke="gray" pen="normal">
+365 67 m
+615 67 l
+</path>
+    <path stroke="gray" pen="normal">
+365 67 m
+365 212 l
+</path>
+    <path stroke="gray" pen="normal">
+365 78.6 m
+615 78.6 l
+</path>
+    <text pos="615 221" stroke="ink" type="label" halign="right" valign="center" size="normal" />
+    <text pos="365 221" stroke="ink" type="label" halign="left" valign="center" size="normal" />
+    <text pos="365 227" stroke="ink" type="label" halign="left" valign="center" size="normal">Delay: 200 ms</text>
+    <text pos="490 36" stroke="ink" type="label" halign="center" valign="center" size="normal">Delay (ms)</text>
+    <path stroke="ink" pen="thin">
+375.274 67 m
+375.274 64 l
+</path>
+    <text pos="375.274 55" stroke="ink" type="label" halign="center" valign="center" size="normal">0</text>
+    <path stroke="ink" pen="thin">
+489.4292 67 m
+489.4292 64 l
+</path>
+    <text pos="489.4292 55" stroke="ink" type="label" halign="center" valign="center" size="normal">500</text>
+    <path stroke="ink" pen="thin">
+603.5845 67 m
+603.5845 64 l
+</path>
+    <text pos="603.5845 55" stroke="ink" type="label" halign="center" valign="center" size="normal">1000</text>
+    <path stroke="ink" pen="thin">
+362 78.6 m
+365 78.6 l
+</path>
+    <text pos="357 78.6" stroke="ink" type="label" halign="right" valign="center" size="normal">0</text>
+    <path stroke="ink" pen="thin">
+362 136.6 m
+365 136.6 l
+</path>
+    <text pos="357 136.6" stroke="ink" type="label" halign="right" valign="center" size="normal">0.5</text>
+    <path stroke="ink" pen="thin">
+362 194.6 m
+365 194.6 l
+</path>
+    <text pos="357 194.6" stroke="ink" type="label" halign="right" valign="center" size="normal">1</text>
+    <path stroke="blue" pen="normal">
+375.274 78.6 m
+375.274 194.6 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 375.274 194.6 e
+</path>
+    <path stroke="blue" pen="normal">
+420.9361 78.6 m
+420.9361 159.8 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 420.9361 159.8 e
+</path>
+    <path stroke="blue" pen="normal">
+466.5982 78.6 m
+466.5982 135.44 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 466.5982 135.44 e
+</path>
+    <path stroke="blue" pen="normal">
+512.2603 78.6 m
+512.2603 118.388 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 512.2603 118.388 e
+</path>
+    <path stroke="blue" pen="normal">
+557.9224 78.6 m
+557.9224 106.4516 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 557.9224 106.4516 e
+</path>
+    <path stroke="blue" pen="normal">
+603.5845 78.6 m
+603.5845 98.0961 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 603.5845 98.0961 e
+</path>
+    <text pos="330 18" stroke="ink" type="label" halign="center" valign="center" size="normal">Illustrated for alpha = 0.7; zero-valued samples are omitted.</text>
+  </page>
+</ipe>

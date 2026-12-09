@@ -1,0 +1,404 @@
+<?xml version="1.0"?>
+<!DOCTYPE ipe SYSTEM "ipe.dtd">
+<ipe version="70218" creator="ASPLAB native Ipe generator">
+  <ipestyle name="ASPLAB">
+    <layout paper="660 280" origin="0 0" frame="660 280" />
+    <preamble>\usepackage[T1]{fontenc}\renewcommand{\familydefault}{\sfdefault}</preamble>
+    <color name="ink" value="0.12 0.18 0.24" />
+    <color name="blue" value="0.12 0.39 0.66" />
+    <color name="orange" value="0.85 0.40 0.10" />
+    <color name="green" value="0.13 0.55 0.25" />
+    <color name="gray" value="0.78 0.81 0.84" />
+    <color name="white" value="1" />
+    <color name="pale" value="0.90 0.94 0.97" />
+    <color name="muted" value="0.40 0.44 0.49" />
+    <pen name="thin" value=".5" />
+    <pen name="normal" value="1" />
+    <pen name="bold" value="1.6" />
+    <textsize name="normal" value="\small" />
+    <textsize name="heading" value="\large" />
+    <textstyle name="normal" begin="" end="" />
+  </ipestyle>
+  <page>
+    <layer name="alpha" />
+    <view layers="alpha" active="alpha" />
+    <path stroke="white" pen="normal" fill="white">
+0 0 m
+660 0 l
+660 280 l
+0 280 l
+h
+</path>
+    <text pos="20 260" stroke="ink" type="label" halign="left" valign="center" size="heading">Three waveforms at 440 Hz, sampled at 16384 Hz</text>
+    <path stroke="gray" pen="normal">
+46 65 m
+201 65 l
+</path>
+    <path stroke="gray" pen="normal">
+46 65 m
+46 210 l
+</path>
+    <path stroke="gray" pen="normal">
+46 137.5 m
+201 137.5 l
+</path>
+    <text pos="201 219" stroke="ink" type="label" halign="right" valign="center" size="normal" />
+    <text pos="46 219" stroke="ink" type="label" halign="left" valign="center" size="normal" />
+    <text pos="46 225" stroke="ink" type="label" halign="left" valign="center" size="normal">Sine</text>
+    <text pos="123.5 34" stroke="ink" type="label" halign="center" valign="center" size="normal">Time (ms)</text>
+    <path stroke="ink" pen="thin">
+46 65 m
+46 62 l
+</path>
+    <text pos="46 53" stroke="ink" type="label" halign="center" valign="center" size="normal">0</text>
+    <path stroke="ink" pen="thin">
+113.3913 65 m
+113.3913 62 l
+</path>
+    <text pos="113.3913 53" stroke="ink" type="label" halign="center" valign="center" size="normal">2</text>
+    <path stroke="ink" pen="thin">
+180.7826 65 m
+180.7826 62 l
+</path>
+    <text pos="180.7826 53" stroke="ink" type="label" halign="center" valign="center" size="normal">4</text>
+    <path stroke="ink" pen="thin">
+43 71.5909 m
+46 71.5909 l
+</path>
+    <text pos="38 71.5909" stroke="ink" type="label" halign="right" valign="center" size="normal">-1</text>
+    <path stroke="ink" pen="thin">
+43 137.5 m
+46 137.5 l
+</path>
+    <text pos="38 137.5" stroke="ink" type="label" halign="right" valign="center" size="normal">0</text>
+    <path stroke="ink" pen="thin">
+43 203.4091 m
+46 203.4091 l
+</path>
+    <text pos="38 203.4091" stroke="ink" type="label" halign="right" valign="center" size="normal">1</text>
+    <path stroke="blue" pen="bold">
+46 137.5 m
+48.0566 148.5687 l
+50.1132 159.3229 l
+52.1699 169.4573 l
+54.2265 178.6839 l
+56.2831 186.7407 l
+58.3397 193.3988 l
+60.3963 198.4692 l
+62.453 201.8076 l
+64.5096 203.3195 l
+66.5662 202.9617 l
+68.6228 200.7445 l
+70.6794 196.7308 l
+72.7361 191.0347 l
+74.7927 183.8179 l
+76.8493 175.2855 l
+78.9059 165.6798 l
+80.9625 155.2736 l
+83.0191 144.3626 l
+85.0758 133.2566 l
+87.1324 122.2712 l
+89.189 111.7183 l
+91.2456 101.8978 l
+93.3022 93.0885 l
+95.3589 85.5408 l
+97.4155 79.469 l
+99.4721 75.0455 l
+101.5287 72.396 l
+103.5853 71.5959 l
+105.642 72.6677 l
+107.6986 75.5811 l
+109.7552 80.2533 l
+111.8118 86.5516 l
+113.8684 94.2971 l
+115.9251 103.2697 l
+117.9817 113.2147 l
+120.0383 123.8495 l
+122.0949 134.872 l
+124.1515 145.9692 l
+126.2082 156.8258 l
+128.2648 167.1335 l
+130.3214 176.5994 l
+132.378 184.9547 l
+134.4346 191.9621 l
+136.4913 197.4224 l
+138.5479 201.1807 l
+140.6045 203.1301 l
+142.6611 203.2153 l
+144.7177 201.4339 l
+146.7744 197.8364 l
+148.831 192.5251 l
+150.8876 185.6507 l
+152.9442 177.4087 l
+155.0008 168.033 l
+157.0574 157.7901 l
+159.1141 146.9708 l
+161.1707 135.8825 l
+163.2273 124.8402 l
+165.2839 114.1574 l
+167.3405 104.1377 l
+169.3972 95.0656 l
+171.4538 87.1989 l
+173.5104 80.761 l
+175.567 75.9348 l
+177.6236 72.8573 l
+179.6803 71.616 l
+181.7369 72.2462 l
+183.7935 74.7298 l
+185.8501 78.9965 l
+187.9067 84.9249 l
+189.9634 92.3468 l
+192.02 101.0512 l
+194.0766 110.7909 l
+196.1332 121.2893 l
+198.1898 132.2482 l
+</path>
+    <path stroke="gray" pen="normal">
+261 65 m
+416 65 l
+</path>
+    <path stroke="gray" pen="normal">
+261 65 m
+261 210 l
+</path>
+    <path stroke="gray" pen="normal">
+261 137.5 m
+416 137.5 l
+</path>
+    <text pos="416 219" stroke="ink" type="label" halign="right" valign="center" size="normal" />
+    <text pos="261 219" stroke="ink" type="label" halign="left" valign="center" size="normal" />
+    <text pos="261 225" stroke="ink" type="label" halign="left" valign="center" size="normal">Square</text>
+    <text pos="338.5 34" stroke="ink" type="label" halign="center" valign="center" size="normal">Time (ms)</text>
+    <path stroke="ink" pen="thin">
+261 65 m
+261 62 l
+</path>
+    <text pos="261 53" stroke="ink" type="label" halign="center" valign="center" size="normal">0</text>
+    <path stroke="ink" pen="thin">
+328.3913 65 m
+328.3913 62 l
+</path>
+    <text pos="328.3913 53" stroke="ink" type="label" halign="center" valign="center" size="normal">2</text>
+    <path stroke="ink" pen="thin">
+395.7826 65 m
+395.7826 62 l
+</path>
+    <text pos="395.7826 53" stroke="ink" type="label" halign="center" valign="center" size="normal">4</text>
+    <path stroke="ink" pen="thin">
+258 71.5909 m
+261 71.5909 l
+</path>
+    <text pos="253 71.5909" stroke="ink" type="label" halign="right" valign="center" size="normal">-1</text>
+    <path stroke="ink" pen="thin">
+258 137.5 m
+261 137.5 l
+</path>
+    <text pos="253 137.5" stroke="ink" type="label" halign="right" valign="center" size="normal">0</text>
+    <path stroke="ink" pen="thin">
+258 203.4091 m
+261 203.4091 l
+</path>
+    <text pos="253 203.4091" stroke="ink" type="label" halign="right" valign="center" size="normal">1</text>
+    <path stroke="orange" pen="bold">
+261 137.5 m
+263.0566 177.0455 l
+265.1132 177.0455 l
+267.1699 177.0455 l
+269.2265 177.0455 l
+271.2831 177.0455 l
+273.3397 177.0455 l
+275.3963 177.0455 l
+277.453 177.0455 l
+279.5096 177.0455 l
+281.5662 177.0455 l
+283.6228 177.0455 l
+285.6794 177.0455 l
+287.7361 177.0455 l
+289.7927 177.0455 l
+291.8493 177.0455 l
+293.9059 177.0455 l
+295.9625 177.0455 l
+298.0191 177.0455 l
+300.0758 137.5 l
+302.1324 137.5 l
+304.189 137.5 l
+306.2456 137.5 l
+308.3022 137.5 l
+310.3589 137.5 l
+312.4155 137.5 l
+314.4721 137.5 l
+316.5287 137.5 l
+318.5853 137.5 l
+320.642 137.5 l
+322.6986 137.5 l
+324.7552 137.5 l
+326.8118 137.5 l
+328.8684 137.5 l
+330.9251 137.5 l
+332.9817 137.5 l
+335.0383 137.5 l
+337.0949 137.5 l
+339.1515 177.0455 l
+341.2082 177.0455 l
+343.2648 177.0455 l
+345.3214 177.0455 l
+347.378 177.0455 l
+349.4346 177.0455 l
+351.4913 177.0455 l
+353.5479 177.0455 l
+355.6045 177.0455 l
+357.6611 177.0455 l
+359.7177 177.0455 l
+361.7744 177.0455 l
+363.831 177.0455 l
+365.8876 177.0455 l
+367.9442 177.0455 l
+370.0008 177.0455 l
+372.0574 177.0455 l
+374.1141 177.0455 l
+376.1707 137.5 l
+378.2273 137.5 l
+380.2839 137.5 l
+382.3405 137.5 l
+384.3972 137.5 l
+386.4538 137.5 l
+388.5104 137.5 l
+390.567 137.5 l
+392.6236 137.5 l
+394.6803 137.5 l
+396.7369 137.5 l
+398.7935 137.5 l
+400.8501 137.5 l
+402.9067 137.5 l
+404.9634 137.5 l
+407.02 137.5 l
+409.0766 137.5 l
+411.1332 137.5 l
+413.1898 137.5 l
+</path>
+    <path stroke="gray" pen="normal">
+476 65 m
+631 65 l
+</path>
+    <path stroke="gray" pen="normal">
+476 65 m
+476 210 l
+</path>
+    <path stroke="gray" pen="normal">
+476 137.5 m
+631 137.5 l
+</path>
+    <text pos="631 219" stroke="ink" type="label" halign="right" valign="center" size="normal" />
+    <text pos="476 219" stroke="ink" type="label" halign="left" valign="center" size="normal" />
+    <text pos="476 225" stroke="ink" type="label" halign="left" valign="center" size="normal">Three sines</text>
+    <text pos="553.5 34" stroke="ink" type="label" halign="center" valign="center" size="normal">Time (ms)</text>
+    <path stroke="ink" pen="thin">
+476 65 m
+476 62 l
+</path>
+    <text pos="476 53" stroke="ink" type="label" halign="center" valign="center" size="normal">0</text>
+    <path stroke="ink" pen="thin">
+543.3913 65 m
+543.3913 62 l
+</path>
+    <text pos="543.3913 53" stroke="ink" type="label" halign="center" valign="center" size="normal">2</text>
+    <path stroke="ink" pen="thin">
+610.7826 65 m
+610.7826 62 l
+</path>
+    <text pos="610.7826 53" stroke="ink" type="label" halign="center" valign="center" size="normal">4</text>
+    <path stroke="ink" pen="thin">
+473 71.5909 m
+476 71.5909 l
+</path>
+    <text pos="468 71.5909" stroke="ink" type="label" halign="right" valign="center" size="normal">-1</text>
+    <path stroke="ink" pen="thin">
+473 137.5 m
+476 137.5 l
+</path>
+    <text pos="468 137.5" stroke="ink" type="label" halign="right" valign="center" size="normal">0</text>
+    <path stroke="ink" pen="thin">
+473 203.4091 m
+476 203.4091 l
+</path>
+    <text pos="468 203.4091" stroke="ink" type="label" halign="right" valign="center" size="normal">1</text>
+    <path stroke="green" pen="bold">
+476 137.5 m
+478.0566 154.8065 l
+480.1132 169.3797 l
+482.1699 179.3671 l
+484.2265 184.3206 l
+486.2831 185.1601 l
+488.3397 183.6126 l
+490.3963 181.3865 l
+492.453 179.4437 l
+494.5096 177.6854 l
+496.5662 175.1717 l
+498.6228 170.7583 l
+500.6794 163.8441 l
+502.7361 154.8753 l
+504.7927 145.3578 l
+506.8493 137.3522 l
+508.9059 132.6591 l
+510.9625 132.0447 l
+513.0191 134.8515 l
+515.0758 139.1745 l
+517.1324 142.5466 l
+519.189 142.8538 l
+521.2456 139.1061 l
+523.3022 131.7486 l
+525.3589 122.3977 l
+527.4155 113.1311 l
+529.4721 105.6477 l
+531.5287 100.6637 l
+533.5853 97.7957 l
+535.642 95.9638 l
+537.6986 94.1122 l
+539.7552 91.9044 l
+541.8118 90.0604 l
+543.8684 90.1664 l
+545.9251 94.0221 l
+547.9817 102.8043 l
+550.0383 116.4134 l
+552.0949 133.3006 l
+554.1515 150.8696 l
+556.2082 166.301 l
+558.2648 177.4688 l
+560.3214 183.5741 l
+562.378 185.2473 l
+564.4346 184.0953 l
+566.4913 181.906 l
+568.5479 179.8654 l
+570.6045 178.1252 l
+572.6611 175.8985 l
+574.7177 172.0197 l
+576.7744 165.6996 l
+578.831 157.1151 l
+580.8876 147.5497 l
+582.9442 139.0003 l
+585.0008 133.4065 l
+587.0574 131.833 l
+589.1141 133.9648 l
+591.1707 138.1457 l
+593.2273 141.9615 l
+595.2839 143.1336 l
+597.3405 140.3573 l
+599.3972 133.7414 l
+601.4538 124.6773 l
+603.5104 115.2106 l
+605.567 107.1985 l
+607.6236 101.6206 l
+609.6803 98.3345 l
+611.7369 96.3667 l
+613.7935 94.586 l
+615.8501 92.4376 l
+617.9067 90.3887 l
+619.9634 89.8657 l
+622.02 92.6925 l
+624.0766 100.2648 l
+626.1332 112.8213 l
+628.1898 129.1404 l
+</path>
+    <text pos="330 18" stroke="ink" type="label" halign="center" valign="center" size="normal">Same fundamental frequency; different harmonic composition.</text>
+  </page>
+</ipe>

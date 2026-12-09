@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="280" viewBox="0 0 660 280">
+  <title>lab01-signals-and-systems — native Ipe drawing</title>
+  <path d="M 0 280 L 660 280 L 660 0 L 0 0 Z" stroke="#ffffff" fill="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="20" y="20" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="16" text-anchor="start" dominant-baseline="central">Linear convolution: a small illustrative example</text>
+  <path d="M 46 215 L 201 215" stroke="#c7cfd6" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M 46 215 L 46 70" stroke="#c7cfd6" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M 46 178.75 L 201 178.75" stroke="#c7cfd6" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="201" y="61" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central" />
+  <text x="46" y="61" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="start" dominant-baseline="central" />
+  <text x="46" y="55" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="start" dominant-baseline="central">Input x[n]</text>
+  <text x="123.5" y="246" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">Sample index n</text>
+  <path d="M 62.3158 215 L 62.3158 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="62.3158" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">0</text>
+  <path d="M 103.1053 215 L 103.1053 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="103.1053" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">1</text>
+  <path d="M 143.8947 215 L 143.8947 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="143.8947" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">2</text>
+  <path d="M 184.6842 215 L 184.6842 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="184.6842" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">3</text>
+  <path d="M 43 178.75 L 46 178.75" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="38" y="178.75" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central">0</text>
+  <path d="M 43 133.4375 L 46 133.4375" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="38" y="133.4375" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central">1</text>
+  <path d="M 43 88.125 L 46 88.125" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="38" y="88.125" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central">2</text>
+  <path d="M 62.3158 178.75 L 62.3158 133.4375" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="62.3158" cy="133.4375" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <path d="M 103.1053 178.75 L 103.1053 88.125" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="103.1053" cy="88.125" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <path d="M 143.8947 178.75 L 143.8947 133.4375" stroke="#1f63a8" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="143.8947" cy="133.4375" rx="2" ry="2" fill="#1f63a8" stroke="#1f63a8" stroke-width=".5" />
+  <path d="M 261 215 L 416 215" stroke="#c7cfd6" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M 261 215 L 261 70" stroke="#c7cfd6" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M 261 178.75 L 416 178.75" stroke="#c7cfd6" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="416" y="61" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central" />
+  <text x="261" y="61" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="start" dominant-baseline="central" />
+  <text x="261" y="55" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="start" dominant-baseline="central">Impulse response h[n]</text>
+  <text x="338.5" y="246" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">Sample index n</text>
+  <path d="M 277.3158 215 L 277.3158 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="277.3158" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">0</text>
+  <path d="M 318.1053 215 L 318.1053 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="318.1053" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">1</text>
+  <path d="M 358.8947 215 L 358.8947 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="358.8947" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">2</text>
+  <path d="M 399.6842 215 L 399.6842 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="399.6842" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">3</text>
+  <path d="M 258 178.75 L 261 178.75" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="253" y="178.75" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central">0</text>
+  <path d="M 258 133.4375 L 261 133.4375" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="253" y="133.4375" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central">1</text>
+  <path d="M 258 88.125 L 261 88.125" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="253" y="88.125" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central">2</text>
+  <path d="M 277.3158 178.75 L 277.3158 133.4375" stroke="#d9661a" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="277.3158" cy="133.4375" rx="2" ry="2" fill="#d9661a" stroke="#d9661a" stroke-width=".5" />
+  <path d="M 318.1053 178.75 L 318.1053 201.4062" stroke="#d9661a" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="318.1053" cy="201.4062" rx="2" ry="2" fill="#d9661a" stroke="#d9661a" stroke-width=".5" />
+  <path d="M 476 215 L 631 215" stroke="#c7cfd6" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M 476 215 L 476 70" stroke="#c7cfd6" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M 476 178.75 L 631 178.75" stroke="#c7cfd6" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="631" y="61" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central" />
+  <text x="476" y="61" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="start" dominant-baseline="central" />
+  <text x="476" y="55" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="start" dominant-baseline="central">Output y[n]</text>
+  <text x="553.5" y="246" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">Sample index n</text>
+  <path d="M 492.3158 215 L 492.3158 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="492.3158" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">0</text>
+  <path d="M 533.1053 215 L 533.1053 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="533.1053" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">1</text>
+  <path d="M 573.8947 215 L 573.8947 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="573.8947" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">2</text>
+  <path d="M 614.6842 215 L 614.6842 218" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="614.6842" y="227" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">3</text>
+  <path d="M 473 178.75 L 476 178.75" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="468" y="178.75" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central">0</text>
+  <path d="M 473 133.4375 L 476 133.4375" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="468" y="133.4375" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central">1</text>
+  <path d="M 473 88.125 L 476 88.125" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="468" y="88.125" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central">2</text>
+  <path d="M 492.3158 178.75 L 492.3158 133.4375" stroke="#218c40" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="492.3158" cy="133.4375" rx="2" ry="2" fill="#218c40" stroke="#218c40" stroke-width=".5" />
+  <path d="M 533.1053 178.75 L 533.1053 110.7812" stroke="#218c40" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="533.1053" cy="110.7812" rx="2" ry="2" fill="#218c40" stroke="#218c40" stroke-width=".5" />
+  <path d="M 573.8947 178.75 L 573.8947 178.75" stroke="#218c40" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="573.8947" cy="178.75" rx="2" ry="2" fill="#218c40" stroke="#218c40" stroke-width=".5" />
+  <path d="M 614.6842 178.75 L 614.6842 201.4062" stroke="#218c40" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="614.6842" cy="201.4062" rx="2" ry="2" fill="#218c40" stroke="#218c40" stroke-width=".5" />
+  <text x="330" y="262" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">Full convolution: three input samples and two taps produce four output samples.</text>
+</svg>

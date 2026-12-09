@@ -1,0 +1,271 @@
+<?xml version="1.0"?>
+<!DOCTYPE ipe SYSTEM "ipe.dtd">
+<ipe version="70218" creator="ASPLAB native Ipe generator">
+  <ipestyle name="ASPLAB">
+    <layout paper="660 280" origin="0 0" frame="660 280" />
+    <preamble>\usepackage[T1]{fontenc}\renewcommand{\familydefault}{\sfdefault}</preamble>
+    <color name="ink" value="0.12 0.18 0.24" />
+    <color name="blue" value="0.12 0.39 0.66" />
+    <color name="orange" value="0.85 0.40 0.10" />
+    <color name="green" value="0.13 0.55 0.25" />
+    <color name="gray" value="0.78 0.81 0.84" />
+    <color name="white" value="1" />
+    <color name="pale" value="0.90 0.94 0.97" />
+    <color name="muted" value="0.40 0.44 0.49" />
+    <pen name="thin" value=".5" />
+    <pen name="normal" value="1" />
+    <pen name="bold" value="1.6" />
+    <textsize name="normal" value="\small" />
+    <textsize name="heading" value="\large" />
+    <textstyle name="normal" begin="" end="" />
+  </ipestyle>
+  <page>
+    <layer name="alpha" />
+    <view layers="alpha" active="alpha" />
+    <path stroke="white" pen="normal" fill="white">
+0 0 m
+660 0 l
+660 280 l
+0 280 l
+h
+</path>
+    <text pos="20 260" stroke="ink" type="label" halign="left" valign="center" size="heading">Impulse and unit step</text>
+    <path stroke="gray" pen="normal">
+48 67 m
+303 67 l
+</path>
+    <path stroke="gray" pen="normal">
+48 67 m
+48 212 l
+</path>
+    <path stroke="gray" pen="normal">
+48 83.1111 m
+303 83.1111 l
+</path>
+    <text pos="303 221" stroke="ink" type="label" halign="right" valign="center" size="normal" />
+    <text pos="48 221" stroke="ink" type="label" halign="left" valign="center" size="normal" />
+    <text pos="48 227" stroke="ink" type="label" halign="left" valign="center" size="normal">Unit impulse</text>
+    <text pos="175.5 36" stroke="ink" type="label" halign="center" valign="center" size="normal">Sample index n</text>
+    <path stroke="ink" pen="thin">
+57.4444 67 m
+57.4444 64 l
+</path>
+    <text pos="57.4444 55" stroke="ink" type="label" halign="center" valign="center" size="normal">-5</text>
+    <path stroke="ink" pen="thin">
+175.5 67 m
+175.5 64 l
+</path>
+    <text pos="175.5 55" stroke="ink" type="label" halign="center" valign="center" size="normal">0</text>
+    <path stroke="ink" pen="thin">
+293.5556 67 m
+293.5556 64 l
+</path>
+    <text pos="293.5556 55" stroke="ink" type="label" halign="center" valign="center" size="normal">5</text>
+    <path stroke="ink" pen="thin">
+45 83.1111 m
+48 83.1111 l
+</path>
+    <text pos="40 83.1111" stroke="ink" type="label" halign="right" valign="center" size="normal">0</text>
+    <path stroke="ink" pen="thin">
+45 190.5185 m
+48 190.5185 l
+</path>
+    <text pos="40 190.5185" stroke="ink" type="label" halign="right" valign="center" size="normal">1</text>
+    <path stroke="blue" pen="normal">
+57.4444 83.1111 m
+57.4444 83.1111 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 57.4444 83.1111 e
+</path>
+    <path stroke="blue" pen="normal">
+81.0556 83.1111 m
+81.0556 83.1111 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 81.0556 83.1111 e
+</path>
+    <path stroke="blue" pen="normal">
+104.6667 83.1111 m
+104.6667 83.1111 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 104.6667 83.1111 e
+</path>
+    <path stroke="blue" pen="normal">
+128.2778 83.1111 m
+128.2778 83.1111 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 128.2778 83.1111 e
+</path>
+    <path stroke="blue" pen="normal">
+151.8889 83.1111 m
+151.8889 83.1111 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 151.8889 83.1111 e
+</path>
+    <path stroke="blue" pen="normal">
+175.5 83.1111 m
+175.5 190.5185 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 175.5 190.5185 e
+</path>
+    <path stroke="blue" pen="normal">
+199.1111 83.1111 m
+199.1111 83.1111 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 199.1111 83.1111 e
+</path>
+    <path stroke="blue" pen="normal">
+222.7222 83.1111 m
+222.7222 83.1111 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 222.7222 83.1111 e
+</path>
+    <path stroke="blue" pen="normal">
+246.3333 83.1111 m
+246.3333 83.1111 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 246.3333 83.1111 e
+</path>
+    <path stroke="blue" pen="normal">
+269.9444 83.1111 m
+269.9444 83.1111 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 269.9444 83.1111 e
+</path>
+    <path stroke="blue" pen="normal">
+293.5556 83.1111 m
+293.5556 83.1111 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 293.5556 83.1111 e
+</path>
+    <path stroke="gray" pen="normal">
+365 67 m
+620 67 l
+</path>
+    <path stroke="gray" pen="normal">
+365 67 m
+365 212 l
+</path>
+    <path stroke="gray" pen="normal">
+365 83.1111 m
+620 83.1111 l
+</path>
+    <text pos="620 221" stroke="ink" type="label" halign="right" valign="center" size="normal" />
+    <text pos="365 221" stroke="ink" type="label" halign="left" valign="center" size="normal" />
+    <text pos="365 227" stroke="ink" type="label" halign="left" valign="center" size="normal">Unit step</text>
+    <text pos="492.5 36" stroke="ink" type="label" halign="center" valign="center" size="normal">Sample index n</text>
+    <path stroke="ink" pen="thin">
+374.4444 67 m
+374.4444 64 l
+</path>
+    <text pos="374.4444 55" stroke="ink" type="label" halign="center" valign="center" size="normal">-5</text>
+    <path stroke="ink" pen="thin">
+492.5 67 m
+492.5 64 l
+</path>
+    <text pos="492.5 55" stroke="ink" type="label" halign="center" valign="center" size="normal">0</text>
+    <path stroke="ink" pen="thin">
+610.5556 67 m
+610.5556 64 l
+</path>
+    <text pos="610.5556 55" stroke="ink" type="label" halign="center" valign="center" size="normal">5</text>
+    <path stroke="ink" pen="thin">
+362 83.1111 m
+365 83.1111 l
+</path>
+    <text pos="357 83.1111" stroke="ink" type="label" halign="right" valign="center" size="normal">0</text>
+    <path stroke="ink" pen="thin">
+362 190.5185 m
+365 190.5185 l
+</path>
+    <text pos="357 190.5185" stroke="ink" type="label" halign="right" valign="center" size="normal">1</text>
+    <path stroke="blue" pen="normal">
+374.4444 83.1111 m
+374.4444 83.1111 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 374.4444 83.1111 e
+</path>
+    <path stroke="blue" pen="normal">
+398.0556 83.1111 m
+398.0556 83.1111 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 398.0556 83.1111 e
+</path>
+    <path stroke="blue" pen="normal">
+421.6667 83.1111 m
+421.6667 83.1111 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 421.6667 83.1111 e
+</path>
+    <path stroke="blue" pen="normal">
+445.2778 83.1111 m
+445.2778 83.1111 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 445.2778 83.1111 e
+</path>
+    <path stroke="blue" pen="normal">
+468.8889 83.1111 m
+468.8889 83.1111 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 468.8889 83.1111 e
+</path>
+    <path stroke="blue" pen="normal">
+492.5 83.1111 m
+492.5 190.5185 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 492.5 190.5185 e
+</path>
+    <path stroke="blue" pen="normal">
+516.1111 83.1111 m
+516.1111 190.5185 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 516.1111 190.5185 e
+</path>
+    <path stroke="blue" pen="normal">
+539.7222 83.1111 m
+539.7222 190.5185 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 539.7222 190.5185 e
+</path>
+    <path stroke="blue" pen="normal">
+563.3333 83.1111 m
+563.3333 190.5185 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 563.3333 190.5185 e
+</path>
+    <path stroke="blue" pen="normal">
+586.9444 83.1111 m
+586.9444 190.5185 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 586.9444 190.5185 e
+</path>
+    <path stroke="blue" pen="normal">
+610.5556 83.1111 m
+610.5556 190.5185 l
+</path>
+    <path stroke="blue" fill="blue" pen="thin">
+2 0 0 2 610.5556 190.5185 e
+</path>
+    <text pos="330 18" stroke="ink" type="label" halign="center" valign="center" size="normal">Each marker represents one discrete-time sample.</text>
+  </page>
+</ipe>

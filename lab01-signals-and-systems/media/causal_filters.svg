@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="280" viewBox="0 0 660 280">
+  <title>lab01-signals-and-systems — native Ipe drawing</title>
+  <path d="M 0 280 L 660 280 L 660 0 L 0 0 Z" stroke="#ffffff" fill="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="20" y="20" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="16" text-anchor="start" dominant-baseline="central">Causal filters: response to an isolated outlier</text>
+  <path d="M 60 218 L 615 218" stroke="#c7cfd6" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M 60 218 L 60 63" stroke="#c7cfd6" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M 60 214.5556 L 615 214.5556" stroke="#c7cfd6" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="615" y="54" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central" />
+  <text x="60" y="54" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="start" dominant-baseline="central" />
+  <text x="60" y="48" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="start" dominant-baseline="central">Input and filtered signals</text>
+  <text x="337.5" y="249" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">Sample index n</text>
+  <path d="M 66.7683 218 L 66.7683 221" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="66.7683" y="230" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">0</text>
+  <path d="M 179.5732 218 L 179.5732 221" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="179.5732" y="230" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">5</text>
+  <path d="M 292.378 218 L 292.378 221" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="292.378" y="230" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">10</text>
+  <path d="M 405.1829 218 L 405.1829 221" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="405.1829" y="230" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">15</text>
+  <path d="M 517.9878 218 L 517.9878 221" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="517.9878" y="230" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">20</text>
+  <path d="M 608.2317 218 L 608.2317 221" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="608.2317" y="230" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">24</text>
+  <path d="M 57 214.5556 L 60 214.5556" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="52" y="214.5556" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central">0</text>
+  <path d="M 57 191.5926 L 60 191.5926" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="52" y="191.5926" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central">1</text>
+  <path d="M 57 168.6296 L 60 168.6296" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="52" y="168.6296" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central">2</text>
+  <path d="M 57 122.7037 L 60 122.7037" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="52" y="122.7037" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central">4</text>
+  <path d="M 57 76.7778 L 60 76.7778" stroke="#1f2e3d" fill="none" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="52" y="76.7778" fill="#1f2e3d" font-family="Arial, sans-serif" font-size="11" text-anchor="end" dominant-baseline="central">6</text>
+  <path d="M 66.7683 191.5926 L 89.3293 191.5926 L 111.8902 191.5926 L 134.4512 191.5926 L 157.0122 191.5926 L 179.5732 191.5926 L 202.1341 191.5926 L 224.6951 191.5926 L 247.2561 191.5926 L 269.8171 191.5926 L 292.378 76.7778 L 314.939 191.5926 L 337.5 191.5926 L 360.061 191.5926 L 382.622 191.5926 L 405.1829 191.5926 L 427.7439 191.5926 L 450.3049 191.5926 L 472.8659 191.5926 L 495.4268 191.5926 L 517.9878 191.5926 L 540.5488 191.5926 L 563.1098 191.5926 L 585.6707 191.5926 L 608.2317 191.5926" stroke="#66707d" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M 66.7683 209.963 L 89.3293 205.3704 L 111.8902 200.7778 L 134.4512 196.1852 L 157.0122 191.5926 L 179.5732 191.5926 L 202.1341 191.5926 L 224.6951 191.5926 L 247.2561 191.5926 L 269.8171 191.5926 L 292.378 168.6296 L 314.939 168.6296 L 337.5 168.6296 L 360.061 168.6296 L 382.622 168.6296 L 405.1829 191.5926 L 427.7439 191.5926 L 450.3049 191.5926 L 472.8659 191.5926 L 495.4268 191.5926 L 517.9878 191.5926 L 540.5488 191.5926 L 563.1098 191.5926 L 585.6707 191.5926 L 608.2317 191.5926" stroke="#1f63a8" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M 66.7683 211.6852 L 89.3293 205.9444 L 111.8902 200.2037 L 134.4512 194.463 L 157.0122 191.5926 L 179.5732 191.5926 L 202.1341 191.5926 L 224.6951 191.5926 L 247.2561 191.5926 L 269.8171 191.5926 L 292.378 177.2407 L 314.939 162.8889 L 337.5 162.8889 L 360.061 162.8889 L 382.622 177.2407 L 405.1829 191.5926 L 427.7439 191.5926 L 450.3049 191.5926 L 472.8659 191.5926 L 495.4268 191.5926 L 517.9878 191.5926 L 540.5488 191.5926 L 563.1098 191.5926 L 585.6707 191.5926 L 608.2317 191.5926" stroke="#d9661a" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M 66.7683 214.5556 L 89.3293 214.5556 L 111.8902 191.5926 L 134.4512 191.5926 L 157.0122 191.5926 L 179.5732 191.5926 L 202.1341 191.5926 L 224.6951 191.5926 L 247.2561 191.5926 L 269.8171 191.5926 L 292.378 191.5926 L 314.939 191.5926 L 337.5 191.5926 L 360.061 191.5926 L 382.622 191.5926 L 405.1829 191.5926 L 427.7439 191.5926 L 450.3049 191.5926 L 472.8659 191.5926 L 495.4268 191.5926 L 517.9878 191.5926 L 540.5488 191.5926 L 563.1098 191.5926 L 585.6707 191.5926 L 608.2317 191.5926" stroke="#218c40" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M 33 262 L 48 262" stroke="#66707d" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="53" y="262" fill="#66707d" font-family="Arial, sans-serif" font-size="11" text-anchor="start" dominant-baseline="central">Input</text>
+  <path d="M 183 262 L 198 262" stroke="#1f63a8" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="203" y="262" fill="#1f63a8" font-family="Arial, sans-serif" font-size="11" text-anchor="start" dominant-baseline="central">Moving average</text>
+  <path d="M 353 262 L 368 262" stroke="#d9661a" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="373" y="262" fill="#d9661a" font-family="Arial, sans-serif" font-size="11" text-anchor="start" dominant-baseline="central">Weighted average</text>
+  <path d="M 523 262 L 538 262" stroke="#218c40" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="543" y="262" fill="#218c40" font-family="Arial, sans-serif" font-size="11" text-anchor="start" dominant-baseline="central">Median</text>
+</svg>

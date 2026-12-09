@@ -1,0 +1,233 @@
+<?xml version="1.0"?>
+<!DOCTYPE ipe SYSTEM "ipe.dtd">
+<ipe version="70218" creator="ASPLAB native Ipe generator">
+  <ipestyle name="ASPLAB">
+    <layout paper="660 280" origin="0 0" frame="660 280" />
+    <preamble>\usepackage[T1]{fontenc}\renewcommand{\familydefault}{\sfdefault}</preamble>
+    <color name="ink" value="0.12 0.18 0.24" />
+    <color name="blue" value="0.12 0.39 0.66" />
+    <color name="orange" value="0.85 0.40 0.10" />
+    <color name="green" value="0.13 0.55 0.25" />
+    <color name="gray" value="0.78 0.81 0.84" />
+    <color name="white" value="1" />
+    <color name="pale" value="0.90 0.94 0.97" />
+    <color name="muted" value="0.40 0.44 0.49" />
+    <pen name="thin" value=".5" />
+    <pen name="normal" value="1" />
+    <pen name="bold" value="1.6" />
+    <textsize name="normal" value="\small" />
+    <textsize name="heading" value="\large" />
+    <textstyle name="normal" begin="" end="" />
+  </ipestyle>
+  <page>
+    <layer name="alpha" />
+    <view layers="alpha" active="alpha" />
+    <path stroke="white" pen="normal" fill="white">
+0 0 m
+660 0 l
+660 280 l
+0 280 l
+h
+</path>
+    <text pos="20 260" stroke="ink" type="label" halign="left" valign="center" size="heading">Causal filters: response to an isolated outlier</text>
+    <path stroke="gray" pen="normal">
+60 62 m
+615 62 l
+</path>
+    <path stroke="gray" pen="normal">
+60 62 m
+60 217 l
+</path>
+    <path stroke="gray" pen="normal">
+60 65.4444 m
+615 65.4444 l
+</path>
+    <text pos="615 226" stroke="ink" type="label" halign="right" valign="center" size="normal" />
+    <text pos="60 226" stroke="ink" type="label" halign="left" valign="center" size="normal" />
+    <text pos="60 232" stroke="ink" type="label" halign="left" valign="center" size="normal">Input and filtered signals</text>
+    <text pos="337.5 31" stroke="ink" type="label" halign="center" valign="center" size="normal">Sample index n</text>
+    <path stroke="ink" pen="thin">
+66.7683 62 m
+66.7683 59 l
+</path>
+    <text pos="66.7683 50" stroke="ink" type="label" halign="center" valign="center" size="normal">0</text>
+    <path stroke="ink" pen="thin">
+179.5732 62 m
+179.5732 59 l
+</path>
+    <text pos="179.5732 50" stroke="ink" type="label" halign="center" valign="center" size="normal">5</text>
+    <path stroke="ink" pen="thin">
+292.378 62 m
+292.378 59 l
+</path>
+    <text pos="292.378 50" stroke="ink" type="label" halign="center" valign="center" size="normal">10</text>
+    <path stroke="ink" pen="thin">
+405.1829 62 m
+405.1829 59 l
+</path>
+    <text pos="405.1829 50" stroke="ink" type="label" halign="center" valign="center" size="normal">15</text>
+    <path stroke="ink" pen="thin">
+517.9878 62 m
+517.9878 59 l
+</path>
+    <text pos="517.9878 50" stroke="ink" type="label" halign="center" valign="center" size="normal">20</text>
+    <path stroke="ink" pen="thin">
+608.2317 62 m
+608.2317 59 l
+</path>
+    <text pos="608.2317 50" stroke="ink" type="label" halign="center" valign="center" size="normal">24</text>
+    <path stroke="ink" pen="thin">
+57 65.4444 m
+60 65.4444 l
+</path>
+    <text pos="52 65.4444" stroke="ink" type="label" halign="right" valign="center" size="normal">0</text>
+    <path stroke="ink" pen="thin">
+57 88.4074 m
+60 88.4074 l
+</path>
+    <text pos="52 88.4074" stroke="ink" type="label" halign="right" valign="center" size="normal">1</text>
+    <path stroke="ink" pen="thin">
+57 111.3704 m
+60 111.3704 l
+</path>
+    <text pos="52 111.3704" stroke="ink" type="label" halign="right" valign="center" size="normal">2</text>
+    <path stroke="ink" pen="thin">
+57 157.2963 m
+60 157.2963 l
+</path>
+    <text pos="52 157.2963" stroke="ink" type="label" halign="right" valign="center" size="normal">4</text>
+    <path stroke="ink" pen="thin">
+57 203.2222 m
+60 203.2222 l
+</path>
+    <text pos="52 203.2222" stroke="ink" type="label" halign="right" valign="center" size="normal">6</text>
+    <path stroke="muted" pen="bold">
+66.7683 88.4074 m
+89.3293 88.4074 l
+111.8902 88.4074 l
+134.4512 88.4074 l
+157.0122 88.4074 l
+179.5732 88.4074 l
+202.1341 88.4074 l
+224.6951 88.4074 l
+247.2561 88.4074 l
+269.8171 88.4074 l
+292.378 203.2222 l
+314.939 88.4074 l
+337.5 88.4074 l
+360.061 88.4074 l
+382.622 88.4074 l
+405.1829 88.4074 l
+427.7439 88.4074 l
+450.3049 88.4074 l
+472.8659 88.4074 l
+495.4268 88.4074 l
+517.9878 88.4074 l
+540.5488 88.4074 l
+563.1098 88.4074 l
+585.6707 88.4074 l
+608.2317 88.4074 l
+</path>
+    <path stroke="blue" pen="bold">
+66.7683 70.037 m
+89.3293 74.6296 l
+111.8902 79.2222 l
+134.4512 83.8148 l
+157.0122 88.4074 l
+179.5732 88.4074 l
+202.1341 88.4074 l
+224.6951 88.4074 l
+247.2561 88.4074 l
+269.8171 88.4074 l
+292.378 111.3704 l
+314.939 111.3704 l
+337.5 111.3704 l
+360.061 111.3704 l
+382.622 111.3704 l
+405.1829 88.4074 l
+427.7439 88.4074 l
+450.3049 88.4074 l
+472.8659 88.4074 l
+495.4268 88.4074 l
+517.9878 88.4074 l
+540.5488 88.4074 l
+563.1098 88.4074 l
+585.6707 88.4074 l
+608.2317 88.4074 l
+</path>
+    <path stroke="orange" pen="bold">
+66.7683 68.3148 m
+89.3293 74.0556 l
+111.8902 79.7963 l
+134.4512 85.537 l
+157.0122 88.4074 l
+179.5732 88.4074 l
+202.1341 88.4074 l
+224.6951 88.4074 l
+247.2561 88.4074 l
+269.8171 88.4074 l
+292.378 102.7593 l
+314.939 117.1111 l
+337.5 117.1111 l
+360.061 117.1111 l
+382.622 102.7593 l
+405.1829 88.4074 l
+427.7439 88.4074 l
+450.3049 88.4074 l
+472.8659 88.4074 l
+495.4268 88.4074 l
+517.9878 88.4074 l
+540.5488 88.4074 l
+563.1098 88.4074 l
+585.6707 88.4074 l
+608.2317 88.4074 l
+</path>
+    <path stroke="green" pen="bold">
+66.7683 65.4444 m
+89.3293 65.4444 l
+111.8902 88.4074 l
+134.4512 88.4074 l
+157.0122 88.4074 l
+179.5732 88.4074 l
+202.1341 88.4074 l
+224.6951 88.4074 l
+247.2561 88.4074 l
+269.8171 88.4074 l
+292.378 88.4074 l
+314.939 88.4074 l
+337.5 88.4074 l
+360.061 88.4074 l
+382.622 88.4074 l
+405.1829 88.4074 l
+427.7439 88.4074 l
+450.3049 88.4074 l
+472.8659 88.4074 l
+495.4268 88.4074 l
+517.9878 88.4074 l
+540.5488 88.4074 l
+563.1098 88.4074 l
+585.6707 88.4074 l
+608.2317 88.4074 l
+</path>
+    <path stroke="muted" pen="bold">
+33 18 m
+48 18 l
+</path>
+    <text pos="53 18" stroke="muted" type="label" halign="left" valign="center" size="normal">Input</text>
+    <path stroke="blue" pen="bold">
+183 18 m
+198 18 l
+</path>
+    <text pos="203 18" stroke="blue" type="label" halign="left" valign="center" size="normal">Moving average</text>
+    <path stroke="orange" pen="bold">
+353 18 m
+368 18 l
+</path>
+    <text pos="373 18" stroke="orange" type="label" halign="left" valign="center" size="normal">Weighted average</text>
+    <path stroke="green" pen="bold">
+523 18 m
+538 18 l
+</path>
+    <text pos="543 18" stroke="green" type="label" halign="left" valign="center" size="normal">Median</text>
+  </page>
+</ipe>
