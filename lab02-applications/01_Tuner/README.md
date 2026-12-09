@@ -1,134 +1,136 @@
-[⬅ Back to the overview](../README.md)
+[Back to the overview](../README.md)
 
 # Example 1 — FFT Instrument Tuner
 
-Develop a tuner that estimates the frequency, musical note and tuning
-deviation of a tone. Implement the individual functions and combine them to
-analyse a live instrument.
+Build a tuner that displays the measured frequency, musical note, MIDI number
+and deviation in cents. Start with a synthetic tone; finish with a live
+instrument.
 
-## Setup
+## Start here
 
-Open `lab02-applications/01_Tuner` as the MATLAB Current Folder. Complete the
-functions in `+asp` (replace the intentional `error` statements) and the
-corresponding `task*.m` scripts. Call package functions using
-`asp.functionName(...)`. Each task script is an independent experiment.
+Open `lab02-applications/01_Tuner` as your MATLAB **Current Folder**.
 
-## Tasks
+1. Open the function named under **Implement** in each task.
+2. Replace its `TODO` and `error` statements with your implementation. Save it.
+3. Run the provided experiment by typing its name in the **Command Window**.
+4. Compare the output with **Expected** before continuing.
 
-| Task | Goal |
-|---|---|
-| [1](#task-1--generate-a-tone) | Generate a tone |
-| [2](#task-2--calculate-the-magnitude-spectrum) | Calculate its spectrum |
-| [3](#task-3--estimate-the-frequency) | Estimate its frequency |
-| [4](#task-4--identify-the-musical-note) | Determine MIDI, note and cents |
-| [5](#task-5--combine-and-investigate-the-tuner) | Build and investigate the tuner |
-| [6](#task-6--test-a-live-instrument) | Apply it to microphone audio |
+Do not change function signatures. Functions in `+asp` are called with the
+`asp.` prefix. The `task01.m` to `task06.m` scripts are already complete.
+Only change their parameters when requested.
+
+| Task | Implement in `+asp/` | Run |
+|---|---|---|
+| [1 — Generate a tone](#task-1--generate-a-tone) | `generateTone.m` | `task01` |
+| [2 — Spectrum](#task-2--calculate-the-magnitude-spectrum) | `magSpectrum.m` | `task02` |
+| [3 — Frequency](#task-3--estimate-the-frequency) | `estimateFrequency.m` | `task03` |
+| [4 — Musical note](#task-4--identify-the-musical-note) | `midiToFrequency.m`, `nearestNote.m` | `task04` |
+| [5 — Tuner](#task-5--combine-and-investigate-the-tuner) | `tuner.m` | `task05` |
+| [6 — Live instrument](#task-6--test-a-live-instrument) | None | `task06` |
 
 ## Task 1 — Generate a tone
 
-A synthetic tone provides a known reference for testing the tuner.
+**Implement** [`+asp/generateTone.m`](+asp/generateTone.m).
+
+```matlab
+function [vx, vt] = generateTone(dF0, dA, dDur, dFs)
+```
+
+A known input allows us to check our later frequency estimate. Generate a
+sinusoid of frequency `dF0` (Hz), amplitude `dA`, duration `dDur` (s) and
+sampling frequency `dFs` (Hz).
 
 ```math
-N=\mathrm{round}(Tf_s),\qquad
-n=0,\ldots,N-1,\qquad t[n]=\frac{n}{f_s}
+N=\mathrm{round}(Tf_s),\qquad n=0,\ldots,N-1
 ```
 
 ```math
-x[n]=A\sin(2\pi f_0t[n])
+t[n]=\frac{n}{f_s},\qquad x[n]=A\sin(2\pi f_0t[n])
 ```
 
-Use MATLAB's colon operator to create sample indices, `sin` to generate the
-signal and `.'` to transpose vectors. The plot shows the first five periods
-of the specified 440 Hz tone (samples connected by lines).
+- Create the sample indices using `:`.
+- Calculate the time axis `vt` (seconds) and signal `vx` using the formulas.
+- Return both as column vectors. Use `.'` to transpose if necessary.
+
+**Experiment:** Run [`task01.m`](task01.m) by typing `task01`. It generates a
+440 Hz tone (amplitude 1, duration 1 s, sampling frequency 44100 Hz), plots
+the first five periods and plays it. Set the speaker volume low first.
+Change `dF0` to 880 Hz in the script and rerun it.
+
+**Expected:** 44100 samples; period 2.273 ms at 440 Hz, 1.136 ms at 880 Hz.
+The second tone sounds one octave higher.
 
 <img src="media/generatedTone.svg" alt="First five periods of a 440 Hz sinusoid" width="100%">
 
-**Implement** [`+asp/generateTone.m`](+asp/generateTone.m):
-
-```matlab
-[vx, vt] = asp.generateTone(dF0, dA, dDur, dFs)
-```
-
-Return the samples and time axis (seconds) as column vectors.
-
-**Experiment:** Complete and run [`task01.m`](task01.m). Generate a tone with
-$`f_0=440`$ Hz, $`A=1`$, $`f_s=44100`$ Hz and $`T=1`$ s. Plot the first five periods,
-label the axes and listen using `soundsc(vx,dFs)` at low volume. Change $`f_0`$
-and observe the result.
-
-**Expected:** 44100 samples; period approximately 2.273 ms; amplitude 1.
-
 ## Task 2 — Calculate the magnitude spectrum
 
-The magnitude spectrum reveals the frequency components of the signal.
-For an FFT length $`L\ge N`$, use `fft(vx,iNfft)` and `abs`. For a real signal,
-retain the nonnegative-frequency bins without amplitude normalisation:
-
-```math
-M[k]=|X[k]|,\qquad f_k=\frac{kf_s}{L},\qquad
-k=0,\ldots,\lfloor L/2\rfloor
-```
-
-Remember that MATLAB indices start at 1, but $`k`$ starts at 0.
-
-<img src="media/sineSpectrum.svg" alt="Magnitude spectrum for a 0.1 s tone" width="100%">
-
-**Implement** [`+asp/magSpectrum.m`](+asp/magSpectrum.m):
+**Implement** [`+asp/magSpectrum.m`](+asp/magSpectrum.m).
 
 ```matlab
-[vX, vf] = asp.magSpectrum(vx, dFs, iNfft)
+function [vX, vf] = magSpectrum(vx, dFs, iNfft)
 ```
 
-Accept real row or column vectors; return magnitude and frequency (Hz) as
-column vectors of equal length.
+We want to see the frequency components of `vx`. Use the FFT with length
+`iNfft` (denoted by $`L`$, at least the number of input samples). For real
+signals, retain only the nonnegative frequencies:
 
-**Experiment:** Complete and run [`task02.m`](task02.m). Generate the 440 Hz
-signal from Task 1, use $`L=N`$ and plot magnitude versus frequency (0–1000 Hz).
+```math
+M[k]=|X[k]|,\qquad f_k=\frac{kf_s}{L}
+```
 
-**Expected:** 22051 bins, 1 Hz spacing, largest magnitude 22050 at 440 Hz.
+```math
+k=0,\ldots,\left\lfloor\frac{L}{2}\right\rfloor
+```
+
+- Calculate the magnitude using `fft` and `abs`, without normalisation.
+- Retain the specified bins. Bin 0 is MATLAB element 1.
+- Return their magnitudes `vX` and frequencies `vf` (Hz) as column vectors of
+  equal length. Accept a row or column vector as input.
+
+**Experiment:** Type `task02`. The [provided script](task02.m) generates the
+original 440 Hz tone, calls your function without zero-padding and plots its
+spectrum. Locate the peak.
+
+**Expected:** 22051 bins, 1 Hz bin spacing, peak magnitude 22050 at 440 Hz.
+
+<img src="media/spectrum440.svg" alt="Spectrum of the one-second 440 Hz tone" width="100%">
 
 ## Task 3 — Estimate the frequency
 
-A tuner must extract a numerical frequency from the spectrum automatically.
-
-**Implement** [`+asp/estimateFrequency.m`](+asp/estimateFrequency.m):
+**Implement** [`+asp/estimateFrequency.m`](+asp/estimateFrequency.m).
 
 ```matlab
-dF0 = asp.estimateFrequency(vX, vf, vRange)
+function dF0 = estimateFrequency(vX, vf, vRange)
 ```
 
-Develop a method that returns the frequency of a largest magnitude within
-`vRange = [fMin fMax]` (inclusive, at least one bin). It must work for any
-FFT grid. In a tie, either maximum is acceptable.
+The tuner must read the frequency automatically. Given `vX` and `vf` from
+Task 2, return the frequency of the largest magnitude within the inclusive
+interval `vRange = [fMin fMax]` (Hz). At least one bin lies in the interval.
+Return the frequency, not the magnitude or the index. In a tie, either
+maximum is acceptable. Accept row or column vectors.
 
-**Experiment:** Complete and run [`task03.m`](task03.m). Estimate 440 Hz and
-445 Hz tones with amplitudes 1 and 0.2, $`T=1`$ s, no padding and a search
-range of 60–1000 Hz.
+For example, the following spectrum has its largest value within 100–300 Hz
+at **200 Hz**, although the overall maximum is at 0 Hz.
 
-**Expected:** 440 Hz and 445 Hz, independent of amplitude.
+| Frequency (Hz) | 0 | 100 | 200 | 300 | 400 |
+|---|---:|---:|---:|---:|---:|
+| Magnitude | 20 | 2 | 9 | 3 | 15 |
 
-**Discuss:** Is the strongest component of an instrument always its
-fundamental frequency?
+Develop your own MATLAB implementation.
+
+**Experiment:** Type `task03`. The [provided script](task03.m) generates
+440 and 445 Hz tones at amplitudes 1 and 0.2 and estimates their frequencies.
+
+**Expected:** 440 and 445 Hz, independent of amplitude.
+
+**Discuss:** Will the strongest spectral peak always be the fundamental?
 
 ## Task 4 — Identify the musical note
 
-MIDI numbers identify notes. In equal temperament, 12 semitones form an
-octave; increasing the MIDI number by 12 doubles the frequency. Middle C
-is MIDI 60, and A4 is MIDI 69 (normally $`f_\mathrm{ref}=440`$ Hz).
+MIDI numbers identify notes (0–127). Twelve semitones form an octave; the
+frequency doubles every octave. A4 is MIDI 69 and our reference note.
 
-```math
-f(m)=f_\mathrm{ref}2^{(m-69)/12}
-```
-
-```math
-m=\mathrm{round}\left(69+12\log_2\frac{\hat f_0}{f_\mathrm{ref}}\right)
-```
-
-The pitch class is $`m\bmod 12`$ (0 = C, 1 = C#, etc.); the octave is
-$`\lfloor m/12\rfloor-1`$. Use the given pitch-class cell array (MATLAB uses
-curly braces to access a name). MIDI numbers range from 0 to 127.
-
-<img src="media/noteGrid.svg" alt="Equal-tempered note grid" width="100%">
+<img src="media/noteGrid.svg" alt="Equal-tempered note grid around A4" width="100%">
 
 | Note | MIDI | Frequency (Hz) |
 |---|---:|---:|
@@ -137,31 +139,60 @@ curly braces to access a name). MIDI numbers range from 0 to 127.
 | C5 | 72 | 523.251 |
 | A5 | 81 | 880.000 |
 
-See the [complete MIDI note reference](MIDI_NOTES.md) for all 128 notes.
-Use the formula, not rounded table values, for calculations.
+[Complete MIDI note table](MIDI_NOTES.md)
 
-The deviation from the nearest note is measured in cents (100 cents per
-semitone; positive = sharp, negative = flat):
+### 4a — Convert MIDI to frequency
 
-```math
-c=1200\log_2\left(\frac{\hat f_0}{f(m)}\right)
-```
-
-**Implement** [`+asp/midiToFrequency.m`](+asp/midiToFrequency.m) and
-[`+asp/nearestNote.m`](+asp/nearestNote.m):
+**Implement** [`+asp/midiToFrequency.m`](+asp/midiToFrequency.m).
 
 ```matlab
-vF = asp.midiToFrequency(vMidi, dFref)
-[sNote, dCents, iMidi] = asp.nearestNote(dF0, dFref)
+function vF = midiToFrequency(vMidi, dFref)
 ```
 
-Preserve the MIDI input shape in `vF`. Reuse `midiToFrequency` in
-`nearestNote`. Assume a positive frequency and a valid nearest MIDI number.
-Use international note names (B = B natural, A# = B-flat). MATLAB's `mod`,
-`floor`, `round`, `log2`, `.^` and `sprintf` may be useful.
+Given MIDI numbers `vMidi` and the A4 reference frequency `dFref`, calculate
+one frequency per MIDI number using the formula. Preserve the input shape.
+Use element-wise power (`.^`) in MATLAB.
 
-**Experiment:** Complete and run [`task04.m`](task04.m). Display frequencies
-for MIDI 60–72. Test 440, 442 and 445 Hz at both reference tunings below.
+```math
+f(m)=f_\mathrm{ref}2^{(m-69)/12}
+```
+
+**Try:** Enter `asp.midiToFrequency([60 69 81],440)` in the Command Window.
+The result should be approximately `[261.626 440 880]`.
+
+### 4b — Find the note and its tuning deviation
+
+**Implement** [`+asp/nearestNote.m`](+asp/nearestNote.m).
+
+```matlab
+function [sNote, dCents, iMidi] = nearestNote(dF0, dFref)
+```
+
+1. Calculate the nearest MIDI number `iMidi` from `dF0` (measured Hz) and
+   `dFref` (A4 reference in Hz):
+
+   ```math
+   m=\mathrm{round}\left(69+12\log_2\frac{\hat f_0}{f_\mathrm{ref}}\right)
+   ```
+
+2. Construct the note name `sNote`. The pitch class is the remainder when
+   dividing MIDI by 12, and the octave is the integer quotient minus one.
+   Use the given `cNames` cell array: MIDI 69 has pitch class 9 (A), hence
+   MATLAB cell index 10, and octave 4. The resulting name is `'A4'`.
+3. Reuse `asp.midiToFrequency` to obtain the exact note frequency and
+   calculate the deviation `dCents` (positive = sharp, negative = flat):
+
+   ```math
+   c=1200\log_2\left(\frac{\hat f_0}{f(m)}\right)
+   ```
+
+Assume positive frequencies mapping to MIDI 0–127. Use sharp note names and
+international notation (B = B natural, A# = B-flat).
+
+**Experiment:** Type `task04` after implementing both functions. The
+[provided script](task04.m) prints MIDI frequencies and tuning deviations.
+
+**Expected:**
 
 | Measured (Hz) | A4 reference (Hz) | Note / MIDI | Cents |
 |---:|---:|---|---:|
@@ -172,77 +203,70 @@ for MIDI 60–72. Test 440, 442 and 445 Hz at both reference tunings below.
 
 ## Task 5 — Combine and investigate the tuner
 
-Combine the existing functions into one reusable processing chain:
-
-```text
-Audio samples -> magSpectrum -> estimateFrequency -> nearestNote
-                  |                                  |
-              magnitude, Hz                     note, cents, MIDI
-```
-
-**Implement** [`+asp/tuner.m`](+asp/tuner.m):
+**Implement** [`+asp/tuner.m`](+asp/tuner.m).
 
 ```matlab
-[dF0, sNote, dCents, iMidi] = asp.tuner(vx, dFs, iNfft, vRange, dFref)
+function [dF0, sNote, dCents, iMidi] = tuner(vx, dFs, iNfft, vRange, dFref)
 ```
 
-Reuse your previous functions instead of duplicating their calculations.
+Connect the three functions as shown below. Pass their outputs to the next
+function and supply the matching parameters. Return the estimated frequency
+and all three note results. Do not duplicate existing calculations.
 
-The FFT grid spacing is $`\Delta f=f_s/L`$. Without zero-padding ($`L=N`$),
-$`\Delta f=1/T`$. A longer observation can improve frequency resolution;
-zero-padding only samples the same spectrum on a finer frequency grid.
+<img src="media/tunerChain.svg" alt="Processing chain using the functions from Tasks 2 to 4" width="100%">
 
-<img src="media/coarseBins.svg" alt="Coarse frequency grid" width="100%">
+**Experiment:** Predict the frequency grid spacing for the four cases below.
+Then type `task05`. The [provided script](task05.m) runs your tuner on an
+82.41 Hz tone, displays each result and compares the two 0.1 s spectra.
 
-<img src="media/blockLength.svg" alt="Longer observation block" width="100%">
+```math
+\Delta f=\frac{f_s}{L}
+```
 
-<img src="media/zeroPadding.svg" alt="Zero-padding" width="100%">
+Without zero-padding, $`L=N`$ and $`\Delta f=1/T`$.
 
-**Experiment:** Complete and run [`task05.m`](task05.m). Generate an 82.41 Hz
-tone ($`A=1`$, $`f_s=44100`$ Hz), use a search range of 60–1000 Hz and an A4
-reference of 440 Hz. Predict the grid spacing, display frequency, note and
-cents for each case and plot both 0.1 s spectra on the same axes.
+**Expected** (sampling frequency 44100 Hz, A4 reference 440 Hz):
 
-| Duration | FFT length | Grid (Hz) | Expected (Hz) | Note |
+| Duration (s) | FFT length | Grid (Hz) | Estimate (Hz) | Note |
 |---:|---:|---:|---:|---|
-| 0.1 s | 4410 | 10 | 80 | D#2 |
-| 0.5 s | 22050 | 2 | 82 | E2 |
-| 1 s | 44100 | 1 | 82 | E2 |
-| 0.1 s | 65536 | 0.673 | 82.10 | E2 |
+| 0.1 | 4410 | 10 | 80 | D#2 |
+| 0.5 | 22050 | 2 | 82 | E2 |
+| 1 | 44100 | 1 | 82 | E2 |
+| 0.1 | 65536 | 0.673 | 82.10 | E2 |
 
-**Discuss:** Why can zero-padding improve a single-tone estimate without
-improving intrinsic frequency resolution?
+<img src="media/blockLength.svg" alt="Effect of a longer observation" width="100%">
+
+<img src="media/zeroPadding.svg" alt="Effect of zero-padding on the frequency grid" width="100%">
+
+**Discuss:** Why does a longer observation improve frequency resolution,
+whereas zero-padding only provides a denser frequency grid? Why is the
+80 Hz estimate identified as the wrong note?
 
 ## Task 6 — Test a live instrument
 
-Replace the synthetic signal with microphone samples. The acquisition and
-live display are provided; your signal-processing functions remain unchanged.
+**No new function is required.** [`task06.m`](task06.m) uses the provided
+[`asp.runLiveTuner`](+asp/runLiveTuner.m) to pass recorded microphone blocks
+to your own `asp.tuner` function.
 
-**Experiment:** Complete and run [`task06.m`](task06.m). Connect your tuner to
-[`asp.runLiveTuner`](+asp/runLiveTuner.m) using its interface:
+1. Type `task06` and allow microphone access if requested.
+2. Play or listen to a sustained clarinet note. Read frequency, MIDI number,
+   note name and cents. Compare with a known sounding note.
+3. Close the display to stop. Change `dDur` in `task06.m` from 0.25 to 0.5 s,
+   rerun and compare the display's response and stability.
 
-```matlab
-asp.runLiveTuner(hTuner, dFs, dDur, iNfft, vRange, dFref)
-```
+The tuner reports concert pitch: written C on a B-flat clarinet sounds as
+B-flat (A#). The acquisition is blockwise, not gap-free streaming.
 
-Pass `@asp.tuner` as the function handle and the parameters from `task06.m`.
-Play a sustained note and observe the frequency, MIDI number, note and cents.
-Close the display to stop. Acquisition is blockwise, not gap-free streaming.
+If needed, check microphone permissions and input level. The initial search
+range is 100–1500 Hz. If 44100 Hz is unsupported, try 48000 Hz; keep `iNfft`
+at least as large as the sample count. If no microphone is available,
+document that the live test was not performed.
 
-**Discuss:** Is the note stable? Does the estimator select a harmonic instead
-of the fundamental? Compare different block lengths and FFT lengths. The
-tuner reports concert pitch: written C on a B-flat clarinet sounds as B-flat.
-Compare against a known sounding note or reference tuner if available.
-
-**If necessary:** Allow microphone access, check input level and device,
-adjust the search range (default 100–1500 Hz) or try 48000 Hz with an FFT
-length at least as large as the block. The display ignores very quiet blocks.
-If no microphone is available, document that the live test was not performed.
+**Discuss:** Does the tuner always detect the fundamental? What happens
+when the played note changes?
 
 ## To document
 
-Submit your functions and experiment scripts, Task 2 spectrum, Task 5 plot
-and results, and a brief description of the live test. Explain the frequency
-grid effect and any incorrect note detection.
-
-[⬆ Back to the overview](../README.md)
+Submit your six implemented functions, the Task 2 spectrum, Task 5 plot and
+results, and a short description of the live test. Explain the effects of
+block length and zero-padding and any incorrect note detection.
