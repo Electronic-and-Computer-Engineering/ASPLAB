@@ -37,42 +37,42 @@ The input is a real sample vector `vx`. Use the following notation:
 
 | Symbol | MATLAB | Meaning |
 |---|---|---|
-| $`f_s`$ | `dFs` | Sampling frequency in Hz |
-| $`N`$ | `iN` | Frame length and FFT length, in samples (even) |
-| $`H`$ | `iHop` | Hop size in samples, 1 to N |
-| $`w[n]`$ | `vw` | Analysis window, N-by-1 real vector |
-| $`x_p`$ | — | Input padded with N zeros on each side |
-| $`L`$ | — | Length of padded input in samples |
-| $`n`$ | — | Sample index within a frame, 0 to N-1 |
-| $`m`$ | — | Frame index, starting at zero |
-| $`k`$ | — | FFT bin index, 0 to N-1 |
-| $`X[k,m]`$ | `mX(k+1,m+1)` | Complex FFT coefficient of frame m at bin k |
-| $`M`$ | — | Number of complete frames |
+| $f_s$ | `dFs` | Sampling frequency in Hz |
+| $N$ | `iN` | Frame length and FFT length, in samples (even) |
+| $H$ | `iHop` | Hop size in samples, 1 to N |
+| $w[n]$ | `vw` | Analysis window, N-by-1 real vector |
+| $x_p$ | — | Input padded with N zeros on each side |
+| $L$ | — | Length of padded input in samples |
+| $n$ | — | Sample index within a frame, 0 to N-1 |
+| $m$ | — | Frame index, starting at zero |
+| $k$ | — | FFT bin index, 0 to N-1 |
+| $X[k,m]$ | `mX(k+1,m+1)` | Complex FFT coefficient of frame m at bin k |
+| $M$ | — | Number of complete frames |
 
 For every complete frame, multiply its samples by the window and compute
-its N-point FFT. The imaginary unit is $`j=\sqrt{-1}`$:
+its N-point FFT. The imaginary unit is $j=\sqrt{-1}$:
 
-```math
+$$
 X[k,m]=\sum_{n=0}^{N-1}x_p[n+mH]w[n]e^{-j2\pi kn/N}
-```
+$$
 
 ![Padded signal, overlapping frames and FFT columns](media/frames.svg)
 
 Derive the number M of complete frames from the condition that the last
 sample index of each frame is smaller than L. Remember MATLAB starts at 1.
 Store all N complex bins of each FFT in a column of `mX` (N-by-M).
-Return bin frequencies $`f_k`$ in Hz as `vf` (N-by-1), and frame times
-$`t_m`$ in seconds as `vt` (1-by-M). Values above Nyquist in `vf` represent
+Return bin frequencies $f_k$ in Hz as `vf` (N-by-1), and frame times
+$t_m$ in seconds as `vt` (1-by-M). Values above Nyquist in `vf` represent
 negative frequencies modulo the sampling frequency. The frame-centre convention is N/2
 samples after the frame start, referred to the original input:
 
-```math
+$$
 f_k=\frac{kf_s}{N},\quad k=0,\ldots,N-1
-```
+$$
 
-```math
+$$
 t_m=\frac{mH-N/2}{f_s},\quad m=0,\ldots,M-1
-```
+$$
 
 **Run** [`task01.m`](task01.m). First inspect the tiny example (six samples,
 N = 4, H = 2). The result is a 4-by-6 matrix; its second column is
@@ -99,20 +99,20 @@ function vy = istft(mX, iHop, vw, iLen)
 Before removing any frequencies, check that the analysis/synthesis pair works.
 The IFFT of each column returns the windowed frame. Place the frames at their
 original padded indices and add overlapping contributions. Also add the
-window values at the same indices. Let $`u_m[n]`$ be sample n of the IFFT
-of column m of `mX`. Both $`u_m[n]`$ and $`w[n]`$ are zero outside
+window values at the same indices. Let $u_m[n]$ be sample n of the IFFT
+of column m of `mX`. Both $u_m[n]$ and $w[n]$ are zero outside
 0 to N-1. Here n in the sums denotes a global padded sample index,
-$`s[n]`$ is the accumulated signal and $`a[n]`$ is the accumulated
+$s[n]$ is the accumulated signal and $a[n]$ is the accumulated
 window weight at that index. The reconstructed padded signal is
-$`\hat x_p[n]`$. The hop H is `iHop` and the analysis window is `vw`:
+$\hat{x}_p[n]$. The hop H is `iHop` and the analysis window is `vw`:
 
-```math
+$$
 s[n]=\sum_m u_m[n-mH],\qquad a[n]=\sum_m w[n-mH]
-```
+$$
 
-```math
-\hat x_p[n]=\frac{s[n]}{a[n]},\qquad a[n]>0
-```
+$$
+\hat{x}_p[n]=\frac{s[n]}{a[n]},\qquad a[n]>0
+$$
 
 ![Sample-by-sample overlap-add and window-sum normalisation](media/overlapAdd.svg)
 
@@ -140,12 +140,12 @@ In every column, find the strongest magnitude in the frequency interval
 parameters (N = 1024, 3500–6500 Hz, iK = 3) keep these bins away from DC and
 Nyquist. The corresponding negative-frequency bins must also be removed:
 
-```math
-k_{\mathrm{mirror}}=(-k)\bmod N
-```
+$$
+k_{\mathrm{mirror}}=(-k)\;\mathrm{mod}\; N
+$$
 
-Here $`k`$ is the zero-based index of any bin being removed,
-$`k_\mathrm{mirror}`$ its conjugate partner and N the FFT length (number
+Here $k$ is the zero-based index of any bin being removed,
+$k_{\mathrm{mirror}}$ its conjugate partner and N the FFT length (number
 of rows in `mX`). The vector `vf` contains bin frequencies in Hz, `dFlo`
 and `dFhi` are the search limits in Hz and `iK` is the number of adjacent
 bins on either side of the peak. The modulo operation returns a remainder
@@ -158,13 +158,13 @@ Run [`task03.m`](task03.m). It plots the original and processed spectrograms,
 the residual around 3 s, and prints SNR. Set `bPlay = true` for audio.
 The SNR compares the result with clean `vx`:
 
-```math
+$$
 \mathrm{SNR}=10\log_{10}\frac{\sum_n x[n]^2}{\sum_n(y[n]-x[n])^2}\;\mathrm{dB}
-```
+$$
 
 ![Residual near rectangular frame boundaries](media/rectResult.svg)
 
-In this formula $`x[n]`$ is the clean sample (`vx`), $`y[n]`$ the
+In this formula $x[n]$ is the clean sample (`vx`), $y[n]$ the
 contaminated or processed sample (`vd` or `vy`), and n runs over the
 original signal length. The denominator is residual energy; larger SNR
 means less residual energy.
@@ -176,11 +176,11 @@ Why do clicks remain at frame boundaries?
 
 Use the same functions with a periodic Hann window and 50% overlap (H = N/2).
 Here N is the frame length (`iN`), H the hop (`iHop`), n the local
-zero-based sample index and $`w[n]`$ the window coefficient (`vw`):
+zero-based sample index and $w[n]$ the window coefficient (`vw`):
 
-```math
+$$
 w[n]=\frac12-\frac12\cos(2\pi n/N),\quad n=0,\ldots,N-1
-```
+$$
 
 ![Overlapping periodic Hann windows](media/fades.svg)
 

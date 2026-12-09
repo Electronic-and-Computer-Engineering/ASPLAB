@@ -41,22 +41,22 @@ sinusoid with the following parameters:
 
 | Symbol | MATLAB | Meaning |
 |---|---|---|
-| $`f_0`$ | `dF0` | Tone frequency in Hz |
-| $`A`$ | `dA` | Signal amplitude |
-| $`T`$ | `dDur` | Duration in seconds |
-| $`f_s`$ | `dFs` | Sampling frequency in Hz |
-| $`N`$ | — | Number of samples |
-| $`n`$ | — | Integer sample index, starting at zero |
-| $`t[n]`$ | `vt` | Sample times in seconds |
-| $`x[n]`$ | `vx` | Signal samples |
+| $f_0$ | `dF0` | Tone frequency in Hz |
+| $A$ | `dA` | Signal amplitude |
+| $T$ | `dDur` | Duration in seconds |
+| $f_s$ | `dFs` | Sampling frequency in Hz |
+| $N$ | — | Number of samples |
+| $n$ | — | Integer sample index, starting at zero |
+| $t[n]$ | `vt` | Sample times in seconds |
+| $x[n]$ | `vx` | Signal samples |
 
-```math
+$$
 N=\mathrm{round}(Tf_s),\qquad n=0,\ldots,N-1
-```
+$$
 
-```math
+$$
 t[n]=\frac{n}{f_s},\qquad x[n]=A\sin(2\pi f_0t[n])
-```
+$$
 
 - Create the sample indices using `:`.
 - Calculate the time axis `vt` (seconds) and signal `vx` using the formulas.
@@ -81,20 +81,20 @@ function [vX, vf] = magSpectrum(vx, dFs, iNfft)
 ```
 
 We want to see the frequency components of `vx`. Use the FFT with length
-`iNfft` (denoted by $`L`$, at least the number of input samples). For real
+`iNfft` (denoted by $L$, at least the number of input samples). For real
 signals, retain only the nonnegative frequencies. The mathematical bin
-index $`k`$ starts at zero; $`X[k]`$ is the complex FFT coefficient,
-$`M[k]`$ its magnitude (`vX`), and $`f_k`$ its frequency in Hz (`vf`).
-The input `vx` contains $`N`$ samples; `dFs` is $`f_s`$ in Hz.
-The FFT length $`L`$ (`iNfft`) is independent of the number of input samples:
+index $k$ starts at zero; $X[k]$ is the complex FFT coefficient,
+$M[k]$ its magnitude (`vX`), and $f_k$ its frequency in Hz (`vf`).
+The input `vx` contains $N$ samples; `dFs` is $f_s$ in Hz.
+The FFT length $L$ (`iNfft`) is independent of the number of input samples:
 
-```math
+$$
 M[k]=|X[k]|,\qquad f_k=\frac{kf_s}{L}
-```
+$$
 
-```math
+$$
 k=0,\ldots,\left\lfloor\frac{L}{2}\right\rfloor
-```
+$$
 
 - Calculate the magnitude using `fft` and `abs`, without normalisation.
 - Retain the specified bins. Bin 0 is MATLAB element 1.
@@ -122,7 +122,7 @@ The tuner must read the frequency automatically. Given `vX` and `vf` from
 Task 2, return the frequency of the largest magnitude within the inclusive
 interval `vRange = [fMin fMax]` (Hz). At least one bin lies in the interval.
 The lower and upper search limits are `vRange(1)` and `vRange(2)` in Hz.
-The output `dF0` is the estimated frequency $`\hat f_0`$ in Hz.
+The output `dF0` is the estimated frequency $\hat{f}_0$ in Hz.
 Return the frequency, not the magnitude or the index. In a tie, either
 maximum is acceptable. Accept row or column vectors.
 
@@ -167,14 +167,14 @@ function vF = midiToFrequency(vMidi, dFref)
 ```
 
 Given MIDI numbers `vMidi` and the A4 reference frequency `dFref`, calculate
-one frequency per MIDI number using the formula. Here $`m`$ is the MIDI
-number, $`f(m)`$ is the corresponding frequency (`vF`) in Hz, and
-$`f_\mathrm{ref}`$ is `dFref` in Hz. Preserve the input shape.
+one frequency per MIDI number using the formula. Here $m$ is the MIDI
+number, $f(m)$ is the corresponding frequency (`vF`) in Hz, and
+$f_{\mathrm{ref}}$ is `dFref` in Hz. Preserve the input shape.
 Use element-wise power (`.^`) in MATLAB.
 
-```math
-f(m)=f_\mathrm{ref}2^{(m-69)/12}
-```
+$$
+f(m)=f_{\mathrm{ref}}2^{(m-69)/12}
+$$
 
 **Try:** Enter `asp.midiToFrequency([60 69 81],440)` in the Command Window.
 The result should be approximately `[261.626 440 880]`.
@@ -187,26 +187,28 @@ The result should be approximately `[261.626 440 880]`.
 function [sNote, dCents, iMidi] = nearestNote(dF0, dFref)
 ```
 
-1. Calculate the nearest MIDI number `iMidi` from `dF0` (measured Hz) and
-   `dFref` (A4 reference in Hz). In the formula $`\hat f_0`$ is `dF0`,
-   $`f_\mathrm{ref}`$ is `dFref`, and $`m`$ is the integer output `iMidi`:
+**Step 1.** Calculate the nearest MIDI number `iMidi` from `dF0` (measured Hz) and
+`dFref` (A4 reference in Hz). In the formula $\hat{f}_0$ is `dF0`,
+$f_{\mathrm{ref}}$ is `dFref`, and $m$ is the integer output `iMidi`:
 
-   ```math
-   m=\mathrm{round}\left(69+12\log_2\frac{\hat f_0}{f_\mathrm{ref}}\right)
-   ```
+$$
+m=\mathrm{round}\left(69+12\log_2\frac{\hat{f}_0}{f_{\mathrm{ref}}}\right)
+$$
 
-2. Construct the note name `sNote`. The pitch class is the remainder when
-   dividing MIDI by 12, and the octave is the integer quotient minus one.
-   Use the given `cNames` cell array: MIDI 69 has pitch class 9 (A), hence
-   MATLAB cell index 10, and octave 4. The resulting name is `'A4'`.
-3. Reuse `asp.midiToFrequency` to obtain the exact note frequency and
-   calculate the deviation `dCents` (positive = sharp, negative = flat):
 
-   ```math
-   c=1200\log_2\left(\frac{\hat f_0}{f(m)}\right)
-   ```
+**Step 2.** Construct the note name `sNote`. The pitch class is the remainder when
+dividing MIDI by 12, and the octave is the integer quotient minus one.
+Use the given `cNames` cell array: MIDI 69 has pitch class 9 (A), hence
+MATLAB cell index 10, and octave 4. The resulting name is `'A4'`.
 
-Here $`c`$ is `dCents` in cents (100 cents per semitone), and $`f(m)`$
+**Step 3.** Reuse `asp.midiToFrequency` to obtain the exact note frequency and
+calculate the deviation `dCents` (positive = sharp, negative = flat):
+
+$$
+c=1200\log_2\left(\frac{\hat{f}_0}{f(m)}\right)
+$$
+
+Here $c$ is `dCents` in cents (100 cents per semitone), and $f(m)$
 is the reference frequency of the identified note, not the A4 frequency.
 
 Assume positive frequencies mapping to MIDI 0–127. Use sharp note names and
@@ -246,14 +248,14 @@ Tasks 3 and 4.
 Then type `task05`. The [provided script](task05.m) runs your tuner on an
 82.41 Hz tone, displays each result and compares the two 0.1 s spectra.
 
-```math
+$$
 \Delta f=\frac{f_s}{L}
-```
+$$
 
-Here $`\Delta f`$ is the frequency grid spacing in Hz; $`L`$ is the FFT
-length, $`N`$ the number of observed samples, $`f_s`$ the sampling frequency
-and $`T=N/f_s`$ the observation duration. Without zero-padding, $`L=N`$
-and $`\Delta f=1/T`$.
+Here $\Delta f$ is the frequency grid spacing in Hz; $L$ is the FFT
+length, $N$ the number of observed samples, $f_s$ the sampling frequency
+and $T=N/f_s$ the observation duration. Without zero-padding, $L=N$
+and $\Delta f=1/T$.
 
 **Expected** (sampling frequency 44100 Hz, A4 reference 440 Hz):
 

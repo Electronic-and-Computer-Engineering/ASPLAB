@@ -30,40 +30,40 @@ function [vb, va] = peakFilter(dF0, dB, dGdB, dFs)
 
 | Symbol | MATLAB | Meaning |
 |---|---|---|
-| $`f_0`$ | `dF0` | Centre frequency in Hz |
-| $`B`$ | `dB` | Design width parameter in Hz |
-| $`g_{\mathrm{dB}}`$ | `dGdB` | Design gain in dB (positive boost, negative cut) |
-| $`f_s`$ | `dFs` | Sampling frequency in Hz |
-| $`G`$ | — | Linear amplitude gain |
-| $`d`$ | — | Dimensionless radial design parameter |
-| $`r_p,r_z`$ | — | Pole and zero radii |
-| $`\theta_0`$ | — | Centre angle in radians |
-| $`H(z)`$ | — | Transfer function in the complex z-plane |
+| $f_0$ | `dF0` | Centre frequency in Hz |
+| $B$ | `dB` | Design width parameter in Hz |
+| $g_{\mathrm{dB}}$ | `dGdB` | Design gain in dB (positive boost, negative cut) |
+| $f_s$ | `dFs` | Sampling frequency in Hz |
+| $G$ | — | Linear amplitude gain |
+| $d$ | — | Dimensionless radial design parameter |
+| $r_p,r_z$ | — | Pole and zero radii |
+| $\theta_0$ | — | Centre angle in radians |
+| $H(z)$ | — | Transfer function in the complex z-plane |
 
 Output: numerator `vb` and denominator `va`, each a three-element
-coefficient vector in ascending powers of $`z^{-1}`$ (unit delay),
+coefficient vector in ascending powers of $z^{-1}$ (unit delay),
 with `va(1) = 1`. The width parameter `dB` is in Hz, not decibels.
 
 An evaluation frequency f in Hz corresponds to a point
-$`z=e^{j\theta}`$ on the unit circle, with angle
-$`\theta=2\pi f/f_s`$ in radians and imaginary unit $`j=\sqrt{-1}`$. The response magnitude is the product of distances
+$z=e^{j\theta}$ on the unit circle, with angle
+$\theta=2\pi f/f_s$ in radians and imaginary unit $j=\sqrt{-1}$. The response magnitude is the product of distances
 to the zeros divided by the product of distances to the poles.
 
 ![Unit-circle evaluation and all pole-zero distances](media/distances.svg)
 
-For the design at centre frequency $`f_0`$, use
-$`\theta_0=2\pi f_0/f_s`$, $`G=10^{g_{\mathrm{dB}}/20}`$ and
-$`d=\pi B/f_s`$. The radii are defined by these approximate design relations:
+For the design at centre frequency $f_0$, use
+$\theta_0=2\pi f_0/f_s$, $G=10^{g_{\mathrm{dB}}/20}$ and
+$d=\pi B/f_s$. The radii are defined by these approximate design relations:
 
 | Design | Pole radius | Zero radius |
 |---|---|---|
-| Boost or unity | $`r_p=1-d`$ | $`r_z=1-Gd`$ |
-| Cut | $`r_p=1-d/G`$ | $`r_z=1-d`$ |
+| Boost or unity | $r_p=1-d$ | $r_z=1-Gd$ |
+| Cut | $r_p=1-d/G$ | $r_z=1-d$ |
 
-```math
+$$
 H(z)=\frac{(1-r_z e^{j\theta_0}z^{-1})(1-r_z e^{-j\theta_0}z^{-1})}
 {(1-r_p e^{j\theta_0}z^{-1})(1-r_p e^{-j\theta_0}z^{-1})}
-```
+$$
 
 Expand the two products to obtain real coefficients. Match the coefficients
 of each power of the unit delay to the numerator and denominator vectors.
@@ -94,13 +94,13 @@ Apply the sections in sequence (`filter`), return the filtered signal `vy`
 and the complex total response `vH` on the supplied grid (`freqz`). Use a
 grid with at least two frequency values. Return both outputs as columns.
 The number of bands must not be hard-coded. In the following formula K
-is the number of rows of `mBand`, k is the band index and $`H_k(z)`$
-is the transfer function of that band. $`H_\mathrm{total}(z)`$ is the
+is the number of rows of `mBand`, k is the band index and $H_k(z)$
+is the transfer function of that band. $H_{\mathrm{total}}(z)$ is the
 cascade transfer function; `vH` contains its evaluations on `vf`.
 
-```math
+$$
 H_{\mathrm{total}}(z)=\prod_{k=1}^{K}H_k(z)
-```
+$$
 
 ![Three EQ sections and their total response](media/cascade.svg)
 
@@ -125,18 +125,18 @@ set of gains and compare the sound and response.
 function [vb, va] = bandFilter(dFc, dB, dFs)
 ```
 
-The vocoder needs filters that isolate frequency bands. Here $`f_c`$
+The vocoder needs filters that isolate frequency bands. Here $f_c$
 (`dFc`) is the centre frequency in Hz, B (`dB`) the design width in Hz,
-$`f_s`$ (`dFs`) the sampling frequency in Hz, $`\theta_c`$ the centre
-angle in radians and $`r_p`$ the pole radius. The outputs `vb`, `va` have
+$f_s$ (`dFs`) the sampling frequency in Hz, $\theta_c$ the centre
+angle in radians and $r_p$ the pole radius. The outputs `vb`, `va` have
 the same coefficient convention as Task 1. Place zeros at +1
-and -1 and conjugate poles at angle $`\theta_c=2\pi f_c/f_s`$ with radius
-$`r_p=1-\pi B/f_s`$. Expand the transfer function as in Task 1:
+and -1 and conjugate poles at angle $\theta_c=2\pi f_c/f_s$ with radius
+$r_p=1-\pi B/f_s$. Expand the transfer function as in Task 1:
 
-```math
+$$
 H(z)=\frac{(1-r_p)(1-z^{-1})(1+z^{-1})}
 {(1-r_p e^{j\theta_c}z^{-1})(1-r_p e^{-j\theta_c}z^{-1})}
-```
+$$
 
 Run [`task03.m`](task03.m). For fc = 1000 Hz, B = 300 Hz and fs = 16000 Hz,
 compare one section with two identical sections in cascade.
@@ -163,23 +163,23 @@ function [vy, vV, vEnv, vC] = vocoderChannel(vVoice, vCarrier, dFs, dFc)
 
 `vVoice` is the modulating speech signal, `vCarrier` the excitation signal
 (both equal-length mono sample vectors), `dFs` the sampling frequency in Hz
-and `dFc` the channel centre frequency $`f_c`$ in Hz. Use
+and `dFc` the channel centre frequency $f_c$ in Hz. Use
 `asp.bandFilter` twice in cascade on each path. The width B in Hz is
 
-```math
+$$
 B=f_c(2^{1/4}-2^{-1/4})
-```
+$$
 
 Extract the envelope of the filtered voice by rectifying and low-pass
-filtering (zero initial state, nominal cutoff 20 Hz). Here $`a`$ is the
-dimensionless recursive coefficient, $`v[n]`$ the filtered voice sample
-(`vV`), $`e[n]`$ the envelope sample (`vEnv`), and $`e[n-1]`$ the
+filtering (zero initial state, nominal cutoff 20 Hz). Here $a$ is the
+dimensionless recursive coefficient, $v[n]$ the filtered voice sample
+(`vV`), $e[n]$ the envelope sample (`vEnv`), and $e[n-1]$ the
 previous envelope sample (zero before the first sample). The index n
-starts at zero and $`f_s`$ is `dFs` in Hz:
+starts at zero and $f_s$ is `dFs` in Hz:
 
-```math
+$$
 a=e^{-2\pi\,20/f_s},\qquad e[n]=(1-a)|v[n]|+a e[n-1]
-```
+$$
 
 The outputs `vV`, `vEnv`, `vC` are filtered voice, its envelope and filtered
 carrier. The channel output `vy` is the samplewise product of envelope and
@@ -202,12 +202,12 @@ function vy = vocoder(vVoice, vCarrier, dFs, vFc)
 
 Reuse your single-channel function for every centre frequency in `vFc`.
 Use the 11 half-octave-spaced channels from 200 to 6400 Hz for the experiment.
-Here $`f_{c,k}`$ is the centre frequency of channel k in Hz, k runs from
+Here $f_{c,k}$ is the centre frequency of channel k in Hz, k runs from
 0 to 10 and `vFc` is the vector of all these frequencies:
 
-```math
+$$
 f_{c,k}=200\,2^{k/2}\;\mathrm{Hz},\qquad k=0,\ldots,10
-```
+$$
 
 ![Eleven band-pass responses](media/filterBank.svg)
 

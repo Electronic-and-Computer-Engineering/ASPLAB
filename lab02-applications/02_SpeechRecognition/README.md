@@ -58,22 +58,22 @@ Use the following notation:
 
 | Symbol | Meaning |
 |---|---|
-| $`f_s`$ | Sampling frequency (`dFs`), 16000 Hz |
-| $`L`$ | FFT length, 16384 |
-| $`k`$ | Zero-based FFT bin index |
-| $`f_k`$ | Bin frequency in Hz |
-| $`X[k]`$ | Complex FFT coefficient of the trimmed signal or segment |
-| $`b`$ | Band index, 1 to 16 |
-| $`e_b`$ | Upper frequency edge of band b in Hz; $`e_0=0`$ |
-| $`E_b`$ | Sum of squared FFT magnitudes in band b |
-| $`q_b`$ | Relative band energy in dB |
-| $`F_b`$ | Mean-centred feature in dB, row b of `mF` |
+| $f_s$ | Sampling frequency (`dFs`), 16000 Hz |
+| $L$ | FFT length, 16384 |
+| $k$ | Zero-based FFT bin index |
+| $f_k$ | Bin frequency in Hz |
+| $X[k]$ | Complex FFT coefficient of the trimmed signal or segment |
+| $b$ | Band index, 1 to 16 |
+| $e_b$ | Upper frequency edge of band b in Hz; $e_0=0$ |
+| $E_b$ | Sum of squared FFT magnitudes in band b |
+| $q_b$ | Relative band energy in dB |
+| $F_b$ | Mean-centred feature in dB, row b of `mF` |
 
 Use these 17 edges:
 
-```math
+$$
 e_0=0,\qquad e_b=100\cdot80^{(b-1)/15}\ \mathrm{Hz},\quad b=1,\ldots,16
-```
+$$
 
 ![Logarithmically spaced band edges and 16 features](media/bands.svg)
 
@@ -83,21 +83,21 @@ Use the lower edge inclusively and the upper edge exclusively. The final
 Nyquist bin is therefore excluded. The mathematical bin k corresponds to
 MATLAB index k+1.
 
-```math
-E_b=\sum_{k:e_{b-1}\le f_k<e_b}|X[k]|^2,\quad f_k=kf_s/L,\quad L=16384
-```
+$$
+E_b=\sum_{k:e_b>f_k\ge e_{b-1}}|X[k]|^2,\quad f_k=kf_s/L,\quad L=16384
+$$
 
 Normalise the energies by their sum, convert to dB and subtract the mean:
 
-```math
+$$
 q_b=10\log_{10}\left(\frac{E_b}{\sum_{i=1}^{16}E_i}+10^{-4}\right)
-```
+$$
 
-```math
+$$
 F_b=q_b-\frac{1}{16}\sum_{i=1}^{16}q_i
-```
+$$
 
-The summation index $`i`$ runs over all 16 bands. The constant $`10^{-4}`$
+The summation index $i$ runs over all 16 bands. The constant $10^{-4}$
 is a dimensionless floor added after normalisation, preventing a logarithm
 of zero. The same constant must be used for every band. Normalisation
 removes the effect of a constant nonzero amplitude scaling; mean subtraction
@@ -118,15 +118,15 @@ in the workspace: `mUnknown` (`yes_test.wav`), `mYes` and `mNo` (references).
 The script does not use your classifier in this mode.
 
 Calculate the two errors yourself in the Command Window or a script of your
-choice. Let $`F`$ be the unknown fingerprint (`mUnknown`) and $`R`$ one
+choice. Let $F$ be the unknown fingerprint (`mUnknown`) and $R$ one
 reference (`mYes` or `mNo`). Both have 16 rows (frequency bands) and
-$`K`$ columns (time segments; currently K = 1). $`F_{b,k}`$ and $`R_{b,k}`$
-are the features at band b and segment k, in dB. The scalar $`e(F,R)`$
+$K$ columns (time segments; currently K = 1). $F_{b,k}$ and $R_{b,k}$
+are the features at band b and segment k, in dB. The scalar $e(F,R)$
 is their Euclidean distance; zero means identical features. Use:
 
-```math
+$$
 e(F,R)=\sqrt{\sum_{b=1}^{16}\sum_{k=1}^{K}(F_{b,k}-R_{b,k})^2}
-```
+$$
 
 ![Unknown fingerprint compared with two references](media/compare.svg)
 
@@ -165,16 +165,16 @@ for `down`. Why does a single whole-word fingerprint lose sound-order informatio
 ## Task 5 — Preserve temporal information
 
 **Extend** [`+asp/fingerprint.m`](+asp/fingerprint.m). The parameter `iK` now
-specifies the number of consecutive equal-length parts $`K`$. Let $`N`$
-be the number of samples in the trimmed input `vw`, and $`L_p`$ the
+specifies the number of consecutive equal-length parts $K$. Let $N$
+be the number of samples in the trimmed input `vw`, and $L_p$ the
 number of samples per part (not the FFT length L):
 
-```math
+$$
 L_p=\left\lfloor N/K\right\rfloor
-```
+$$
 
 Use a positive integer K with nonempty parts. Part 1 starts at the first
-sample; each subsequent part starts exactly $`L_p`$ samples later.
+sample; each subsequent part starts exactly $L_p$ samples later.
 Discard the remaining samples.
 Calculate one fingerprint per part and return
 one column per part in a 16-by-K matrix. Reuse your Task 2 calculation.
